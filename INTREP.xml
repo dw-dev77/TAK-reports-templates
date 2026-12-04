@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8' standalone='yes'?>
 <report type='INTREP' title='INTREP Template' visibilityStatus='false' delimiter='&#10;' userCallsign='' userDescription='' dateTime='' dateTimeDescription='' location='' locationDescription='' tags='' showOptions='false' showTags='false' eventScale='' scaleDescription='' importance='' status='None' id='intrep'>
-    <section title='Intelligence Report' role='All' id='title' selected='false'>
+    <section title='Report Information' role='All' id='intrep_report_information' selected='false'>
             <option type='dateTime' required='true' title='DTG' value='' id='intrep_dtg'/>
             <option type='geometry' required='true' title='Location' value='' id='intrep_location' drawMapItem='false'/>
         <list title='Collection Discipline' type='dropdown' required='false'>
@@ -13,7 +13,7 @@
             <option type='checkbox' value='false' required='' selected='false' title='Other'/>
             <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
         </list>
-        <list title='Source / Collection Origin' type='dropdown' required='true'>
+        <list title='Reporting Source / Origin' type='dropdown' required='true'>
             <option type='checkbox' value='false' required='' selected='false' title='Own Observation'/>
             <option type='checkbox' value='false' required='' selected='false' title='Friendly Unit Report'/>
             <option type='checkbox' value='false' required='' selected='false' title='Partner Force Report'/>
@@ -25,19 +25,25 @@
             <option type='checkbox' value='false' required='' selected='false' title='Other'/>
             <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
         </list>
+    </section>
+    <section title='Target Identification' role='All' id='intrep_target_identification' selected='false'>    
         <list title='Target Type' type='dropdown' required='false'>
             <option type='checkbox' value='false' required='' selected='false' title='Personnel'/>
             <option type='checkbox' value='false' required='' selected='false' title='Military Vehicle'/>
             <option type='checkbox' value='false' required='' selected='false' title='Civilian Vehicle'/>
             <option type='checkbox' value='false' required='' selected='false' title='Aircraft'/>
             <option type='checkbox' value='false' required='' selected='false' title='Vessel'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unmanned Aerial System (UAS)'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unmanned Ground System (UGS)'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unmanned Surface Vehicle (USV)'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unmanned Underwater Vehicle (UUV)'/>
             <option type='checkbox' value='false' required='' selected='false' title='Installation / Facility'/>
             <option type='checkbox' value='false' required='' selected='false' title='Equipment / Material'/>
             <option type='checkbox' value='false' required='' selected='false' title='Multiple / Mixed Targets'/>
             <option type='checkbox' value='false' required='' selected='false' title='Unidentified Target'/>
             <option type='checkbox' value='false' required='' selected='false' title='Other'/>
         </list>
-        <list title='Assessed Element / Role' type='dropdown' required='false'>
+        <list title='Assessed Unit Type / Function' type='dropdown' required='false'>
             <option type='checkbox' value='false' required='' selected='false' title='Infantry'/>
             <option type='checkbox' value='false' required='' selected='false' title='Mechanized / Armored'/>
             <option type='checkbox' value='false' required='' selected='false' title='Reconnaissance'/>
@@ -60,20 +66,24 @@
             <option type='checkbox' value='false' required='' selected='false' title='Division+'/>
             <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
         </list>
-            <option type='number' required='false' title='Estimated Personnel / Unit Count' value='' id='intrep_personnel_unit_count'/>
+            <option type='number' required='false' title='Estimated Personnel Count' value='' id='intrep_personnel_count'/>
+            <option type='number' required='false' title='Estimated Target Count' value='' id='intrep_target_count'/>
+    </section>
+    <section title='Activity &amp; Equipment' role='All' id='intrep_activity_equipment' selected='false'>
         <list title='Activity Type' type='dropdown' required='false'>
-            <option type='checkbox' value='false' required='' selected='false' title='Advancing / Moving Forward'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Advancing'/>
             <option type='checkbox' value='false' required='' selected='false' title='Defensive Posture / Entrenched'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Engaging / Firing'/>
             <option type='checkbox' value='false' required='' selected='false' title='Withdrawing / Disengaging'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Patrolling / Reconnaissance'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Patrolling'/>
             <option type='checkbox' value='false' required='' selected='false' title='Resupply / Logistics'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Transiting / Movement'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Transiting'/>
             <option type='checkbox' value='false' required='' selected='false' title='Establishing / Occupying Position'/>
             <option type='checkbox' value='false' required='' selected='false' title='Stationary'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Other'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Other / Unspecified'/>
             <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
         </list>
-            <option type='rangeBearing' required='false' title='Range &amp; Bearing (Movement)' value='' id='intrep_direction_of_movement_bearing'/>
+            <option type='rangeBearing' required='false' title='Range &amp; Bearing to Target' value='' id='intrep_range_bearing_target'/>
         <list title='Equipment Observed' required='false' multiple='true' type='checkbox'>
             <option type='checkbox' value='false' required='' selected='false' title='Small Arms'/>
             <option type='checkbox' value='false' required='' selected='false' title='Crew-Served Weapons'/>
@@ -83,8 +93,7 @@
             <option type='checkbox' value='false' required='' selected='false' title='Night Vision Equipment'/>
             <option type='checkbox' value='false' required='' selected='false' title='CBRN Protective Equipment'/>
             <option type='checkbox' value='false' required='' selected='false' title='Unmanned Systems'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Other'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Other / Unspecified'/>
         </list>
         <list title='Personnel Appearance' required='false' multiple='true' type='checkbox'>
             <option type='checkbox' value='false' required='' selected='false' title='Military Uniform'/>
@@ -92,9 +101,10 @@
             <option type='checkbox' value='false' required='' selected='false' title='Mixed Attire'/>
             <option type='checkbox' value='false' required='' selected='false' title='Distinctive Insignia / Identification'/>
             <option type='checkbox' value='false' required='' selected='false' title='Protective Equipment'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
-           
-        </list>
+            <option type='checkbox' value='false' required='' selected='false' title='Other / Unspecified'/>
+        </list>    
+    </section>
+    <section title='Observable Signatures' role='All' id='intrep_observable_signatures' selected='false'>
         <list title='Observable Signatures' required='false' multiple='true' type='checkbox'>
             <option type='checkbox' value='false' required='' selected='false' title='Radio / Antenna Presence'/>
             <option type='checkbox' value='false' required='' selected='false' title='Electronic Equipment / Components'/>
@@ -103,9 +113,10 @@
             <option type='checkbox' value='false' required='' selected='false' title='Visible Camouflage / Concealment'/>
             <option type='checkbox' value='false' required='' selected='false' title='Physical Fortifications'/>
             <option type='checkbox' value='false' required='' selected='false' title='Vehicle / Equipment Configuration'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Other'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Other / Unspecified'/>
         </list>
+    </section>
+    <section title='Assessment &amp; Remarks' role='All' id='intrep_assessment_remarks' selected='false'>    
         <list title='Source Reliability' type='dropdown' required='true'>
             <option type='checkbox' value='false' required='' selected='false' title='A - Completely Reliable'/>
             <option type='checkbox' value='false' required='' selected='false' title='B - Usually Reliable'/>
