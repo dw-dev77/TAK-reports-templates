@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8' standalone='yes'?>
 <report type='COMREP' title='COMREP Template' visibilityStatus='false' delimiter='&#10;' userCallsign='' userDescription='' dateTime='' dateTimeDescription='' location='' locationDescription='' tags='' showOptions='false' showTags='false' eventScale='' scaleDescription='' importance='' status='None' id='comrep'>
-    <section title='Tactical Communications Report' role='All' id='title' selected='false'>
+    <section title='Tactical Communications Report' role='All' id='comrep_title' selected='false'>
             <option type='dateTime' required='true' title='DTG' value='' id='comrep_dtg'/>
             <option type='geometry' required='true' title='Observer Position / Grid' value='' id='comrep_observer_position' drawMapItem='false'/>
             <option type='number' required='false' title='Observed Frequency' value='' unitOptions='&#34;kHz&#34;,&#34;MHz&#34;,&#34;GHz&#34;' id='comrep_frequency'/>
@@ -12,7 +12,7 @@
             <option type='checkbox' value='false' required='' selected='false' title='Very Strong'/>
             <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
     </list>
-    <list title='Signal / Communications Type' type='dropdown' required='false'>
+    <list title='Signal / Communications Type' required='false' multiple='true' type='checkbox'>
             <option type='checkbox' value='false' required='' selected='false' title='Analog Voice (AM / FM / SSB)'/>
             <option type='checkbox' value='false' required='' selected='false' title='Digital LMR (DMR / P25 / TETRA / NXDN)'/>
             <option type='checkbox' value='false' required='' selected='false' title='HF / Tactical Radio Data'/>
@@ -24,11 +24,19 @@
             <option type='checkbox' value='false' required='' selected='false' title='Broadcast / Broadcast Relay'/>
             <option type='checkbox' value='false' required='' selected='false' title='Navigation / Positioning Signal'/>
             <option type='checkbox' value='false' required='' selected='false' title='Remote Control / Command Link'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Other / Specialized'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Other / Unidentified'/>
             <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
     </list>
-            <option type='number' required='false' title='Direction of Arrival (Bearing)' value='' unitOptions='&#34;° (deg)&#34;,&#34;mils&#34;' id='comrep_direction_of_arrival'/>   
-    <list title='Interference Level' type='dropdown' required='false'>
+    <list title='Observed Signal Characteristics' required='false' multiple='true' type='checkbox'>
+            <option type='checkbox' value='false' required='' selected='false' title='Continuous'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Intermittent'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Periodic'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Burst Transmission'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Pulsed'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Other / Unidentified'/>
+    </list>
+            <option type='number' required='false' title='Direction of Arrival (DOA / Bearing)' value='' unitOptions='&#34;° (deg)&#34;,&#34;mils&#34;' id='comrep_direction_of_arrival'/>   
+    <list title='Observed Interference Level' type='dropdown' required='false'>
             <option type='checkbox' value='false' required='' selected='false' title='None Observed'/>
             <option type='checkbox' value='false' required='' selected='false' title='Sporadic'/>
             <option type='checkbox' value='false' required='' selected='false' title='Moderate'/>
@@ -45,4 +53,3 @@
             <option type='string' required='false' title='Remarks' value='' id='comrep_remarks'/>
     </section>
 </report>
-
