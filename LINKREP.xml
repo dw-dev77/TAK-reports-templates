@@ -3,41 +3,42 @@
     <section title='Tactical Link Status Report' role='All' id='linkrep_title' selected='false'>
             <option type='dateTime' required='true' title='DTG' value='' id='linkrep_dtg'/>
             <option type='string' required='true' title='Reporting Station / Callsign' value='' id='linkrep_reporting_station'/>
-            <option type='string' required='true' title='Affected Node / Target Station' value='' id='linkrep_target_station'/>
+            <option type='string' required='true' title='Affected Node / Station' value='' id='linkrep_affected_node_station'/>
             <option type='geometry' required='false' title='Node Location' value='' id='linkrep_node_location' drawMapItem='false'/>
         <list title='Link Status' type='dropdown' required='true'>
             <option type='checkbox' value='false' required='' selected='false' title='Active'/>
             <option type='checkbox' value='false' required='' selected='false' title='Degraded'/>
             <option type='checkbox' value='false' required='' selected='false' title='Dropped'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Restored'/>
             <option type='checkbox' value='false' required='' selected='false' title='Intermittent'/>
             <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
         </list>
         <list title='Medium / Transport Type' type='dropdown' required='true'>
-            <option type='checkbox' value='false' required='' selected='false' title='Mesh IP / MANET'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Mesh Network / MANET'/>
             <option type='checkbox' value='false' required='' selected='false' title='VHF / UHF Radio'/>
             <option type='checkbox' value='false' required='' selected='false' title='HF Radio'/>
             <option type='checkbox' value='false' required='' selected='false' title='Tactical Data Link'/>
-            <option type='checkbox' value='false' required='' selected='false' title='SatCom'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Satellite Communications (SATCOM)'/>
             <option type='checkbox' value='false' required='' selected='false' title='Cellular Network'/>
             <option type='checkbox' value='false' required='' selected='false' title='Wired / Ethernet'/>
             <option type='checkbox' value='false' required='' selected='false' title='Fiber Optic'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Microwave / PtP LoS'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Microwave / Point-to-Point (LOS)'/>
             <option type='checkbox' value='false' required='' selected='false' title='Relay / Repeater Network'/>
             <option type='checkbox' value='false' required='' selected='false' title='Other / Unidentified'/>
             <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
         </list>
-            <option type='string' required='false' title='Channel / Frequency / Network Identifier' value='' id='linkrep_channel_identifier'/>
-        <list title='Signal Quality' type='dropdown' required='true'>
+            <option type='string' required='false' title='Channel / Frequency / Link Identifier' value='' id='linkrep_channel_identifier'/>
+        <list title='Link Quality' type='dropdown' required='false'>
             <option type='checkbox' value='false' required='' selected='false' title='Good'/>
             <option type='checkbox' value='false' required='' selected='false' title='Marginal'/>
             <option type='checkbox' value='false' required='' selected='false' title='No Signal'/>
             <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
         </list>
-        <list title='Impact on Operations' type='dropdown' required='true'>
+        <list title='Impact on Operations' type='dropdown' required='false'>
             <option type='checkbox' value='false' required='' selected='false' title='No Operational Impact'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Restricted Capability'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Isolated / Loss of Connectivity'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Reduced Capability'/>
             <option type='checkbox' value='false' required='' selected='false' title='Degraded Operations'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Loss of Connectivity / Node Isolated'/>
             <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
         </list>   
             <option type='string' required='false' title='Remarks / Cause of Disruption' value='' id='linkrep_remarks'/>
