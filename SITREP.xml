@@ -2,13 +2,14 @@
 <report type='SITREP' title='SITREP Template' visibilityStatus='false' delimiter='&#10;' userCallsign='' userDescription='' dateTime='' dateTimeDescription='' location='' locationDescription='' tags='' showOptions='false' showTags='false' eventScale='' scaleDescription='' importance='' status='None' id='sitrep'>
     <section title='Situation Report' role='All' id='sitrep_title' selected='false'>
         <option type='dateTime' required='true' title='DTG' value='' id='sitrep_dtg'/>
-        <option type='string' required='true' title='General Situation' value='' id='sitrep_general_situation'/>
+        <option type='string' required='true' title='Situation Overview' value='' id='sitrep_situation_overview'/>
         <option type='string' required='false' title='Opposing Forces' value='' id='sitrep_opposing_forces'/>
         <option type='string' required='true' title='Friendly Forces' value='' id='sitrep_friendly_forces'/>
         <option type='string' required='false' title='Incidents / Observations' value='' id='sitrep_incidents_observations'/>
-        <option type='string' required='true' title='Logistics &#38; Administration' value='' id='sitrep_logistics_administration'/>
-        <option type='string' required='true' title='Command &#38; Signal' value='' id='sitrep_command_signal'/>
-        <option type='string' required='false' title='Commander Assessment' value='' id='sitrep_commander_assessment'/>
+        <option type='string' required='false' title='Current Tasks / Planned Actions' value='' id='sitrep_current_tasks_planned_actions'/>
+        <option type='string' required='false' title='Logistics &#38; Administration' value='' id='sitrep_logistics_administration'/>
+        <option type='string' required='false' title='Command &#38; Signal' value='' id='sitrep_command_signal'/>
+        <option type='string' required='false' title='Assessment' value='' id='sitrep_assessment'/>
         <option type='string' required='false' title='Remarks' value='' id='sitrep_remarks'/>
     </section>
 </report>
