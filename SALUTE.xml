@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8' standalone='yes'?>
 <report type='SALUTE' title='SALUTE Template' visibilityStatus='false' delimiter='&#10;' userCallsign='' userDescription='' dateTime='' dateTimeDescription='' location='' locationDescription='' tags='' showOptions='false' showTags='false' eventScale='' scaleDescription='' importance='' status='None' id='salute'>
-    <section title='Main Section' role='All' id='salute_title' selected='false'>
+    <section title='SALUTE Information' role='All' id='salute_title' selected='false'>
         <option type='string' required='true' title='Size' value='' id='salute_size'/>
         <option type='string' required='true' title='Activity' value='' id='salute_activity'/>
         <option type='geometry' required='true' title='Location' value='' id='salute_location' drawMapItem='false'/>
