@@ -4,7 +4,7 @@
             <option type='dateTime' required='true' title='Assessment DTG' value='' id='routerep_dtg'/>
             <option type='route' required='true' title='Route / Segment' value='' id='routerep_route'/>
             <option type='string' required='false' title='Route Designation / Name' value='' id='routerep_designation'/>
-        <list title='Route Type' type='dropdown' required='true'>
+        <list title='Route Type' required='true' multiple='true' type='checkbox'>
             <option type='checkbox' value='false' required='' selected='false' title='Primary Route'/>
             <option type='checkbox' value='false' required='' selected='false' title='Alternate Route'/>
             <option type='checkbox' value='false' required='' selected='false' title='Diversion / Detour'/>
@@ -19,7 +19,7 @@
     <section title='Route Condition' role='All' id='routerep_condition' selected='false'>
         <list title='Route Status' type='dropdown' required='true'>
             <option type='checkbox' value='false' required='' selected='false' title='Open'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Open with Restrictions'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Restricted'/>
             <option type='checkbox' value='false' required='' selected='false' title='Partially Blocked'/>
             <option type='checkbox' value='false' required='' selected='false' title='Blocked'/>
             <option type='checkbox' value='false' required='' selected='false' title='Impassable'/>
@@ -58,9 +58,6 @@
             <option type='checkbox' value='false' required='' selected='false' title='Light Wheeled Vehicles'/>
             <option type='checkbox' value='false' required='' selected='false' title='Heavy Wheeled Vehicles'/>
             <option type='checkbox' value='false' required='' selected='false' title='Tracked Vehicles'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Emergency / Response Vehicles'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Not Assessed'/>
         </list>
         <list title='Movement Restrictions' required='false' multiple='true' type='checkbox'>
             <option type='checkbox' value='false' required='' selected='false' title='Width Restriction'/>
@@ -74,6 +71,12 @@
             <option type='string' required='false' title='Trafficability Details' value='' id='routerep_trafficability_details'/>
     </section>
     <section title='Obstacles &amp; Hazards' role='All' id='routerep_obstacles_hazards' selected='false'>
+        <list title='Obstacle Assessment' type='dropdown' required='false'>
+            <option type='checkbox' value='false' required='' selected='false' title='Obstacles Observed'/>
+            <option type='checkbox' value='false' required='' selected='false' title='No Obstacles Observed'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unable to Determine'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Not Assessed'/>
+        </list>
         <list title='Observed Obstacles' required='false' multiple='true' type='checkbox'>
             <option type='checkbox' value='false' required='' selected='false' title='Road Debris'/>
             <option type='checkbox' value='false' required='' selected='false' title='Damaged / Destroyed Infrastructure'/>
@@ -87,8 +90,12 @@
             <option type='checkbox' value='false' required='' selected='false' title='Unexploded Ordnance / Explosive Hazard'/>
             <option type='checkbox' value='false' required='' selected='false' title='Road Closure / Checkpoint'/>
             <option type='checkbox' value='false' required='' selected='false' title='Other Observed Obstacle'/>
-            <option type='checkbox' value='false' required='' selected='false' title='No Obstacles Observed'/>
+        </list>
+           <list title='Environmental Hazard Assessment' type='dropdown' required='false'>
+            <option type='checkbox' value='false' required='' selected='false' title='Hazards Observed'/>
+            <option type='checkbox' value='false' required='' selected='false' title='No Hazards Observed'/>
             <option type='checkbox' value='false' required='' selected='false' title='Unable to Determine'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Not Assessed'/>
         </list>
         <list title='Environmental / Safety Hazards' required='false' multiple='true' type='checkbox'>
             <option type='checkbox' value='false' required='' selected='false' title='Poor Visibility'/>
@@ -97,13 +104,11 @@
             <option type='checkbox' value='false' required='' selected='false' title='Fire / Smoke'/>
             <option type='checkbox' value='false' required='' selected='false' title='Chemical / Toxic Hazard'/>
             <option type='checkbox' value='false' required='' selected='false' title='Other Observed Hazard'/>
-            <option type='checkbox' value='false' required='' selected='false' title='No Hazards Observed'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Unable to Determine'/>
         </list>
             <option type='string' required='false' title='Obstacle / Hazard Description' value='' id='routerep_obstacle_description'/>
     </section>
     <section title='Additional Information' role='All' id='routerep_additional_info' selected='false'>
-            <option type='number' required='false' title='Estimated Delay' value='' unitOptions='&#34;min&#34;,&#34;h&#34;' id='routerep_estimated_delay'/>
+            <option type='number' required='false' title='Estimated Traversal Delay' value='' unitOptions='&#34;min&#34;,&#34;h&#34;' id='routerep_estimated_delay'/>
             <option type='string' required='false' title='Observed Traffic / Movement Conditions' value='' id='routerep_traffic_conditions'/>
             <option type='string' required='false' title='Support Requirements' value='' id='routerep_support_requirements'/>
             <option type='string' required='false' title='Remarks' value='' id='routerep_remarks'/>
