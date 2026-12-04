@@ -2,6 +2,7 @@
 <report type='BDAREP' title='BDAREP Template' visibilityStatus='false' delimiter='&#10;' userCallsign='' userDescription='' dateTime='' dateTimeDescription='' location='' locationDescription='' tags='' showOptions='false' showTags='false' eventScale='' scaleDescription='' importance='' status='None' id='bdarep'>
     <section title='Assessment Information' role='All' id='bdarep_assessment_info' selected='false'>
             <option type='dateTime' required='true' title='Assessment DTG' value='' id='bdarep_dtg'/>
+            <option type='string' required='false' title='Reporting Unit / Source' value='' id='bdarep_reporting_unit_source'/>
             <option type='geometry' required='true' title='Target Location' value='' id='bdarep_target_location' drawMapItem='false'/>
         <list title='Target Category' type='dropdown' required='true'>
             <option type='checkbox' value='false' required='' selected='false' title='Personnel'/>
@@ -26,6 +27,7 @@
             <option type='checkbox' value='false' required='' selected='false' title='Probable'/>
             <option type='checkbox' value='false' required='' selected='false' title='Possible'/>
             <option type='checkbox' value='false' required='' selected='false' title='Unidentified'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unable to Determine'/>
             <option type='checkbox' value='false' required='' selected='false' title='Not Assessed'/>
         </list>
     </section>
@@ -39,20 +41,19 @@
             <option type='checkbox' value='false' required='' selected='false' title='Unable to Determine'/>
             <option type='checkbox' value='false' required='' selected='false' title='Not Assessed'/>
         </list>
-            <option type='number' required='false' title='Estimated Damage (%)' value='' unitOptions='&#34;%&#34;' id='bdarep_damage_percentage'/>
+            <option type='number' required='false' title='Estimated Physical Damage (%)' value='' unitOptions='&#34;%&#34;' id='bdarep_damage_percentage'/>
         <list title='Observed Damage Indicators' required='false' multiple='true' type='checkbox'>
             <option type='checkbox' value='false' required='' selected='false' title='Structural Damage'/>
             <option type='checkbox' value='false' required='' selected='false' title='Fire Damage'/>
             <option type='checkbox' value='false' required='' selected='false' title='Thermal Damage'/>
             <option type='checkbox' value='false' required='' selected='false' title='Explosion Damage'/>
             <option type='checkbox' value='false' required='' selected='false' title='Visible Deformation'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Structural Collapse'/>
             <option type='checkbox' value='false' required='' selected='false' title='Component / Equipment Damage'/>
             <option type='checkbox' value='false' required='' selected='false' title='Debris / Fragmentation'/>
             <option type='checkbox' value='false' required='' selected='false' title='Smoke / Burn Marks'/>
             <option type='checkbox' value='false' required='' selected='false' title='Penetration / Impact Damage'/>
             <option type='checkbox' value='false' required='' selected='false' title='Other Observed Damage'/>
-            <option type='checkbox' value='false' required='' selected='false' title='No Damage Indicators Observed'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Unable to Determine'/>
         </list>
             <option type='string' required='false' title='Physical Damage Description' value='' id='bdarep_physical_damage_description'/>
     </section>
@@ -64,6 +65,7 @@
             <option type='checkbox' value='false' required='' selected='false' title='Temporarily Unavailable'/>
             <option type='checkbox' value='false' required='' selected='false' title='Unable to Determine'/>
             <option type='checkbox' value='false' required='' selected='false' title='Not Assessed'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Not Applicable'/>
         </list>
         <list title='Affected Capabilities' required='false' multiple='true' type='checkbox'>
             <option type='checkbox' value='false' required='' selected='false' title='Mobility'/>
@@ -78,13 +80,15 @@
             <option type='checkbox' value='false' required='' selected='false' title='Logistics / Supply'/>
             <option type='checkbox' value='false' required='' selected='false' title='Other / Unspecified'/>
             <option type='checkbox' value='false' required='' selected='false' title='Unable to Determine'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Not Assessed'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Not Applicable'/>
         </list>
         <list title='Recovery Status' type='dropdown' required='false'>
-            <option type='checkbox' value='false' required='' selected='false' title='Recovery / Repair Underway'/>
             <option type='checkbox' value='false' required='' selected='false' title='Recoverable / Repairable'/>
             <option type='checkbox' value='false' required='' selected='false' title='Recovery / Repair Unlikely'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Beyond Recovery / Repair'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Irrecoverable / Beyond Repair'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Not Applicable'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unable to Determine'/>
             <option type='checkbox' value='false' required='' selected='false' title='Not Assessed'/>
         </list>
             <option type='string' required='false' title='Functional Effects Description' value='' id='bdarep_functional_effects'/>
@@ -96,15 +100,21 @@
             <option type='checkbox' value='false' required='' selected='false' title='Civilian Infrastructure'/>
             <option type='checkbox' value='false' required='' selected='false' title='Civilian Property'/>
             <option type='checkbox' value='false' required='' selected='false' title='Environmental Damage'/>
+        </list>
+        <list title='Collateral Damage Assessment' type='dropdown' required='false'>
+            <option type='checkbox' value='false' required='' selected='false' title='Damage Confirmed'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Damage Suspected'/>
             <option type='checkbox' value='false' required='' selected='false' title='No Additional Damage Observed'/>
             <option type='checkbox' value='false' required='' selected='false' title='Unable to Determine'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Not Assessed'/>
         </list>
-            <option type='number' required='false' title='Personnel Affected' value='' id='bdarep_personnel_affected'/>
+            <option type='number' required='false' title='Estimated Personnel Casualties' value='' id='bdarep_personnel_casualties'/>
             <option type='string' required='false' title='Other Observed Effects' value='' id='bdarep_other_effects'/>
     </section>
     <section title='Assessment Sources &amp; Remarks' role='All' id='bdarep_sources_remarks' selected='false'>
         <list title='Assessment Source' required='false' multiple='true' type='checkbox'>
             <option type='checkbox' value='false' required='' selected='false' title='Direct Observation'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Ground Survey / Inspection'/>
             <option type='checkbox' value='false' required='' selected='false' title='Aerial Imagery'/>
             <option type='checkbox' value='false' required='' selected='false' title='Ground Imagery'/>
             <option type='checkbox' value='false' required='' selected='false' title='Satellite Imagery'/>
