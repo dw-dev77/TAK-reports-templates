@@ -2,11 +2,13 @@
 <report type='CBRNREP' title='CBRNREP Template' visibilityStatus='false' delimiter='&#10;' userCallsign='' userDescription='' dateTime='' dateTimeDescription='' location='' locationDescription='' tags='' showOptions='false' showTags='false' eventScale='' scaleDescription='' importance='' status='None' id='cbrnrep'>
     <section title='Incident Information' role='All' id='cbrnrep_incident_info' selected='false'>
             <option type='dateTime' required='true' title='DTG' value='' id='cbrnrep_incident_info_dtg'/>
-        <list title='Incident Type' required='true' multiple='true' type='checkbox'>
+            <option type='string' required='false' title='Reporting Unit / Source' value='' id='cbrnrep_reporting_unit_source'/>
+        <list title='Hazard Category' required='true' multiple='true' type='checkbox'>
             <option type='checkbox' value='false' required='' selected='false' title='Chemical'/>
             <option type='checkbox' value='false' required='' selected='false' title='Biological'/>
             <option type='checkbox' value='false' required='' selected='false' title='Radiological'/>
             <option type='checkbox' value='false' required='' selected='false' title='Nuclear'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Explosive'/>
             <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
         </list>
         <list title='Incident Status' type='dropdown' required='true'>
@@ -27,7 +29,16 @@
         </list>
     </section>
     <section title='Hazard Assessment' role='All' id='cbrnrep_hazard_assessment' selected='false'>
-        <list title='Detection Status' type='dropdown' required='true'>
+        <list title='Hazard Effects' required='false' multiple='true' type='checkbox'>
+            <option type='checkbox' value='false' required='' selected='false' title='Thermal'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Radiological'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Asphyxiating'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Chemical'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Etiological'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Mechanical'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Psychological'/>
+        </list>
+        <list title='Detection Status' type='dropdown' required='false'>
             <option type='checkbox' value='false' required='' selected='false' title='Positive Detection'/>
             <option type='checkbox' value='false' required='' selected='false' title='Detection Indicated'/>
             <option type='checkbox' value='false' required='' selected='false' title='No Detection'/>
@@ -54,6 +65,7 @@
             <option type='checkbox' value='false' required='' selected='false' title='Suspected'/>
             <option type='checkbox' value='false' required='' selected='false' title='Unidentified'/>
             <option type='checkbox' value='false' required='' selected='false' title='Not Assessed'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
         </list>
             <option type='string' required='false' title='Detection Result' value='' id='cbrnrep_detection_result'/>
             <option type='number' required='false' title='Measurement' value='' unitOptions='&#34;ppm&#34;,&#34;ppb&#34;,&#34;mg/m³&#34;,&#34;µg/m³&#34;,&#34;Bq&#34;,&#34;kBq&#34;,&#34;MBq&#34;,&#34;GBq&#34;,&#34;Bq/m³&#34;,&#34;Bq/cm²&#34;,&#34;cps&#34;,&#34;cpm&#34;,&#34;Gy&#34;,&#34;mGy&#34;,&#34;µGy&#34;,&#34;Sv&#34;,&#34;mSv&#34;,&#34;µSv&#34;,&#34;Gy/h&#34;,&#34;mGy/h&#34;,&#34;µGy/h&#34;,&#34;Sv/h&#34;,&#34;mSv/h&#34;,&#34;µSv/h&#34;' id='cbrnrep_measurement'/>
