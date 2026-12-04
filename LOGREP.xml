@@ -1,24 +1,25 @@
 <?xml version='1.0' encoding='UTF-8' standalone='yes'?>
 <report type='LOGREP' title='LOGREP Template' visibilityStatus='false' delimiter='&#10;' userCallsign='' userDescription='' dateTime='' dateTimeDescription='' location='' locationDescription='' tags='' showOptions='false' showTags='false' eventScale='' scaleDescription='' importance='' status='None' id='logrep'>
-    <section title='Logistics &amp; Supply Report' role='All' id='title' selected='false'>
+    <section title='Logistics &amp; Supply Report' role='All' id='logrep_title' selected='false'>
         <list title='Report Type' type='dropdown' required='true'>
             <option type='checkbox' value='false' required='' selected='false' title='Status Update'/>
             <option type='checkbox' value='false' required='' selected='false' title='Resupply Request'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Combined Status &amp; Resupply'/>
         </list>
         <option type='dateTime' required='true' title='DTG' value='' id='logrep_dtg'/>
         <option type='string' required='true' title='Reporting Unit / Node ID' value='' id='logrep_node_id'/>
         <option type='string' required='false' title='Reporting Personnel' value='' id='logrep_reporting_personnel'/>
         <option type='geometry' required='true' title='Location' value='' id='logrep_location' drawMapItem='false'/>
         <section title='Personnel Status' role='All' id='logrep_personnel_status' selected='false'>
-            <option type='number' required='false' title='Present Strength' value='' id='logrep_personnel_strength'/>
+            <option type='number' required='false' title='Personnel Present' value='' id='logrep_personnel_present'/>
             <option type='number' required='false' title='Personnel Available' value='' id='logrep_personnel_available'/>
             <option type='number' required='false' title='Personnel Unavailable' value='' id='logrep_personnel_unavailable'/>
         </section>
         <section title='Supply Status' role='All' id='logrep_supply_status' selected='false'>
-            <option type='number' required='false' title='Water State' value='' unitOptions='&#34;Days&#34;' id='logrep_water_state'/>
-            <option type='number' required='false' title='Food State' value='' unitOptions='&#34;Days&#34;' id='logrep_food_state'/>
-            <option type='number' required='false' title='Battery State' value='' unitOptions='&#34;%&#34;' id='logrep_battery_state'/>
-            <option type='number' required='false' title='Fuel State' value='' unitOptions='&#34;L&#34;,&#34;US gal&#34;' id='logrep_fuel_state'/>
+            <option type='number' required='false' title='Water Endurance' value='' unitOptions='&#34;Days&#34;' id='logrep_water_endurance'/>
+            <option type='number' required='false' title='Food Endurance' value='' unitOptions='&#34;Days&#34;' id='logrep_food_endurance'/>
+            <option type='number' required='false' title='Battery State of Charge' value='' unitOptions='&#34;%&#34;' id='logrep_battery_state_of_charge'/>
+            <option type='number' required='false' title='Fuel Quantity On Hand' value='' unitOptions='&#34;L&#34;,&#34;US gal&#34;' id='logrep_fuel_quantity'/>
             <list title='Medical Supplies' type='dropdown' required='false'>
                 <option type='checkbox' value='false' required='' selected='false' title='Green (Full)'/>
                 <option type='checkbox' value='false' required='' selected='false' title='Amber (Degraded)'/>
@@ -35,13 +36,14 @@
             </list>
         </section>
         <section title='Equipment Status' role='All' id='logrep_equipment_status_section' selected='false'>
-            <list title='Overall Equipment Status' type='dropdown' required='false'>
+            <list title='Overall Equipment Readiness' type='dropdown' required='false'>
                 <option type='checkbox' value='false' required='' selected='false' title='Operational'/>
                 <option type='checkbox' value='false' required='' selected='false' title='Degraded'/>
                 <option type='checkbox' value='false' required='' selected='false' title='Non-operational'/>
                 <option type='checkbox' value='false' required='' selected='false' title='Under Maintenance'/>
                 <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
             </list>
+                <option type='string' required='false' title='Equipment Status Details' value='' id='logrep_equipment_status_details'/>
         </section>
         <section title='Resupply Requirements' role='All' id='logrep_resupply_requirements_section' selected='false'>
             <option type='string' required='false' title='Request ID / Reference' value='' id='logrep_request_id'/>
@@ -58,13 +60,13 @@
             <list title='Priority' type='dropdown' required='false'>
                 <option type='checkbox' value='false' required='' selected='false' title='Immediate'/>
                 <option type='checkbox' value='false' required='' selected='false' title='Urgent'/>
-                <option type='checkbox' value='false' required='' selected='false' title='Priority'/>
                 <option type='checkbox' value='false' required='' selected='false' title='Routine'/>
             </list>
             <option type='geometry' required='false' title='Delivery Location' value='' id='logrep_delivery_location' drawMapItem='false'/>
             <section title='Resupply Line Item 01' role='All' id='logrep_resupply_item_01' selected='false'>
                 <option type='string' required='false' title='Supply / Equipment Required' value='' id='logrep_item_01_name'/>
                 <option type='number' required='false' title='Quantity Required' value='' id='logrep_item_01_quantity'/>
+                <option type='number' required='false' title='Quantity Fulfilled' value='' id='logrep_item_01_quantity_fulfilled'/>
                 <list title='Unit of Measurement' type='dropdown' required='false'>
                     <option type='checkbox' value='false' required='' selected='false' title='Each (EA)'/>
                     <option type='checkbox' value='false' required='' selected='false' title='Piece (PC)'/>
@@ -102,6 +104,7 @@
             <section title='Resupply Line Item 02' role='All' id='logrep_resupply_item_02' selected='false'>
                 <option type='string' required='false' title='Supply / Equipment Required' value='' id='logrep_item_02_name'/>
                 <option type='number' required='false' title='Quantity Required' value='' id='logrep_item_02_quantity'/>
+                <option type='number' required='false' title='Quantity Fulfilled' value='' id='logrep_item_02_quantity_fulfilled'/>
                 <list title='Unit of Measurement' type='dropdown' required='false'>
                     <option type='checkbox' value='false' required='' selected='false' title='Each (EA)'/>
                     <option type='checkbox' value='false' required='' selected='false' title='Piece (PC)'/>
@@ -139,6 +142,7 @@
             <section title='Resupply Line Item 03' role='All' id='logrep_resupply_item_03' selected='false'>
                 <option type='string' required='false' title='Supply / Equipment Required' value='' id='logrep_item_03_name'/>
                 <option type='number' required='false' title='Quantity Required' value='' id='logrep_item_03_quantity'/>
+                <option type='number' required='false' title='Quantity Fulfilled' value='' id='logrep_item_03_quantity_fulfilled'/>
                 <list title='Unit of Measurement' type='dropdown' required='false'>
                     <option type='checkbox' value='false' required='' selected='false' title='Each (EA)'/>
                     <option type='checkbox' value='false' required='' selected='false' title='Piece (PC)'/>
@@ -176,6 +180,7 @@
             <section title='Resupply Line Item 04' role='All' id='logrep_resupply_item_04' selected='false'>
                 <option type='string' required='false' title='Supply / Equipment Required' value='' id='logrep_item_04_name'/>
                 <option type='number' required='false' title='Quantity Required' value='' id='logrep_item_04_quantity'/>
+                <option type='number' required='false' title='Quantity Fulfilled' value='' id='logrep_item_04_quantity_fulfilled'/>
                 <list title='Unit of Measurement' type='dropdown' required='false'>
                     <option type='checkbox' value='false' required='' selected='false' title='Each (EA)'/>
                     <option type='checkbox' value='false' required='' selected='false' title='Piece (PC)'/>
@@ -213,6 +218,7 @@
             <section title='Resupply Line Item 05' role='All' id='logrep_resupply_item_05' selected='false'>
                 <option type='string' required='false' title='Supply / Equipment Required' value='' id='logrep_item_05_name'/>
                 <option type='number' required='false' title='Quantity Required' value='' id='logrep_item_05_quantity'/>
+                <option type='number' required='false' title='Quantity Fulfilled' value='' id='logrep_item_05_quantity_fulfilled'/>
                 <list title='Unit of Measurement' type='dropdown' required='false'>
                     <option type='checkbox' value='false' required='' selected='false' title='Each (EA)'/>
                     <option type='checkbox' value='false' required='' selected='false' title='Piece (PC)'/>
