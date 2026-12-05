@@ -102,7 +102,7 @@
         <list title='Hazard Assessment' type='dropdown' required='false'>
             <option type='checkbox' value='false' required='' selected='false' title='Hazards Observed'/>
             <option type='checkbox' value='false' required='' selected='false' title='No Hazards Observed'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Unable to Determine'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
             <option type='checkbox' value='false' required='' selected='false' title='Not Assessed'/>
         </list>
         <list title='Observed Hazards / Conditions' required='false' multiple='true' type='checkbox'>
