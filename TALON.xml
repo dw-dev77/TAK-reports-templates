@@ -69,8 +69,8 @@
         </list>
         <list title='Estimated Altitude AGL' type='dropdown' required='false'>
             <option type='checkbox' value='false' required='' selected='false' title='Ultra Low (&lt;15m / &lt;50ft)'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Very Low (15- &lt;50m / 50- &lt;165ft)'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Low (50- &lt;150m / 165- &lt;500ft)'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Very Low (15-50m / 50-165ft)'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Low (50-150m / 165-500ft)'/>
             <option type='checkbox' value='false' required='' selected='false' title='Medium (150-500m / 500-1,650ft)'/>
             <option type='checkbox' value='false' required='' selected='false' title='High (&gt;500m / &gt;1,650ft)'/>
             <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
