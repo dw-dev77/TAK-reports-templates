@@ -7,12 +7,12 @@
         <list title='Target Category' type='dropdown' required='true'>
             <option type='checkbox' value='false' required='' selected='false' title='Personnel'/>
             <option type='checkbox' value='false' required='' selected='false' title='Vehicle'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Aircraft'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Vessel'/>
             <option type='checkbox' value='false' required='' selected='false' title='Unmanned Aerial System (UAS)'/>
             <option type='checkbox' value='false' required='' selected='false' title='Unmanned Ground System (UGS)'/>
             <option type='checkbox' value='false' required='' selected='false' title='Unmanned Surface Vehicle (USV)'/>
             <option type='checkbox' value='false' required='' selected='false' title='Unmanned Underwater Vehicle (UUV)'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Aircraft'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Vessel'/>
             <option type='checkbox' value='false' required='' selected='false' title='Building / Structure'/>
             <option type='checkbox' value='false' required='' selected='false' title='Position / Installation'/>
             <option type='checkbox' value='false' required='' selected='false' title='Equipment / System'/>
