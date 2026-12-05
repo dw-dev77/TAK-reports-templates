@@ -24,7 +24,7 @@
             <option type='checkbox' value='false' required='' selected='false' title='Broadcast / Broadcast Relay'/>
             <option type='checkbox' value='false' required='' selected='false' title='Navigation / Positioning Signal'/>
             <option type='checkbox' value='false' required='' selected='false' title='Remote Control / Command Link'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Other / Unidentified'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Other Type'/>
             <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
     </list>
     <list title='Observed Signal Characteristics' required='false' multiple='true' type='checkbox'>
@@ -33,7 +33,7 @@
             <option type='checkbox' value='false' required='' selected='false' title='Periodic'/>
             <option type='checkbox' value='false' required='' selected='false' title='Burst Transmission'/>
             <option type='checkbox' value='false' required='' selected='false' title='Pulsed'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Other / Unidentified'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Other Characteristic'/>
     </list>
             <option type='number' required='false' title='Direction of Arrival (DOA / Bearing)' value='' unitOptions='&#34;° (deg)&#34;,&#34;mils&#34;' id='comrep_direction_of_arrival'/>   
     <list title='Observed Interference Level' type='dropdown' required='false'>
