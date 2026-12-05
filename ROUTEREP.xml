@@ -36,6 +36,7 @@
             <option type='checkbox' value='false' required='' selected='false' title='Mixed Surface'/>
             <option type='checkbox' value='false' required='' selected='false' title='Other / Unspecified'/>
             <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Not Assessed'/>
         </list>
         <list title='Surface Condition' type='dropdown' required='false'>
             <option type='checkbox' value='false' required='' selected='false' title='Good'/>
@@ -74,7 +75,7 @@
         <list title='Obstacle Assessment' type='dropdown' required='false'>
             <option type='checkbox' value='false' required='' selected='false' title='Obstacles Observed'/>
             <option type='checkbox' value='false' required='' selected='false' title='No Obstacles Observed'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Unable to Determine'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
             <option type='checkbox' value='false' required='' selected='false' title='Not Assessed'/>
         </list>
         <list title='Observed Obstacles' required='false' multiple='true' type='checkbox'>
@@ -94,7 +95,7 @@
            <list title='Environmental Hazard Assessment' type='dropdown' required='false'>
             <option type='checkbox' value='false' required='' selected='false' title='Hazards Observed'/>
             <option type='checkbox' value='false' required='' selected='false' title='No Hazards Observed'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Unable to Determine'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
             <option type='checkbox' value='false' required='' selected='false' title='Not Assessed'/>
         </list>
         <list title='Environmental / Safety Hazards' required='false' multiple='true' type='checkbox'>
@@ -108,7 +109,7 @@
             <option type='string' required='false' title='Obstacle / Hazard Description' value='' id='routerep_obstacle_description'/>
     </section>
     <section title='Additional Information' role='All' id='routerep_additional_info' selected='false'>
-            <option type='number' required='false' title='Estimated Traversal Delay' value='' unitOptions='&#34;min&#34;,&#34;h&#34;' id='routerep_estimated_delay'/>
+            <option type='number' required='false' title='Estimated Traversal Delay' value='' unitOptions='&#34;min&#34;,&#34;h&#34;,&#34;d&#34;' id='routerep_estimated_delay'/>
             <option type='string' required='false' title='Observed Traffic / Movement Conditions' value='' id='routerep_traffic_conditions'/>
             <option type='string' required='false' title='Support Requirements' value='' id='routerep_support_requirements'/>
             <option type='string' required='false' title='Remarks' value='' id='routerep_remarks'/>
