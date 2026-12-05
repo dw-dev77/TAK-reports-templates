@@ -4,6 +4,14 @@ A collection of XML-based operational reporting templates for [TAK](https://tak.
 
 Designed for practical field use, with structured reporting fields to capture relevant operational information.
 
+## Intended Use
+
+These templates are designed as a structured field-data collection layer for ATAK and WinTAK. They support the collection of operational information that can subsequently be reviewed, validated, consolidated, and transferred into applicable organizational, national, or alliance reporting formats.
+
+The templates are customizable implementations intended to support operational reporting workflows. They do not replace officially prescribed reporting procedures or constitute formally adopted military reporting forms. Conversion into a prescribed format may require additional information, validation, and approval by the responsible reporting authority.
+
+Some templates draw on established reporting conventions and terminology. Users should verify applicable reporting requirements against their organization's procedures and doctrine.
+
 ## Platform Support
 
 Separate implementations are provided for ATAK and WinTAK, with platform-specific XML configurations and field adaptations.
@@ -39,7 +47,7 @@ Both implementations follow consistent reporting structures and information requ
 | **COMREP** | Communications observations, including frequencies, signal characteristics, direction of arrival, interference, and suspected or confirmed jamming. |
 | **METHANE** | Major incident reporting covering incident identification, hazards, access, emergency services, resources, and MASCAL casualty counts. |
 | **CBRNREP** | CBRN incident reporting, including hazard detection, agent identification, contamination, exposure, and protective measures. |
-| **CONTACTREP** | Enemy or threat contact reporting, including location, strength, observed activity, actions taken, and outcome. |
+| **CONTACTREP** | Contact reporting, including location, contact characteristics, observed activity, actions taken, and outcome. |
 | **BDAREP** | Battle damage assessment covering physical damage, functional status, affected capabilities, collateral effects, and assessment confidence. |
 | **INFRAREP** | Infrastructure status, including operational condition, utilities, accessibility, hazards, capacity, and support requirements. |
 | **ROUTEREP** | Route assessment covering condition, accessibility, trafficability, restrictions, obstacles, and environmental hazards. |
