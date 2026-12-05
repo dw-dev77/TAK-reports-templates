@@ -1,43 +1,44 @@
 <?xml version='1.0' encoding='UTF-8' standalone='yes'?>
 <report type='METHANE' title='METHANE Report' visibilityStatus='false' delimiter='&#10;' userCallsign='' userDescription='' dateTime='' dateTimeDescription='' location='' locationDescription='' tags='' showOptions='false' showTags='false' eventScale='' scaleDescription='' importance='' status='None' id='methane'>
-    <section title='Major Incident / MASCAL Report' role='All' id='methane_title' selected='false'>
+    <section title='Major Incident - METHANE Report' role='All' id='methane_title' selected='false'>
             <option type='dateTime' required='true' title='DTG' value='' id='methane_dtg'/>
         <list title='M: Major Incident Status' type='dropdown' required='true'>
             <option type='checkbox' value='false' required='' selected='false' title='Major Incident Declared'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Standby / Assessment Phase'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Incident De-escalated'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Major Incident Standby'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Major Incident Stood Down'/>
+            <option type='checkbox' value='false' required='' selected='false' title='No Major Incident Declared'/>
         </list>
             <option type='geometry' required='true' title='E: Exact Location / Grid' value='' id='methane_location' drawMapItem='false'/>
         <list title='T: Type of Incident' required='true' multiple='true' type='checkbox'>
             <option type='checkbox' value='false' required='' selected='false' title='Mass Casualty Incident'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Kinetic Engagement'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Armed Engagement / Hostile Action'/>
             <option type='checkbox' value='false' required='' selected='false' title='Explosion'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Ordnance / UXO Incident'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Explosive Ordnance / UXO Incident'/>
             <option type='checkbox' value='false' required='' selected='false' title='IED Incident'/>
             <option type='checkbox' value='false' required='' selected='false' title='Structural Collapse'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Vehicle Accident / Crash'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Vehicle Accident / Collision'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Fire'/>
             <option type='checkbox' value='false' required='' selected='false' title='CBRN Incident'/>
             <option type='checkbox' value='false' required='' selected='false' title='Hazardous Material Release'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Fire'/>
             <option type='checkbox' value='false' required='' selected='false' title='Environmental Incident'/>
             <option type='checkbox' value='false' required='' selected='false' title='Other Incident'/>
             <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
         </list>
         <list title='H: On-Scene Hazards' required='true' multiple='true' type='checkbox'>
-            <option type='checkbox' value='false' required='' selected='false' title='Secondary Devices / UXO'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Active Fire / Smoke / Toxic Fumes'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Structural Instability / Collapse'/>
-            <option type='checkbox' value='false' required='' selected='false' title='CBRN Contamination'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Enemy Small Arms Fire / Sniper Threat'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Downed Power Lines / Electrical Hazard'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Secondary Devices / Unexploded Ordnance (UXO)'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Hostile Fire / Sniper Threat'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Active Fire / Smoke / Hazardous Atmosphere'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Structural Instability / Collapse Risk'/>
             <option type='checkbox' value='false' required='' selected='false' title='Gas Leak / Flammable Atmosphere'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Flooding / Dangerous Water Condtions'/>
+            <option type='checkbox' value='false' required='' selected='false' title='CBRN Contamination'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Downed Power Lines / Electrical Hazard'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Flooding / Hazardous Water Condtions'/>
             <option type='checkbox' value='false' required='' selected='false' title='Unstable Terrain / Ground Conditions'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Other'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Other Hazard'/>
             <option type='checkbox' value='false' required='' selected='false' title='None Identified'/>
             <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
         </list>
-            <option type='string' required='false' title='A: Access / Ingress / HLZ Routes' value='' id='methane_access_routes'/>
+            <option type='string' required='false' title='Access / Ingress / Egress / Landing Zone (LZ) Information' value='' id='methane_access_information'/>
         <list title='N: Casualty Assessment Status' type='dropdown' required='true'>
             <option type='checkbox' value='false' required='' selected='false' title='Confirmed Figures'/>
             <option type='checkbox' value='false' required='' selected='false' title='Estimated Figures'/>
@@ -46,55 +47,55 @@
             <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
         </list>
         <section title='N: Number &amp; Severity of Casualties' role='All' id='methane_casualty_breakdown' selected='false'>
-            <option type='number' required='false' title='P1 / Red (Immediate)' value='' id='methane_p1_immediate'/>
-            <option type='number' required='false' title='P2 / Yellow (Delayed)' value='' id='methane_p2_delayed'/>
-            <option type='number' required='false' title='P3 / Green (Minimal)' value='' id='methane_p3_minimal'/>
-            <option type='number' required='false' title='Black (Deceased)' value='' id='methane_black_deceased'/>
+            <option type='number' required='false' title='P1 - Immediate' value='' id='methane_p1_immediate'/>
+            <option type='number' required='false' title='P2 - Delayed' value='' id='methane_p2_delayed'/>
+            <option type='number' required='false' title='P3 - Minimal' value='' id='methane_p3_minimal'/>
+            <option type='number' required='false' title='Deceased' value='' id='methane_deceased'/>
         </section>
         <list title='E: Emergency Services Present' required='true' multiple='true' type='checkbox'>
-            <option type='checkbox' value='false' required='' selected='false' title='Medical / Ambulance'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Fire and Rescue'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Medical / Ambulance Services'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Fire and Rescue Services'/>
             <option type='checkbox' value='false' required='' selected='false' title='Police / Law Enforcement'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Search and Rescue (SAR)'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Military Medical Services'/>
             <option type='checkbox' value='false' required='' selected='false' title='Military Police'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Military Medical'/>
-            <option type='checkbox' value='false' required='' selected='false' title='EOD'/>
-            <option type='checkbox' value='false' required='' selected='false' title='C-IED'/>
-            <option type='checkbox' value='false' required='' selected='false' title='HazMat Response'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Explosive Ordnance Disposal (EOD)'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Counter-IED (C-IED)'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Hazardous Materials (HazMat) Response'/>
             <option type='checkbox' value='false' required='' selected='false' title='CBRN Response'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Search and Rescue'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Other'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Other Services'/>
             <option type='checkbox' value='false' required='' selected='false' title='None Present'/>
             <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
         </list>
-        <list title='E: Emergency / Specialist Services Required' required='true' multiple='true' type='checkbox'>
-            <option type='checkbox' value='false' required='' selected='false' title='Civilian Ambulance / EMS'/>
+        <list title='E: Emergency / Specialist Support Required' required='true' multiple='true' type='checkbox'>
+            <option type='checkbox' value='false' required='' selected='false' title='Civilian Ambulance / Emergency Medical Services (EMS)'/>
             <option type='checkbox' value='false' required='' selected='false' title='Military Medical Support'/>
             <option type='checkbox' value='false' required='' selected='false' title='Medical Evacuation (MEDEVAC)'/>
             <option type='checkbox' value='false' required='' selected='false' title='Field Surgical Team'/>
-            <option type='checkbox' value='false' required='' selected='false' title='EOD Support'/>
-            <option type='checkbox' value='false' required='' selected='false' title='C-IED Support'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Heavy Rescue / Extrication'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Urban Search and Rescue (USAR)'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Search and Rescue (SAR)'/>
-            <option type='checkbox' value='false' required='' selected='false' title='HazMat Response'/>
-            <option type='checkbox' value='false' required='' selected='false' title='CBRN Decontamination'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Fire and Rescue Services'/>
             <option type='checkbox' value='false' required='' selected='false' title='Police / Law Enforcement'/>
             <option type='checkbox' value='false' required='' selected='false' title='Military Police'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Security / Perimeter Force'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Fire and Rescue'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Security / Perimeter Support'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Urban Search and Rescue (USAR)'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Search and Rescue (SAR)'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Heavy Rescue / Extrication'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Explosive Ordnance Disposal (EOD) Support'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Counter-IED (C-IED) Support'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Hazardous Materials (HazMat) Response'/>
+            <option type='checkbox' value='false' required='' selected='false' title='CBRN Decontamination'/>
             <option type='checkbox' value='false' required='' selected='false' title='Emergency Engineering Support'/>
             <option type='checkbox' value='false' required='' selected='false' title='Infrastructure / Utilities Support'/>
             <option type='checkbox' value='false' required='' selected='false' title='Communications Support'/>
             <option type='checkbox' value='false' required='' selected='false' title='Transport Support'/>
             <option type='checkbox' value='false' required='' selected='false' title='Logistics / Supply Support'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Unmanned Aerial Systems (UAS)'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Unmanned Ground Systems (UGS)'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Unmanned Surface / Underwater Systems (USV / UUV)'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unmanned Aerial Systems (UAS) Support'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unmanned Ground Systems (UGS) Support'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unmanned Surface / Underwater Systems (USV / UUV) Support'/>
             <option type='checkbox' value='false' required='' selected='false' title='Remote Sensing / Reconnaissance Support'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Other'/>
-            <option type='checkbox' value='false' required='' selected='false' title='No Additional Services Required'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Other Support'/>
+            <option type='checkbox' value='false' required='' selected='false' title='No Additional Support Required'/>
             <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
         </list>
-            <option type='string' required='false' title='Remarks / Additional Details' value='' id='methane_remarks'/>
+            <option type='string' required='false' title='Remarks' value='' id='methane_remarks'/>
     </section>
 </report>
