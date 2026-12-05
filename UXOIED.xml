@@ -1,42 +1,46 @@
 <?xml version='1.0' encoding='UTF-8' standalone='yes'?>
-<report type='UXO/IED' title='UXO/IED report' visibilityStatus='false' delimiter='&#10;' userCallsign='' userDescription='' dateTime='' dateTimeDescription='' location='' locationDescription='' tags='' showOptions='false' showTags='false' eventScale='' scaleDescription='' importance='' status='None' id='uxo-ied'>
-    <section title='9-Line Explosive Hazard Report' role='All' id='title' selected='false'>
+<report type='UXO/IED' title='UXO/IED Report' visibilityStatus='false' delimiter='&#10;' userCallsign='' userDescription='' dateTime='' dateTimeDescription='' location='' locationDescription='' tags='' showOptions='false' showTags='false' eventScale='' scaleDescription='' importance='' status='None' id='uxo-ied'>
+    <section title='9-Line Explosive Hazard Report' role='All' id='uxoied_report' selected='false'>
             <option type='dateTime' required='true' title='Line 1: DTG' value='' id='uxoied_dtg'/>
-            <option type='string' required='true' title='Line 2: Reporting Activity / Contact' value='' id='uxoied_contact_method'/>
+            <option type='string' required='true' title='Line 2: Reporting Activity' value='' id='uxoied_reporting_activity'/>
             <option type='geometry' required='true' title='Line 3: Location' value='' id='uxoied_location' drawMapItem='false'/>
         <list title='Line 4: Type of Ordnance' type='dropdown' required='true'>
-            <option type='checkbox' value='false' required='' selected='false' title='Dropped (Bomb, Cluster, Rocket)'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Projected (Artillery, Mortar, Grenade)'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Dropped (Bomb, Cluster Munitions)'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Projected (Artillery, Mortar, Rocket)'/>
             <option type='checkbox' value='false' required='' selected='false' title='Placed (IED, Landmine, Booby Trap)'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Thrown (Hand Grenade, Incendiary, Improvised)'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Thrown (Hand Grenade)'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Not Assessed'/>
             <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
         </list>
         <list title='Line 5: CBRN Contamination' type='dropdown' required='true'>
-            <option type='checkbox' value='false' required='' selected='false' title='None / Clear'/>
+            <option type='checkbox' value='false' required='' selected='false' title='No CBRN Contamination Detected'/>
             <option type='checkbox' value='false' required='' selected='false' title='Suspected CBRN'/>
             <option type='checkbox' value='false' required='' selected='false' title='Confirmed Chemical'/>
             <option type='checkbox' value='false' required='' selected='false' title='Confirmed Biological'/>
             <option type='checkbox' value='false' required='' selected='false' title='Confirmed Radiological'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Confirmed Nuclear'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Not Assessed'/>
             <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
         </list>
         <list title='Line 6: Resources Threatened' required='true' multiple='true' type='checkbox'>
+            <option type='checkbox' value='false' required='' selected='false' title='Personnel / Civilians'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Critical Infrastructure'/>
             <option type='checkbox' value='false' required='' selected='false' title='Buildings / Facilities'/>
             <option type='checkbox' value='false' required='' selected='false' title='Roads / Tracks / Egress Routes'/>
             <option type='checkbox' value='false' required='' selected='false' title='Vehicles / Aircraft'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Personnel / Civilians'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Critical Infrastructure'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Other'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Other Resources'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Not Assessed'/>
             <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
         </list>
             <option type='string' required='true' title='Line 7: Impact on Mission' value='' id='uxoied_impact_mission'/>
         <list title='Line 8: Protective Measures Taken' required='true' multiple='true' type='checkbox'>
-            <option type='checkbox' value='false' required='' selected='false' title='Personnel / Area Warning'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Warning / Notification'/>
             <option type='checkbox' value='false' required='' selected='false' title='Cordon / Restricted Access'/>
             <option type='checkbox' value='false' required='' selected='false' title='Evacuation'/>
             <option type='checkbox' value='false' required='' selected='false' title='Standardized Marking'/>
             <option type='checkbox' value='false' required='' selected='false' title='Improvised Marking'/>
-            <option type='checkbox' value='false' required='' selected='false' title='No Protective Measures'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Other'/>
+            <option type='checkbox' value='false' required='' selected='false' title='No Protective Measures Taken'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Other Protective Measures'/>
             <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
         </list>
             <option type='string' required='false' title='Protective Measures / Additional Details' value='' id='uxoied_protective_measures_details'/>
@@ -45,6 +49,7 @@
             <option type='checkbox' value='false' required='' selected='false' title='Indirect'/>
             <option type='checkbox' value='false' required='' selected='false' title='Minor'/>
             <option type='checkbox' value='false' required='' selected='false' title='No Priority Assigned'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Not Assessed'/>
             <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
         </list>
             <option type='string' required='false' title='Remarks / Additional Observations' value='' id='uxoied_remarks'/>
