@@ -7,7 +7,7 @@
             <option type='checkbox' value='false' required='' selected='false' title='Combined Status &amp; Resupply'/>
         </list>
         <option type='dateTime' required='true' title='DTG' value='' id='logrep_dtg'/>
-        <option type='string' required='true' title='Reporting Unit / Node ID' value='' id='logrep_node_id'/>
+        <option type='string' required='true' title='Reporting Unit / Element ID' value='' id='logrep_element_id'/>
         <option type='string' required='false' title='Reporting Personnel' value='' id='logrep_reporting_personnel'/>
         <option type='geometry' required='true' title='Location' value='' id='logrep_location' drawMapItem='false'/>
         <section title='Personnel Status' role='All' id='logrep_personnel_status' selected='false'>
