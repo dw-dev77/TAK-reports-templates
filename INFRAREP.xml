@@ -53,40 +53,40 @@
             <option type='checkbox' value='false' required='' selected='false' title='Degraded'/>
             <option type='checkbox' value='false' required='' selected='false' title='Unavailable'/>
             <option type='checkbox' value='false' required='' selected='false' title='Intermittent'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Not Applicable'/>
             <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Not Applicable'/>
         </list>
         <list title='Water Supply' type='dropdown' required='false'>
             <option type='checkbox' value='false' required='' selected='false' title='Available'/>
             <option type='checkbox' value='false' required='' selected='false' title='Degraded'/>
             <option type='checkbox' value='false' required='' selected='false' title='Unavailable'/>
             <option type='checkbox' value='false' required='' selected='false' title='Intermittent'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Not Applicable'/>
             <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Not Applicable'/>
         </list>
         <list title='Fuel Supply' type='dropdown' required='false'>
             <option type='checkbox' value='false' required='' selected='false' title='Available'/>
             <option type='checkbox' value='false' required='' selected='false' title='Degraded'/>
             <option type='checkbox' value='false' required='' selected='false' title='Unavailable'/>
             <option type='checkbox' value='false' required='' selected='false' title='Intermittent'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Not Applicable'/>
             <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Not Applicable'/>
         </list>
         <list title='Communications' type='dropdown' required='false'>
             <option type='checkbox' value='false' required='' selected='false' title='Available'/>
             <option type='checkbox' value='false' required='' selected='false' title='Degraded'/>
             <option type='checkbox' value='false' required='' selected='false' title='Unavailable'/>
             <option type='checkbox' value='false' required='' selected='false' title='Intermittent'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Not Applicable'/>
             <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Not Applicable'/>
         </list>
         <list title='Sanitation / Waste' type='dropdown' required='false'>
             <option type='checkbox' value='false' required='' selected='false' title='Available'/>
             <option type='checkbox' value='false' required='' selected='false' title='Degraded'/>
             <option type='checkbox' value='false' required='' selected='false' title='Unavailable'/>
             <option type='checkbox' value='false' required='' selected='false' title='Intermittent'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Not Applicable'/>
             <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Not Applicable'/>
         </list>
             <option type='string' required='false' title='Other Services / Utilities' value='' id='infrarep_other_services'/>
     </section>
