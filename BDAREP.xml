@@ -87,9 +87,9 @@
             <option type='checkbox' value='false' required='' selected='false' title='Recoverable / Repairable'/>
             <option type='checkbox' value='false' required='' selected='false' title='Recovery / Repair Unlikely'/>
             <option type='checkbox' value='false' required='' selected='false' title='Irrecoverable / Beyond Repair'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Not Applicable'/>
             <option type='checkbox' value='false' required='' selected='false' title='Unable to Determine'/>
             <option type='checkbox' value='false' required='' selected='false' title='Not Assessed'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Not Applicable'/>
         </list>
             <option type='string' required='false' title='Functional Effects Description' value='' id='bdarep_functional_effects'/>
     </section>
