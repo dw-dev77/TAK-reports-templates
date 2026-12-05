@@ -5,14 +5,14 @@
             <option type='geometry' required='true' title='Contact Location' value='' id='contactrep_location' drawMapItem='false'/>
         <list title='Contact Type' required='true' multiple='true' type='checkbox'>
             <option type='checkbox' value='false' required='' selected='false' title='Personnel'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Vehicle'/>
             <option type='checkbox' value='false' required='' selected='false' title='Animal / Working Animal'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Vehicle'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Aircraft'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Vessel'/>
             <option type='checkbox' value='false' required='' selected='false' title='Unmanned Aerial System (UAS)'/>
             <option type='checkbox' value='false' required='' selected='false' title='Unmanned Ground System (UGS)'/>
             <option type='checkbox' value='false' required='' selected='false' title='Unmanned Surface Vehicle (USV)'/>
             <option type='checkbox' value='false' required='' selected='false' title='Unmanned Underwater Vehicle (UUV)'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Aircraft'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Vessel'/>
             <option type='checkbox' value='false' required='' selected='false' title='Position / Installation'/>
             <option type='checkbox' value='false' required='' selected='false' title='Equipment / Weapon System'/>
             <option type='checkbox' value='false' required='' selected='false' title='Other'/>
@@ -55,7 +55,7 @@
             <option type='checkbox' value='false' required='' selected='false' title='Warned'/>
             <option type='checkbox' value='false' required='' selected='false' title='Attempted Interception'/>
             <option type='checkbox' value='false' required='' selected='false' title='Intercepted'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Engaged'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Engaged Contact'/>
             <option type='checkbox' value='false' required='' selected='false' title='Requested Support'/>
             <option type='checkbox' value='false' required='' selected='false' title='Other'/>
         </list>
@@ -64,8 +64,8 @@
             <option type='checkbox' value='false' required='' selected='false' title='Engagement Initiated'/>
             <option type='checkbox' value='false' required='' selected='false' title='Engagement Ongoing'/>
             <option type='checkbox' value='false' required='' selected='false' title='Engagement Terminated'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Not Applicable'/>
             <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Not Applicable'/>
         </list>
         <list title='Contact Outcome' type='dropdown' required='false'>
             <option type='checkbox' value='false' required='' selected='false' title='Contact Maintained'/>
