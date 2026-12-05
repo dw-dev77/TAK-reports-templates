@@ -3,7 +3,7 @@
     <section title='Incident Information' role='All' id='cbrnrep_incident_info' selected='false'>
             <option type='dateTime' required='true' title='DTG' value='' id='cbrnrep_incident_info_dtg'/>
             <option type='string' required='false' title='Reporting Unit / Source' value='' id='cbrnrep_reporting_unit_source'/>
-        <list title='Hazard Category' required='true' multiple='true' type='checkbox'>
+        <list title='Hazard Category (CBRNE)' required='true' multiple='true' type='checkbox'>
             <option type='checkbox' value='false' required='' selected='false' title='Chemical'/>
             <option type='checkbox' value='false' required='' selected='false' title='Biological'/>
             <option type='checkbox' value='false' required='' selected='false' title='Radiological'/>
@@ -14,7 +14,6 @@
         <list title='Incident Status' type='dropdown' required='true'>
             <option type='checkbox' value='false' required='' selected='false' title='Active'/>
             <option type='checkbox' value='false' required='' selected='false' title='Contained'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Under Investigation'/>
             <option type='checkbox' value='false' required='' selected='false' title='Resolved'/>
             <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
         </list>
@@ -24,8 +23,8 @@
             <option type='checkbox' value='false' required='' selected='false' title='CBRN Detection Equipment'/>
             <option type='checkbox' value='false' required='' selected='false' title='Environmental Monitoring'/>
             <option type='checkbox' value='false' required='' selected='false' title='Medical / Casualty Indicators'/>
-            <option type='checkbox' value='false' required='' selected='false' title='External Reporting'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Other / Unspecified'/>
+            <option type='checkbox' value='false' required='' selected='false' title='External Report / Third-Party Information'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Other Source'/>
         </list>
     </section>
     <section title='Hazard Assessment' role='All' id='cbrnrep_hazard_assessment' selected='false'>
@@ -38,9 +37,9 @@
             <option type='checkbox' value='false' required='' selected='false' title='Mechanical'/>
             <option type='checkbox' value='false' required='' selected='false' title='Psychological'/>
         </list>
-        <list title='Detection Status' type='dropdown' required='false'>
+        <list title='Detection / Test Status' type='dropdown' required='false'>
             <option type='checkbox' value='false' required='' selected='false' title='Positive Detection'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Detection Indicated'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Presumptive Indication'/>
             <option type='checkbox' value='false' required='' selected='false' title='No Detection'/>
             <option type='checkbox' value='false' required='' selected='false' title='Inconclusive'/>
             <option type='checkbox' value='false' required='' selected='false' title='Not Conducted'/>
@@ -50,15 +49,15 @@
         <list title='Detection Method' required='false' multiple='true' type='checkbox'>
             <option type='checkbox' value='false' required='' selected='false' title='Direct Observation'/>
             <option type='checkbox' value='false' required='' selected='false' title='Instrument / Sensor Detection'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Remote / Standoff Detection'/>
             <option type='checkbox' value='false' required='' selected='false' title='Field Sampling'/>
             <option type='checkbox' value='false' required='' selected='false' title='Laboratory Analysis'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Remote / Standoff Detection'/>
             <option type='checkbox' value='false' required='' selected='false' title='Environmental Monitoring'/>
             <option type='checkbox' value='false' required='' selected='false' title='Medical / Clinical Indicators'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Other / Unspecified'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Other Method'/>
         </list>
             <option type='string' required='false' title='Detection Equipment' value='' id='cbrnrep_detection_equipment'/>
-            <option type='string' required='false' title='Suspected Agent / Material' value='' id='cbrnrep_suspected_agent_material'/>
+            <option type='string' required='false' title='Suspected Agent / Hazardous Material' value='' id='cbrnrep_suspected_agent_material'/>
         <list title='Identification Confidence' type='dropdown' required='false'>
             <option type='checkbox' value='false' required='' selected='false' title='Confirmed'/>
             <option type='checkbox' value='false' required='' selected='false' title='Presumptive'/>
@@ -68,7 +67,7 @@
             <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
         </list>
             <option type='string' required='false' title='Detection Result' value='' id='cbrnrep_detection_result'/>
-            <option type='number' required='false' title='Measurement' value='' unitOptions='&#34;ppm&#34;,&#34;ppb&#34;,&#34;mg/m³&#34;,&#34;µg/m³&#34;,&#34;Bq&#34;,&#34;kBq&#34;,&#34;MBq&#34;,&#34;GBq&#34;,&#34;Bq/m³&#34;,&#34;Bq/cm²&#34;,&#34;cps&#34;,&#34;cpm&#34;,&#34;Gy&#34;,&#34;mGy&#34;,&#34;µGy&#34;,&#34;Sv&#34;,&#34;mSv&#34;,&#34;µSv&#34;,&#34;Gy/h&#34;,&#34;mGy/h&#34;,&#34;µGy/h&#34;,&#34;Sv/h&#34;,&#34;mSv/h&#34;,&#34;µSv/h&#34;' id='cbrnrep_measurement'/>
+            <option type='number' required='false' title='Measurement / Reading' value='' unitOptions='&#34;ppm&#34;,&#34;ppb&#34;,&#34;mg/m³&#34;,&#34;µg/m³&#34;,&#34;Bq&#34;,&#34;kBq&#34;,&#34;MBq&#34;,&#34;GBq&#34;,&#34;Bq/m³&#34;,&#34;Bq/cm²&#34;,&#34;cps&#34;,&#34;cpm&#34;,&#34;Gy&#34;,&#34;mGy&#34;,&#34;µGy&#34;,&#34;Sv&#34;,&#34;mSv&#34;,&#34;µSv&#34;,&#34;Gy/h&#34;,&#34;mGy/h&#34;,&#34;µGy/h&#34;,&#34;Sv/h&#34;,&#34;mSv/h&#34;,&#34;µSv/h&#34;' id='cbrnrep_measurement'/>
         <list title='Contamination Assessment' type='dropdown' required='true'>
             <option type='checkbox' value='false' required='' selected='false' title='Confirmed Contamination'/>
             <option type='checkbox' value='false' required='' selected='false' title='Suspected Contamination'/>
@@ -81,7 +80,7 @@
             <option type='string' required='false' title='Environmental Conditions' value='' id='cbrnrep_environmental_conditions'/>
     </section>
     <section title='Exposure &amp; Response' role='All' id='cbrnrep_exposure_response' selected='false'>
-        <list title='Personnel Exposure Assessment' type='dropdown' required='false'>
+        <list title='Personnel Exposure Status' type='dropdown' required='false'>
             <option type='checkbox' value='false' required='' selected='false' title='Confirmed Exposure'/>
             <option type='checkbox' value='false' required='' selected='false' title='Suspected Exposure'/>
             <option type='checkbox' value='false' required='' selected='false' title='No Exposure Identified'/>
@@ -91,23 +90,23 @@
         </list>
             <option type='number' required='false' title='Number of Potentially Exposed Personnel' value='' id='cbrnrep_exposed_personnel'/>
         <list title='Protective Measures' required='false' multiple='true' type='checkbox'>
-            <option type='checkbox' value='false' required='' selected='false' title='Protective Clothing'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Protective Clothing / PPE'/>
             <option type='checkbox' value='false' required='' selected='false' title='Respiratory Protection'/>
             <option type='checkbox' value='false' required='' selected='false' title='Shelter in Place'/>
             <option type='checkbox' value='false' required='' selected='false' title='Evacuation'/>
             <option type='checkbox' value='false' required='' selected='false' title='Area Isolation / Cordon'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Access Restriction'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Other / Unspecified'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Controlled Access / Entry Restrictions'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Other Protective Measure'/>
         </list>
         <list title='Decontamination Status' type='dropdown' required='false'>
             <option type='checkbox' value='false' required='' selected='false' title='Required / Planned'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Not Required'/>
             <option type='checkbox' value='false' required='' selected='false' title='Not Started'/>
             <option type='checkbox' value='false' required='' selected='false' title='In Progress'/>
             <option type='checkbox' value='false' required='' selected='false' title='Completed'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Unavailable'/>
-            <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Not Required'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Decontamination Capability Unavailable'/>
             <option type='checkbox' value='false' required='' selected='false' title='Not Assessed'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
         </list>
             <option type='string' required='false' title='Remarks' value='' id='cbrnrep_remarks'/>
     </section>
