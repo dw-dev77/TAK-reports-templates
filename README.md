@@ -8,7 +8,7 @@ Designed for practical field use, with structured reporting fields to capture re
 
 These templates are designed as a structured field-data collection layer for ATAK and WinTAK. They support the collection of operational information that can subsequently be reviewed, validated, consolidated, and transferred into applicable organizational, national, or alliance reporting formats.
 
-The templates are customizable implementations intended to support operational reporting workflows. They do not replace officially prescribed reporting procedures or constitute formally adopted military reporting forms. Conversion into a prescribed format may require additional information, validation, and approval by the responsible reporting authority.
+The templates are customizable implementations intended to support operational reporting workflows. They do not replace official reporting procedures or constitute formally adopted military reporting forms.
 
 Some templates draw on established reporting conventions and terminology. Users should verify applicable reporting requirements against their organization's procedures and doctrine.
 
@@ -29,7 +29,7 @@ Separate implementations are provided for ATAK and WinTAK, with platform-specifi
 | INTEL | INTREP, BDAREP, TALON |
 | SIGNALS | LINKREP, COMREP |
 | LOG | LOGREP, INFRAREP, ROUTEREP |
-| HAZMAT | METHANE, CBRNREP, UXO / IED |
+| HAZARDS | METHANE, CBRNREP, UXO / IED |
 
 Both implementations follow consistent reporting structures and information requirements, while accommodating differences in platform capabilities.
 
