@@ -4,6 +4,8 @@ A collection of XML-based operational reporting templates for [TAK](https://tak.
 
 Designed for practical field use, with structured reporting fields to capture relevant operational information.
 
+[![Latest Release](https://img.shields.io/github/v/release/dw-dev77/ATAK-reports-templates?display_name=tag&style=for-the-badge)](https://github.com/dw-dev77/ATAK-reports-templates/releases/latest)
+
 ## Intended Use
 
 These templates are designed as a structured field-data collection layer for ATAK and WinTAK. They support the collection of operational information that can subsequently be reviewed, validated, consolidated, and transferred into applicable organizational, national, or alliance reporting formats.
