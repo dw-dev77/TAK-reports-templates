@@ -1,0 +1,378 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<reports>
+<report type='INTREP' title='INTREP Template' visibilityStatus='false' delimiter='&#10;' userCallsign='' userDescription='' dateTime='' dateTimeDescription='' location='' locationDescription='' tags='' showOptions='false' showTags='false' eventScale='' scaleDescription='' importance='' status='None' id='intrep'>
+    <section title='Report Information' role='All' id='intrep_report_information' selected='false'>
+            <option type='dateTime' required='true' title='DTG' value='' id='intrep_dtg'/>
+            <option type='geometry' required='true' title='Location' value='' id='intrep_location' drawMapItem='false'/>
+        <list title='Collection Discipline' type='dropdown' required='false'>
+            <option type='checkbox' value='false' required='' selected='false' title='HUMINT'/>
+            <option type='checkbox' value='false' required='' selected='false' title='GEOINT'/>
+            <option type='checkbox' value='false' required='' selected='false' title='SIGINT'/>
+            <option type='checkbox' value='false' required='' selected='false' title='OSINT'/>
+            <option type='checkbox' value='false' required='' selected='false' title='IMINT'/>
+            <option type='checkbox' value='false' required='' selected='false' title='MASINT'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Other'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
+        </list>
+        <list title='Reporting Source / Origin' type='dropdown' required='true'>
+            <option type='checkbox' value='false' required='' selected='false' title='Own Observation'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Friendly Unit Report'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Partner Force Report'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Civilian Report'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Open-Source Publication'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Social Media'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Sensor / Surveillance Feed'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Captured Material / Document'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Other'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
+        </list>
+    </section>
+    <section title='Target Identification' role='All' id='intrep_target_identification' selected='false'>    
+        <list title='Target Type' type='dropdown' required='false'>
+            <option type='checkbox' value='false' required='' selected='false' title='Personnel'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Military Vehicle'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Civilian Vehicle'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Aircraft'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Vessel'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unmanned Aerial System (UAS)'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unmanned Ground System (UGS)'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unmanned Surface Vehicle (USV)'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unmanned Underwater Vehicle (UUV)'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Installation / Facility'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Equipment / Material'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Multiple / Mixed Targets'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unidentified Target'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Other'/>
+        </list>
+        <list title='Assessed Unit Type / Function' type='dropdown' required='false'>
+            <option type='checkbox' value='false' required='' selected='false' title='Infantry'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Mechanized / Armored'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Reconnaissance'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Command &amp; Control'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Logistics / Support'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Electronic Warfare'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Air Defence'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Other'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
+        </list>
+        <list title='Estimated Strength / Size' type='dropdown' required='false'>
+            <option type='checkbox' value='false' required='' selected='false' title='Individual'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Small Team'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Section / Squad'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Platoon'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Company'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Battalion'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Regiment'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Brigade'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Division+'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
+        </list>
+            <option type='number' required='false' title='Estimated Personnel Count' value='' id='intrep_personnel_count'/>
+            <option type='number' required='false' title='Estimated Target Count' value='' id='intrep_target_count'/>
+    </section>
+    <section title='Activity &amp; Equipment' role='All' id='intrep_activity_equipment' selected='false'>
+        <list title='Activity Type' type='dropdown' required='false'>
+            <option type='checkbox' value='false' required='' selected='false' title='Advancing'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Defensive Posture / Entrenched'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Engaging / Firing'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Withdrawing / Disengaging'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Patrolling'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Resupply / Logistics'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Transiting'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Establishing / Occupying Position'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Stationary'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Other / Unspecified'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
+        </list>
+            <option type='rangeBearing' required='false' title='Range &amp; Bearing to Target' value='' id='intrep_range_bearing_target'/>
+        <list title='Equipment Observed' required='false' multiple='true' type='checkbox'>
+            <option type='checkbox' value='false' required='' selected='false' title='Small Arms'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Crew-Served Weapons'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Heavy Weapons / Support Systems'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Communications Equipment'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Optical / Observation Equipment'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Night Vision Equipment'/>
+            <option type='checkbox' value='false' required='' selected='false' title='CBRN Protective Equipment'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unmanned Systems'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Other / Unspecified'/>
+        </list>
+        <list title='Personnel Appearance' required='false' multiple='true' type='checkbox'>
+            <option type='checkbox' value='false' required='' selected='false' title='Military Uniform'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Civilian Clothing'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Mixed Attire'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Distinctive Insignia / Identification'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Protective Equipment'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Other / Unspecified'/>
+        </list>    
+    </section>
+    <section title='Observable Signatures' role='All' id='intrep_observable_signatures' selected='false'>
+        <list title='Observable Signatures' required='false' multiple='true' type='checkbox'>
+            <option type='checkbox' value='false' required='' selected='false' title='Radio / Antenna Presence'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Electronic Equipment / Components'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Vehicle Markings'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unit Markings / Insignia'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Visible Camouflage / Concealment'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Physical Fortifications'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Vehicle / Equipment Configuration'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Other / Unspecified'/>
+        </list>
+    </section>
+    <section title='Assessment &amp; Remarks' role='All' id='intrep_assessment_remarks' selected='false'>    
+        <list title='Source Reliability' type='dropdown' required='true'>
+            <option type='checkbox' value='false' required='' selected='false' title='A - Completely Reliable'/>
+            <option type='checkbox' value='false' required='' selected='false' title='B - Usually Reliable'/>
+            <option type='checkbox' value='false' required='' selected='false' title='C - Fairly Reliable'/>
+            <option type='checkbox' value='false' required='' selected='false' title='D - Not Usually Reliable'/>
+            <option type='checkbox' value='false' required='' selected='false' title='E - Unreliable'/>
+            <option type='checkbox' value='false' required='' selected='false' title='F - Cannot Be Judged'/>
+        </list>
+        <list title='Information Credibility' type='dropdown' required='true'>
+            <option type='checkbox' value='false' required='' selected='false' title='1 - Confirmed'/>
+            <option type='checkbox' value='false' required='' selected='false' title='2 - Probably True'/>
+            <option type='checkbox' value='false' required='' selected='false' title='3 - Possibly True'/>
+            <option type='checkbox' value='false' required='' selected='false' title='4 - Doubtful'/>
+            <option type='checkbox' value='false' required='' selected='false' title='5 - Improbable'/>
+            <option type='checkbox' value='false' required='' selected='false' title='6 - Cannot Be Judged'/>
+        </list>
+            <option type='string' required='true' title='Observation / Information Description' value='' id='intrep_observation_information_description'/>
+            <option type='string' required='false' title='Analytical Assessment' value='' id='intrep_analytical_assessment'/>
+            <option type='string' required='false' title='Assessed Intent' value='' id='intrep_assessed_intent'/>
+            <option type='string' required='false' title='Remarks' value='' id='intrep_remarks'/>
+    </section>
+</report>
+<report type='BDAREP' title='BDAREP Template' visibilityStatus='false' delimiter='&#10;' userCallsign='' userDescription='' dateTime='' dateTimeDescription='' location='' locationDescription='' tags='' showOptions='false' showTags='false' eventScale='' scaleDescription='' importance='' status='None' id='bdarep'>
+    <section title='Assessment Information' role='All' id='bdarep_assessment_info' selected='false'>
+            <option type='dateTime' required='true' title='Assessment DTG' value='' id='bdarep_dtg'/>
+            <option type='string' required='false' title='Reporting Unit / Source' value='' id='bdarep_reporting_unit_source'/>
+            <option type='geometry' required='true' title='Target Location' value='' id='bdarep_target_location' drawMapItem='false'/>
+        <list title='Target Category' type='dropdown' required='true'>
+            <option type='checkbox' value='false' required='' selected='false' title='Personnel'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Vehicle'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Aircraft'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Vessel'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unmanned Aerial System (UAS)'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unmanned Ground System (UGS)'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unmanned Surface Vehicle (USV)'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unmanned Underwater Vehicle (UUV)'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Building / Structure'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Position / Installation'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Equipment / System'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Infrastructure / Facility'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Other / Unidentified'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
+        </list>
+            <option type='string' required='false' title='Target Description' value='' id='bdarep_target_description'/>
+            <option type='number' required='false' title='Estimated Target Count' value='' id='bdarep_target_count'/>
+        <list title='Identification Confidence' type='dropdown' required='false'>
+            <option type='checkbox' value='false' required='' selected='false' title='Confirmed'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Probable'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Possible'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unidentified'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unable to Determine'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Not Assessed'/>
+        </list>
+    </section>
+    <section title='Physical Damage Assessment' role='All' id='bdarep_physical_damage' selected='false'>
+        <list title='Physical Damage Level' type='dropdown' required='true'>
+            <option type='checkbox' value='false' required='' selected='false' title='No Visible Damage'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Light Damage'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Moderate Damage'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Severe Damage'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Destroyed'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unable to Determine'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Not Assessed'/>
+        </list>
+            <option type='number' required='false' title='Estimated Physical Damage (%)' value='' unitOptions='&#34;%&#34;' id='bdarep_damage_percentage'/>
+        <list title='Observed Damage Indicators' required='false' multiple='true' type='checkbox'>
+            <option type='checkbox' value='false' required='' selected='false' title='Structural Damage'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Fire Damage'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Thermal Damage'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Explosion Damage'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Visible Deformation'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Structural Collapse'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Component / Equipment Damage'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Debris / Fragmentation'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Smoke / Burn Marks'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Penetration / Impact Damage'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Other Observed Damage'/>
+        </list>
+            <option type='string' required='false' title='Physical Damage Description' value='' id='bdarep_physical_damage_description'/>
+    </section>
+    <section title='Functional Assessment' role='All' id='bdarep_functional_assessment' selected='false'>
+        <list title='Functional Status' type='dropdown' required='true'>
+            <option type='checkbox' value='false' required='' selected='false' title='Operational'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Degraded'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Non-Operational'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Temporarily Unavailable'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unable to Determine'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Not Assessed'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Not Applicable'/>
+        </list>
+        <list title='Affected Capabilities' required='false' multiple='true' type='checkbox'>
+            <option type='checkbox' value='false' required='' selected='false' title='Mobility'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Communications'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Power Supply'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Energy Storage / Distribution'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Detection / Sensor Systems'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Weapons Systems'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Other Equipment Systems'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Command / Control Functions'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Structural Integrity'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Logistics / Supply'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Other / Unspecified'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unable to Determine'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Not Assessed'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Not Applicable'/>
+        </list>
+        <list title='Recovery Status' type='dropdown' required='false'>
+            <option type='checkbox' value='false' required='' selected='false' title='Recoverable / Repairable'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Recovery / Repair Unlikely'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Irrecoverable / Beyond Repair'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unable to Determine'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Not Assessed'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Not Applicable'/>
+        </list>
+            <option type='string' required='false' title='Functional Effects Description' value='' id='bdarep_functional_effects'/>
+    </section>
+    <section title='Additional Effects' role='All' id='bdarep_additional_effects' selected='false'>
+        <list title='Additional / Collateral Damage' required='false' multiple='true' type='checkbox'>
+            <option type='checkbox' value='false' required='' selected='false' title='Adjacent Structures'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Nearby Equipment / Assets'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Civilian Infrastructure'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Civilian Property'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Environmental Damage'/>
+        </list>
+        <list title='Collateral Damage Assessment' type='dropdown' required='false'>
+            <option type='checkbox' value='false' required='' selected='false' title='Damage Confirmed'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Damage Suspected'/>
+            <option type='checkbox' value='false' required='' selected='false' title='No Additional Damage Observed'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unable to Determine'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Not Assessed'/>
+        </list>
+            <option type='number' required='false' title='Estimated Personnel Casualties' value='' id='bdarep_personnel_casualties'/>
+            <option type='string' required='false' title='Other Observed Effects' value='' id='bdarep_other_effects'/>
+    </section>
+    <section title='Assessment Sources &amp; Remarks' role='All' id='bdarep_sources_remarks' selected='false'>
+        <list title='Assessment Source' required='false' multiple='true' type='checkbox'>
+            <option type='checkbox' value='false' required='' selected='false' title='Direct Observation'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Ground Survey / Inspection'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Aerial Imagery'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Ground Imagery'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Satellite Imagery'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Sensor Data'/>
+            <option type='checkbox' value='false' required='' selected='false' title='External Report'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Other / Unspecified'/>
+        </list>
+        <list title='Assessment Confidence' type='dropdown' required='true'>
+            <option type='checkbox' value='false' required='' selected='false' title='High'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Moderate'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Low'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unable to Determine'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Not Assessed'/>
+        </list>
+            <option type='string' required='false' title='Remarks' value='' id='bdarep_remarks'/>
+    </section>
+</report>
+<report type='TALON' title='TALON C-UAS Report' visibilityStatus='false' delimiter='&#10;' userCallsign='' userDescription='' dateTime='' dateTimeDescription='' location='' locationDescription='' tags='' showOptions='false' showTags='false' eventScale='' scaleDescription='' importance='' status='None' id='talon'>
+    <section title='TALON C-UAS Report' role='All' id='talon_title' selected='false'>
+            <option type='dateTime' required='true' title='DTG' value='' id='talon_dtg'/>    
+        <list title='Type of Platform' type='dropdown' required='true'>
+            <option type='checkbox' value='false' required='' selected='false' title='Single-rotor'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Multirotor'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Heavy Multirotor'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Fixed-Wing'/>
+            <option type='checkbox' value='false' required='' selected='false' title='VTOL / Fixed Wing Hybrid'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Other / Unidentified'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
+        </list>
+        <list title='Type of Propulsion' type='dropdown' required='false'>
+            <option type='checkbox' value='false' required='' selected='false' title='Piston Engine'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Turbine Engine'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Electric'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Hybrid'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Other / Unidentified'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
+        </list>
+        <list title='Activity' required='true' multiple='true' type='checkbox'>
+            <option type='checkbox' value='false' required='' selected='false' title='Transit / Movement'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Hovering / Stationary Flight'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Target Search / Scanning'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Sensor Observation'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Payload Deployment / Drop'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Terminal Dive / Strike'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Perched / Grounded'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Signal Relay / Communications Relay'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Mine Laying / Dispersal'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Other Observed Activity'/>
+        </list>
+            <option type='geometry' required='true' title='Location' value='' id='talon_location' drawMapItem='false'/>
+            <option type='number' required='false' title='Orientation (Bearing / Heading)' value='' unitOptions='&#34;° (deg)&#34;,&#34;mils&#34;' id='talon_orientation'/>   
+         <list title='Noise Intensity' type='dropdown' required='false'>
+            <option type='checkbox' value='false' required='' selected='false' title='Loud'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Moderate'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Low / Faint'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Not Audible'/>
+        </list>
+        <list title='Noise Characteristics' required='false' multiple='true' type='checkbox'>
+            <option type='checkbox' value='false' required='' selected='false' title='High-Pitched Buzz'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Heavy Motor Thrum'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Piston / Propeller Engine Hum'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Turbine / Jet Engine Noise'/>
+        </list>
+    </section>
+    <section title='Supplementary Observations' role='All' id='talon_supplementary_observations' selected='false'>
+        <list title='Group / Formation' type='dropdown' required='false'>
+            <option type='checkbox' value='false' required='' selected='false' title='Single UAS'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Multiple UAS'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Coordinated Swarm'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
+        </list>
+        <list title='Control Link' type='dropdown' required='false'>
+            <option type='checkbox' value='false' required='' selected='false' title='RF'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Fiber-Optic'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Tethered (Unspecified)'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Other / Unidentified'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
+        </list>
+        <list title='Guidance / Navigation' required='false' multiple='true' type='checkbox'>
+            <option type='checkbox' value='false' required='' selected='false' title='Manual / Pilot-Controlled'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Autonomous'/>
+            <option type='checkbox' value='false' required='' selected='false' title='GNSS-Assisted'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Inertial Navigation'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Other / Unidentified'/>
+        </list>
+        <list title='Estimated Altitude AGL' type='dropdown' required='false'>
+            <option type='checkbox' value='false' required='' selected='false' title='Ultra Low (&lt;15m / &lt;50ft)'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Very Low (15-50m / 50-165ft)'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Low (50-150m / 165-500ft)'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Medium (150-500m / 500-1,650ft)'/>
+            <option type='checkbox' value='false' required='' selected='false' title='High (&gt;500m / &gt;1,650ft)'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
+        </list>
+        <list title='Payload Assessment' type='dropdown' required='false'>
+            <option type='checkbox' value='false' required='' selected='false' title='Confirmed'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Suspected'/>
+            <option type='checkbox' value='false' required='' selected='false' title='No Payload Observed'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unable to Determine'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Not Assessed'/>
+        </list>
+        <list title='Payload / Equipment Type' required='false' multiple='true' type='checkbox'>
+            <option type='checkbox' value='false' required='' selected='false' title='Explosive / Munition'/>
+            <option type='checkbox' value='false' required='' selected='false' title='ISR Sensor (EO/IR)'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Communications / Relay Equipment'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Cargo / Delivery Payload'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Other / Unidentified'/>
+        </list>
+            <option type='string' required='false' title='Payload / Equipment Description' value='' id='talon_payload_description'/>
+        <list title='Visual Characteristics' required='false' multiple='true' type='checkbox'>
+            <option type='checkbox' value='false' required='' selected='false' title='Steady / Continuous Lighting'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Flashing / Strobing Lights'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Distinctive Visual Markings'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unusual Airframe Features'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Visible External Attachments'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Other / Unidentified'/>
+        </list>
+            <option type='string' required='false' title='Remarks' value='' id='talon_remarks'/>
+    </section>
+</report>
+</reports>

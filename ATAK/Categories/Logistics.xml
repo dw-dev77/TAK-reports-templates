@@ -1,0 +1,505 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<reports>
+<report type='LOGREP' title='LOGREP Template' visibilityStatus='false' delimiter='&#10;' userCallsign='' userDescription='' dateTime='' dateTimeDescription='' location='' locationDescription='' tags='' showOptions='false' showTags='false' eventScale='' scaleDescription='' importance='' status='None' id='logrep'>
+    <section title='Logistics &amp; Supply Report' role='All' id='logrep_title' selected='false'>
+        <list title='Report Type' type='dropdown' required='true'>
+            <option type='checkbox' value='false' required='' selected='false' title='Status Update'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Resupply Request'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Combined Status &amp; Resupply'/>
+        </list>
+        <option type='dateTime' required='true' title='DTG' value='' id='logrep_dtg'/>
+        <option type='string' required='true' title='Reporting Unit / Element ID' value='' id='logrep_element_id'/>
+        <option type='string' required='false' title='Reporting Personnel' value='' id='logrep_reporting_personnel'/>
+        <option type='geometry' required='true' title='Location' value='' id='logrep_location' drawMapItem='false'/>
+        <section title='Personnel Status' role='All' id='logrep_personnel_status' selected='false'>
+            <option type='number' required='false' title='Personnel Present' value='' id='logrep_personnel_present'/>
+            <option type='number' required='false' title='Personnel Available' value='' id='logrep_personnel_available'/>
+            <option type='number' required='false' title='Personnel Unavailable' value='' id='logrep_personnel_unavailable'/>
+        </section>
+        <section title='Supply Status' role='All' id='logrep_supply_status' selected='false'>
+            <option type='number' required='false' title='Water Endurance' value='' unitOptions='&#34;Days&#34;' id='logrep_water_endurance'/>
+            <option type='number' required='false' title='Food Endurance' value='' unitOptions='&#34;Days&#34;' id='logrep_food_endurance'/>
+            <option type='number' required='false' title='Battery State of Charge' value='' unitOptions='&#34;%&#34;' id='logrep_battery_state_of_charge'/>
+            <option type='number' required='false' title='Fuel Quantity On Hand' value='' unitOptions='&#34;L&#34;,&#34;US gal&#34;' id='logrep_fuel_quantity'/>
+            <list title='Medical Supplies' type='dropdown' required='false'>
+                <option type='checkbox' value='false' required='' selected='false' title='Green (Full)'/>
+                <option type='checkbox' value='false' required='' selected='false' title='Amber (Degraded)'/>
+                <option type='checkbox' value='false' required='' selected='false' title='Red (Critical)'/>
+                <option type='checkbox' value='false' required='' selected='false' title='Black (Depleted)'/>
+                <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
+            </list>
+            <list title='Ammunition' type='dropdown' required='false'>
+                <option type='checkbox' value='false' required='' selected='false' title='Green (Full)'/>
+                <option type='checkbox' value='false' required='' selected='false' title='Amber (Degraded)'/>
+                <option type='checkbox' value='false' required='' selected='false' title='Red (Critical)'/>
+                <option type='checkbox' value='false' required='' selected='false' title='Black (Depleted)'/>
+                <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
+            </list>
+        </section>
+        <section title='Equipment Status' role='All' id='logrep_equipment_status_section' selected='false'>
+            <list title='Overall Equipment Readiness' type='dropdown' required='false'>
+                <option type='checkbox' value='false' required='' selected='false' title='Operational'/>
+                <option type='checkbox' value='false' required='' selected='false' title='Degraded'/>
+                <option type='checkbox' value='false' required='' selected='false' title='Non-operational'/>
+                <option type='checkbox' value='false' required='' selected='false' title='Under Maintenance'/>
+                <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
+            </list>
+                <option type='string' required='false' title='Equipment Status Details' value='' id='logrep_equipment_status_details'/>
+        </section>
+        <section title='Resupply Requirements' role='All' id='logrep_resupply_requirements_section' selected='false'>
+            <option type='string' required='false' title='Request ID / Reference' value='' id='logrep_request_id'/>
+            <list title='Resupply Status' type='dropdown' required='false'>
+                <option type='checkbox' value='false' required='' selected='false' title='Submitted'/>
+                <option type='checkbox' value='false' required='' selected='false' title='Acknowledged'/>
+                <option type='checkbox' value='false' required='' selected='false' title='Approved'/>
+                <option type='checkbox' value='false' required='' selected='false' title='Partially Fulfilled'/>
+                <option type='checkbox' value='false' required='' selected='false' title='Fulfilled'/>
+                <option type='checkbox' value='false' required='' selected='false' title='Rejected'/>
+                <option type='checkbox' value='false' required='' selected='false' title='Cancelled'/>
+                <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
+            </list>
+            <list title='Priority' type='dropdown' required='false'>
+                <option type='checkbox' value='false' required='' selected='false' title='Immediate'/>
+                <option type='checkbox' value='false' required='' selected='false' title='Urgent'/>
+                <option type='checkbox' value='false' required='' selected='false' title='Routine'/>
+            </list>
+            <option type='geometry' required='false' title='Delivery Location' value='' id='logrep_delivery_location' drawMapItem='false'/>
+            <section title='Resupply Line Item 01' role='All' id='logrep_resupply_item_01' selected='false'>
+                <option type='string' required='false' title='Supply / Equipment Required' value='' id='logrep_item_01_name'/>
+                <option type='number' required='false' title='Quantity Required' value='' id='logrep_item_01_quantity'/>
+                <option type='number' required='false' title='Quantity Fulfilled' value='' id='logrep_item_01_quantity_fulfilled'/>
+                <list title='Unit of Measurement' type='dropdown' required='false'>
+                    <option type='checkbox' value='false' required='' selected='false' title='Each (EA)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Piece (PC)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Pair (PR)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Set (SE)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Kit (KT)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Assembly (AY)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Dozen (DZ)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Package (PG)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Box (BX)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Case (CS)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Pallet (PL)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Container'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Bundle (BD)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Bag'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Drum (DR)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Bottle'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Can (CN)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Roll (RO)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Coil (CL)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Gram (g)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Kilogram (kg)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Metric Ton (t)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Liter (L)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Cubic Meter (m³)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='US Gallon (gal)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Meter (m)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Hour (h)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Day (d)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Other'/>
+                </list>
+                <option type='string' required='false' title='Other Unit (Specify)' value='' id='logrep_item_01_custom_unit'/>
+                <option type='string' required='false' title='Additional Requirements / Specifications' value='' id='logrep_item_01_specifications'/>
+            </section>
+            <section title='Resupply Line Item 02' role='All' id='logrep_resupply_item_02' selected='false'>
+                <option type='string' required='false' title='Supply / Equipment Required' value='' id='logrep_item_02_name'/>
+                <option type='number' required='false' title='Quantity Required' value='' id='logrep_item_02_quantity'/>
+                <option type='number' required='false' title='Quantity Fulfilled' value='' id='logrep_item_02_quantity_fulfilled'/>
+                <list title='Unit of Measurement' type='dropdown' required='false'>
+                    <option type='checkbox' value='false' required='' selected='false' title='Each (EA)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Piece (PC)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Pair (PR)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Set (SE)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Kit (KT)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Assembly (AY)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Dozen (DZ)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Package (PG)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Box (BX)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Case (CS)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Pallet (PL)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Container'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Bundle (BD)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Bag'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Drum (DR)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Bottle'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Can (CN)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Roll (RO)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Coil (CL)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Gram (g)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Kilogram (kg)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Metric Ton (t)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Liter (L)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Cubic Meter (m³)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='US Gallon (gal)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Meter (m)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Hour (h)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Day (d)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Other'/>
+                </list>
+                <option type='string' required='false' title='Other Unit (Specify)' value='' id='logrep_item_02_custom_unit'/>
+                <option type='string' required='false' title='Additional Requirements / Specifications' value='' id='logrep_item_02_specifications'/>
+            </section>
+            <section title='Resupply Line Item 03' role='All' id='logrep_resupply_item_03' selected='false'>
+                <option type='string' required='false' title='Supply / Equipment Required' value='' id='logrep_item_03_name'/>
+                <option type='number' required='false' title='Quantity Required' value='' id='logrep_item_03_quantity'/>
+                <option type='number' required='false' title='Quantity Fulfilled' value='' id='logrep_item_03_quantity_fulfilled'/>
+                <list title='Unit of Measurement' type='dropdown' required='false'>
+                    <option type='checkbox' value='false' required='' selected='false' title='Each (EA)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Piece (PC)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Pair (PR)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Set (SE)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Kit (KT)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Assembly (AY)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Dozen (DZ)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Package (PG)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Box (BX)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Case (CS)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Pallet (PL)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Container'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Bundle (BD)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Bag'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Drum (DR)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Bottle'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Can (CN)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Roll (RO)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Coil (CL)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Gram (g)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Kilogram (kg)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Metric Ton (t)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Liter (L)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Cubic Meter (m³)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='US Gallon (gal)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Meter (m)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Hour (h)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Day (d)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Other'/>
+                </list>
+                <option type='string' required='false' title='Other Unit (Specify)' value='' id='logrep_item_03_custom_unit'/>
+                <option type='string' required='false' title='Additional Requirements / Specifications' value='' id='logrep_item_03_specifications'/>
+            </section>
+            <section title='Resupply Line Item 04' role='All' id='logrep_resupply_item_04' selected='false'>
+                <option type='string' required='false' title='Supply / Equipment Required' value='' id='logrep_item_04_name'/>
+                <option type='number' required='false' title='Quantity Required' value='' id='logrep_item_04_quantity'/>
+                <option type='number' required='false' title='Quantity Fulfilled' value='' id='logrep_item_04_quantity_fulfilled'/>
+                <list title='Unit of Measurement' type='dropdown' required='false'>
+                    <option type='checkbox' value='false' required='' selected='false' title='Each (EA)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Piece (PC)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Pair (PR)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Set (SE)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Kit (KT)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Assembly (AY)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Dozen (DZ)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Package (PG)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Box (BX)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Case (CS)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Pallet (PL)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Container'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Bundle (BD)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Bag'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Drum (DR)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Bottle'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Can (CN)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Roll (RO)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Coil (CL)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Gram (g)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Kilogram (kg)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Metric Ton (t)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Liter (L)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Cubic Meter (m³)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='US Gallon (gal)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Meter (m)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Hour (h)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Day (d)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Other'/>
+                </list>
+                <option type='string' required='false' title='Other Unit (Specify)' value='' id='logrep_item_04_custom_unit'/>
+                <option type='string' required='false' title='Additional Requirements / Specifications' value='' id='logrep_item_04_specifications'/>
+            </section>
+            <section title='Resupply Line Item 05' role='All' id='logrep_resupply_item_05' selected='false'>
+                <option type='string' required='false' title='Supply / Equipment Required' value='' id='logrep_item_05_name'/>
+                <option type='number' required='false' title='Quantity Required' value='' id='logrep_item_05_quantity'/>
+                <option type='number' required='false' title='Quantity Fulfilled' value='' id='logrep_item_05_quantity_fulfilled'/>
+                <list title='Unit of Measurement' type='dropdown' required='false'>
+                    <option type='checkbox' value='false' required='' selected='false' title='Each (EA)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Piece (PC)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Pair (PR)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Set (SE)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Kit (KT)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Assembly (AY)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Dozen (DZ)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Package (PG)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Box (BX)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Case (CS)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Pallet (PL)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Container'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Bundle (BD)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Bag'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Drum (DR)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Bottle'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Can (CN)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Roll (RO)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Coil (CL)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Gram (g)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Kilogram (kg)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Metric Ton (t)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Liter (L)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Cubic Meter (m³)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='US Gallon (gal)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Meter (m)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Hour (h)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Day (d)'/>
+                    <option type='checkbox' value='false' required='' selected='false' title='Other'/>
+                </list>
+                <option type='string' required='false' title='Other Unit (Specify)' value='' id='logrep_item_05_custom_unit'/>
+                <option type='string' required='false' title='Additional Requirements / Specifications' value='' id='logrep_item_05_specifications'/>
+            </section>
+        </section>
+        <option type='string' required='false' title='Remarks' value='' id='logrep_remarks'/>
+    </section>
+</report>
+<report type='INFRAREP' title='INFRAREP Template' visibilityStatus='false' delimiter='&#10;' userCallsign='' userDescription='' dateTime='' dateTimeDescription='' location='' locationDescription='' tags='' showOptions='false' showTags='false' eventScale='' scaleDescription='' importance='' status='None' id='infrarep'>
+    <section title='Infrastructure Information' role='All' id='infrarep_information' selected='false'>
+            <option type='dateTime' required='true' title='Assessment DTG' value='' id='infrarep_dtg'/>
+            <option type='geometry' required='true' title='Infrastructure Location' value='' id='infrarep_location' drawMapItem='false'/>
+        <list title='Infrastructure Category' type='dropdown' required='true'>
+            <option type='checkbox' value='false' required='' selected='false' title='Power Generation / Distribution'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Energy Storage Facility'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Water Supply / Treatment'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Fuel Storage / Distribution'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Communications'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Data Center / IT Infrastructure'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Transportation / Road Infrastructure'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Railway Infrastructure'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Port / Maritime Infrastructure'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Airport / Aviation Infrastructure'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Medical / Healthcare Facility'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Government / Administrative Facility'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Military / Defense Facility'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Industrial Facility'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Storage / Logistics Facility'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Other / Unidentified'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
+        </list>
+            <option type='string' required='false' title='Asset / Facility Name' value='' id='infrarep_asset_name'/>
+            <option type='string' required='false' title='Infrastructure Description' value='' id='infrarep_description'/>
+    </section>
+    <section title='Operational Status' role='All' id='infrarep_operational_status' selected='false'>
+        <list title='Current Operational Status' type='dropdown' required='true'>
+            <option type='checkbox' value='false' required='' selected='false' title='Operational'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Degraded'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Partially Operational'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Non-Operational'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Temporarily Closed'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Under Maintenance'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Under Repair / Restoration'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Not Assessed'/>
+        </list>
+        <list title='Service Availability' type='dropdown' required='false'>
+            <option type='checkbox' value='false' required='' selected='false' title='Fully Available'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Partially Available'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unavailable'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Intermittent'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Not Assessed'/>
+        </list>
+            <option type='string' required='false' title='Operational Status Description' value='' id='infrarep_status_description'/>
+    </section>
+    <section title='Utilities &amp; Services' role='All' id='infrarep_utilities_services' selected='false'>
+        <list title='Electricity Supply' type='dropdown' required='false'>
+            <option type='checkbox' value='false' required='' selected='false' title='Available'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Degraded'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unavailable'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Intermittent'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Not Applicable'/>
+        </list>
+        <list title='Water Supply' type='dropdown' required='false'>
+            <option type='checkbox' value='false' required='' selected='false' title='Available'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Degraded'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unavailable'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Intermittent'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Not Applicable'/>
+        </list>
+        <list title='Fuel Supply' type='dropdown' required='false'>
+            <option type='checkbox' value='false' required='' selected='false' title='Available'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Degraded'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unavailable'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Intermittent'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Not Applicable'/>
+        </list>
+        <list title='Communications' type='dropdown' required='false'>
+            <option type='checkbox' value='false' required='' selected='false' title='Available'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Degraded'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unavailable'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Intermittent'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Not Applicable'/>
+        </list>
+        <list title='Sanitation / Waste' type='dropdown' required='false'>
+            <option type='checkbox' value='false' required='' selected='false' title='Available'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Degraded'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unavailable'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Intermittent'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Not Applicable'/>
+        </list>
+            <option type='string' required='false' title='Other Services / Utilities' value='' id='infrarep_other_services'/>
+    </section>
+    <section title='Accessibility &amp; Safety' role='All' id='infrarep_access_safety' selected='false'>
+        <list title='Accessibility Status' type='dropdown' required='false'>
+            <option type='checkbox' value='false' required='' selected='false' title='Fully Accessible'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Restricted Access'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Limited Access'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Inaccessible'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Not Assessed'/>
+        </list>
+        <list title='Hazard Assessment' type='dropdown' required='false'>
+            <option type='checkbox' value='false' required='' selected='false' title='Hazards Observed'/>
+            <option type='checkbox' value='false' required='' selected='false' title='No Hazards Observed'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Not Assessed'/>
+        </list>
+        <list title='Observed Hazards / Conditions' required='false' multiple='true' type='checkbox'>
+            <option type='checkbox' value='false' required='' selected='false' title='Structural Instability'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Structural Damage / Collapse'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Fire / Smoke'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Flooding / Water Damage'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Electrical Hazard'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Chemical / Toxic Hazard'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unexploded Ordnance / Explosive Hazard'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Environmental Hazard'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Other Observed Hazard'/>
+        </list>
+            <option type='string' required='false' title='Access Restrictions / Safety Details' value='' id='infrarep_access_safety_details'/>
+    </section>
+    <section title='Capacity &amp; Additional Information' role='All' id='infrarep_capacity_additional' selected='false'>
+            <option type='number' required='false' title='Estimated Capacity' value='' id='infrarep_estimated_capacity'/>
+            <option type='number' required='false' title='Estimated Current Usage' value='' id='infrarep_current_usage'/>
+            <option type='string' required='false' title='Capacity / Usage Unit' value='' id='infrarep_capacity_unit'/>
+            <option type='string' required='false' title='Capacity / Usage Details' value='' id='infrarep_capacity_details'/>
+            <option type='string' required='false' title='Support Requirements' value='' id='infrarep_support_requirements'/>
+            <option type='string' required='false' title='Remarks' value='' id='infrarep_remarks'/>
+    </section>
+</report>
+<report type='ROUTEREP' title='ROUTEREP Template' visibilityStatus='false' delimiter='&#10;' userCallsign='' userDescription='' dateTime='' dateTimeDescription='' location='' locationDescription='' tags='' showOptions='false' showTags='false' eventScale='' scaleDescription='' importance='' status='None' id='routerep'>
+    <section title='Route Information' role='All' id='routerep_information' selected='false'>
+            <option type='dateTime' required='true' title='Assessment DTG' value='' id='routerep_dtg'/>
+            <option type='route' required='true' title='Route / Segment' value='' id='routerep_route'/>
+            <option type='string' required='false' title='Route Designation / Name' value='' id='routerep_designation'/>
+        <list title='Route Type' required='true' multiple='true' type='checkbox'>
+            <option type='checkbox' value='false' required='' selected='false' title='Primary Route'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Alternate Route'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Diversion / Detour'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Supply Route'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Evacuation Route'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Access Route'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Local / Secondary Route'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Other / Unspecified'/>
+        </list>
+            <option type='string' required='false' title='Route Description' value='' id='routerep_description'/>
+    </section>
+    <section title='Route Condition' role='All' id='routerep_condition' selected='false'>
+        <list title='Route Status' type='dropdown' required='true'>
+            <option type='checkbox' value='false' required='' selected='false' title='Open'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Restricted'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Partially Blocked'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Blocked'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Impassable'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Not Assessed'/>
+        </list>
+        <list title='Surface Type' type='dropdown' required='false'>
+            <option type='checkbox' value='false' required='' selected='false' title='Paved / Asphalt'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Concrete'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Gravel'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Dirt / Earth'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Sand'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Rock / Rough Terrain'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Mixed Surface'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Other / Unspecified'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Not Assessed'/>
+        </list>
+        <list title='Surface Condition' type='dropdown' required='false'>
+            <option type='checkbox' value='false' required='' selected='false' title='Good'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Degraded'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Poor'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Damaged'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Uneven / Deformed'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Eroded / Washed Out'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Flooded / Waterlogged'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Snow / Ice Covered'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Not Assessed'/>
+        </list>
+            <option type='string' required='false' title='Route Condition Description' value='' id='routerep_condition_description'/>
+    </section>
+    <section title='Trafficability' role='All' id='routerep_trafficability' selected='false'>
+        <list title='Suitable Movement Categories' required='false' multiple='true' type='checkbox'>
+            <option type='checkbox' value='false' required='' selected='false' title='Dismounted Personnel'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Motorcycles'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Light Wheeled Vehicles'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Heavy Wheeled Vehicles'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Tracked Vehicles'/>
+        </list>
+        <list title='Movement Restrictions' required='false' multiple='true' type='checkbox'>
+            <option type='checkbox' value='false' required='' selected='false' title='Width Restriction'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Height Restriction'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Weight / Load Restriction'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Speed Restriction'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Single-Lane Movement'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Time-Based Restriction'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Other / Unspecified'/>
+        </list>
+            <option type='string' required='false' title='Trafficability Details' value='' id='routerep_trafficability_details'/>
+    </section>
+    <section title='Obstacles &amp; Hazards' role='All' id='routerep_obstacles_hazards' selected='false'>
+        <list title='Obstacle Assessment' type='dropdown' required='false'>
+            <option type='checkbox' value='false' required='' selected='false' title='Obstacles Observed'/>
+            <option type='checkbox' value='false' required='' selected='false' title='No Obstacles Observed'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Not Assessed'/>
+        </list>
+        <list title='Observed Obstacles' required='false' multiple='true' type='checkbox'>
+            <option type='checkbox' value='false' required='' selected='false' title='Road Debris'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Damaged / Destroyed Infrastructure'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Bridge / Culvert Damage'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Crater / Road Surface Collapse'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Security Barrier / Physical Blockage'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Abandoned / Disabled Vehicles'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Flooding / Standing Water'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Landslide / Rockfall'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Vegetation / Fallen Trees'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unexploded Ordnance / Explosive Hazard'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Road Closure / Checkpoint'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Other Observed Obstacle'/>
+        </list>
+           <list title='Environmental Hazard Assessment' type='dropdown' required='false'>
+            <option type='checkbox' value='false' required='' selected='false' title='Hazards Observed'/>
+            <option type='checkbox' value='false' required='' selected='false' title='No Hazards Observed'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Not Assessed'/>
+        </list>
+        <list title='Environmental / Safety Hazards' required='false' multiple='true' type='checkbox'>
+            <option type='checkbox' value='false' required='' selected='false' title='Poor Visibility'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Severe Weather'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unstable Ground / Subsidence'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Fire / Smoke'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Chemical / Toxic Hazard'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Other Observed Hazard'/>
+        </list>
+            <option type='string' required='false' title='Obstacle / Hazard Description' value='' id='routerep_obstacle_description'/>
+    </section>
+    <section title='Additional Information' role='All' id='routerep_additional_info' selected='false'>
+            <option type='number' required='false' title='Estimated Traversal Delay' value='' unitOptions='&#34;min&#34;,&#34;h&#34;,&#34;d&#34;' id='routerep_estimated_delay'/>
+            <option type='string' required='false' title='Observed Traffic / Movement Conditions' value='' id='routerep_traffic_conditions'/>
+            <option type='string' required='false' title='Support Requirements' value='' id='routerep_support_requirements'/>
+            <option type='string' required='false' title='Remarks' value='' id='routerep_remarks'/>
+    </section>
+</report>
+</reports>

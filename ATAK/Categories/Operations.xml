@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<reports>
+<report type='SITREP' title='SITREP Template' visibilityStatus='false' delimiter='&#10;' userCallsign='' userDescription='' dateTime='' dateTimeDescription='' location='' locationDescription='' tags='' showOptions='false' showTags='false' eventScale='' scaleDescription='' importance='' status='None' id='sitrep'>
+    <section title='Situation Report' role='All' id='sitrep_title' selected='false'>
+        <option type='dateTime' required='true' title='DTG' value='' id='sitrep_dtg'/>
+        <option type='string' required='true' title='Situation Overview' value='' id='sitrep_situation_overview'/>
+        <option type='string' required='false' title='Opposing Forces' value='' id='sitrep_opposing_forces'/>
+        <option type='string' required='true' title='Friendly Forces' value='' id='sitrep_friendly_forces'/>
+        <option type='string' required='false' title='Incidents / Observations' value='' id='sitrep_incidents_observations'/>
+        <option type='string' required='false' title='Current Tasks / Planned Actions' value='' id='sitrep_current_tasks_planned_actions'/>
+        <option type='string' required='false' title='Logistics &#38; Administration' value='' id='sitrep_logistics_administration'/>
+        <option type='string' required='false' title='Command &#38; Signal' value='' id='sitrep_command_signal'/>
+        <option type='string' required='false' title='Assessment' value='' id='sitrep_assessment'/>
+        <option type='string' required='false' title='Remarks' value='' id='sitrep_remarks'/>
+    </section>
+</report>
+<report type='SALUTE' title='SALUTE Template' visibilityStatus='false' delimiter='&#10;' userCallsign='' userDescription='' dateTime='' dateTimeDescription='' location='' locationDescription='' tags='' showOptions='false' showTags='false' eventScale='' scaleDescription='' importance='' status='None' id='salute'>
+    <section title='SALUTE Information' role='All' id='salute_title' selected='false'>
+        <option type='string' required='true' title='Size' value='' id='salute_size'/>
+        <option type='string' required='true' title='Activity' value='' id='salute_activity'/>
+        <option type='geometry' required='true' title='Location' value='' id='salute_location' drawMapItem='false'/>
+        <option type='string' required='true' title='Unit' value='' id='salute_unit'/>
+        <option type='dateTime' required='true' title='Time Observed' value='' id='salute_time_observed'/>
+        <option type='string' required='true' title='Equipment' value='' id='salute_equipment'/>
+        <option type='string' required='false' title='Remarks' value='' id='salute_remarks'/>
+    </section>
+</report>
+<report type='CONTACTREP' title='CONTACTREP Template' visibilityStatus='false' delimiter='&#10;' userCallsign='' userDescription='' dateTime='' dateTimeDescription='' location='' locationDescription='' tags='' showOptions='false' showTags='false' eventScale='' scaleDescription='' importance='' status='None' id='contactrep'>
+    <section title='Contact Information' role='All' id='contactrep_information' selected='false'>
+            <option type='dateTime' required='true' title='Time of Contact' value='' id='contactrep_dtg'/>
+            <option type='geometry' required='true' title='Contact Location' value='' id='contactrep_location' drawMapItem='false'/>
+        <list title='Contact Type' required='true' multiple='true' type='checkbox'>
+            <option type='checkbox' value='false' required='' selected='false' title='Personnel'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Animal / Working Animal'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Vehicle'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Aircraft'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Vessel'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unmanned Aerial System (UAS)'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unmanned Ground System (UGS)'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unmanned Surface Vehicle (USV)'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unmanned Underwater Vehicle (UUV)'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Position / Installation'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Equipment / Weapon System'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Other'/>
+        </list>
+            <option type='number' required='false' title='Estimated Contact Count' value='' id='contactrep_contact_count'/>
+        <list title='Identification Confidence' type='dropdown' required='false'>
+            <option type='checkbox' value='false' required='' selected='false' title='Confirmed'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Probable'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Possible'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unidentified'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unable to Determine'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Not Assessed'/>
+        </list>
+    </section>
+    <section title='Contact Observations' role='All' id='contactrep_observations' selected='false'>
+        <list title='Contact Activity' required='false' multiple='true' type='checkbox'>
+            <option type='checkbox' value='false' required='' selected='false' title='Stationary'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Moving'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Approaching'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Withdrawing'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Maneuvering'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Patrolling'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Searching'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Observing'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Conducting Surveillance'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Transmitting / Communicating'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Engaging / Firing'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Other'/>
+        </list>
+            <option type='rangeBearing' required='false' title='Movement Direction / Bearing' value='' id='contactrep_movement_direction_bearing'/>
+            <option type='string' required='false' title='Contact Description' value='' id='contactrep_contact_description'/>
+            <option type='string' required='false' title='Additional Observations' value='' id='contactrep_observations_description'/>
+    </section>
+    <section title='Own Actions &amp; Outcome' role='All' id='contactrep_actions_outcome' selected='false'>
+        <list title='Own Actions' required='false' multiple='true' type='checkbox'>
+            <option type='checkbox' value='false' required='' selected='false' title='Observed / Monitored'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Tracked'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Reported to Higher HQ'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Challenged'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Warned'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Attempted Interception'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Intercepted'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Engaged Contact'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Requested Support'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Other'/>
+        </list>
+        <list title='Engagement Status' type='dropdown' required='false'>
+            <option type='checkbox' value='false' required='' selected='false' title='No Engagement'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Engagement Initiated'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Engagement Ongoing'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Engagement Terminated'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Not Applicable'/>
+        </list>
+        <list title='Contact Outcome' type='dropdown' required='false'>
+            <option type='checkbox' value='false' required='' selected='false' title='Contact Maintained'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Contact Lost'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Contact Withdrew'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Contact Departed Area'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Threat Neutralized'/>
+            <option type='checkbox' value='false' required='' selected='false' title='Unknown / Undetermined'/>
+        </list>
+            <option type='string' required='false' title='Support Required / Requested' value='' id='contactrep_support_required'/>
+            <option type='string' required='false' title='Remarks' value='' id='contactrep_remarks'/>
+    </section>
+</report>
+</reports>
