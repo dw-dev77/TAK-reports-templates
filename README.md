@@ -5,7 +5,7 @@ A collection of XML-based operational reporting templates for [TAK](https://tak.
 Designed for practical field use, with structured reporting fields to capture relevant operational information.
 
 [![Latest Release](https://img.shields.io/github/v/release/dw-dev77/ATAK-reports-templates?display_name=tag&style=for-the-badge)](https://github.com/dw-dev77/ATAK-reports-templates/releases/latest)
-![ATAK](https://img.shields.io/badge/ATAK-5.6.0%2B-green?style=for-the-badge)
+![ATAK](https://img.shields.io/badge/ATAK-5.6.0%2B-green?style=for-the-badge&color=2E8B57)
 
 ## Intended Use
 
