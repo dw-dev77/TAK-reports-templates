@@ -9,7 +9,7 @@ Designed for practical field use, with structured reporting fields to capture re
 
 ## Intended Use
 
-These templates are designed as a structured field-data collection layer for ATAK and WinTAK. 
+These templates are designed as a structured field-data collection framework for ATAK and WinTAK. 
 They support the collection of operational information that can subsequently be reviewed, validated, consolidated, and transferred into applicable organizational, national, or alliance reporting formats.
 
 The templates are customizable implementations intended to support operational reporting workflows. They do not replace official reporting procedures or constitute formally adopted military reporting forms.
@@ -22,8 +22,8 @@ Separate implementations are provided for ATAK and WinTAK, with platform-specifi
 
 | Platform | Version Tested | Implementation |
 | :--- | :--- | :--- |
-| ATAK | 5.8.0 | Templates organized into five custom categories and individual XML templates |
-| WinTAK | 5.8.0 | Templates organized into five custom categories |
+| ATAK | 5.8.0 | Five custom categories and standalone XML templates |
+| WinTAK | 5.8.0 | Five custom categories |
 
 **Categories**
 
@@ -33,11 +33,11 @@ Separate implementations are provided for ATAK and WinTAK, with platform-specifi
 | Intelligence | INTREP, BDAREP, TALON |
 | Signals | LINKREP, COMREP |
 | Logistics | LOGREP, INFRAREP, ROUTEREP |
-| Hazards | METHANE, CBRNREP, UXO / IED |
+| Hazards | METHANE, CBRNREP, UXO/IED |
 
 Both implementations follow consistent reporting structures and information requirements, while accommodating differences in platform capabilities.
 
-### Maintenance
+## Maintenance
 
 WinTAK templates are maintained as a stable release. Ongoing development and new features will primarily target ATAK.
 
@@ -50,7 +50,7 @@ WinTAK templates are maintained as a stable release. Ongoing development and new
 | **INTREP** | Intelligence reporting, including observations, collection information, analytical assessments, and Admiralty Code ratings. |
 | **LINKREP** | Tactical communications link status, covering affected nodes, transport media, connectivity, signal quality, and operational impact. |
 | **LOGREP** | Logistics reporting covering personnel, supplies, equipment readiness, and structured resupply requests with up to five line items. |
-| **UXO / IED** | Explosive hazard reporting based on the 9-Line format. |
+| **UXO/IED** | Explosive hazard reporting based on the 9-Line format. |
 | **TALON** | C-UAS reporting covering UAS characteristics, activity, location, control links, altitude, payload, and other observations. |
 | **COMREP** | Communications observations, including frequencies, signal characteristics, direction of arrival, interference, and suspected or confirmed jamming. |
 | **METHANE** | Major incident reporting covering incident identification, hazards, access, emergency services, resources, and MASCAL casualty counts. |
@@ -134,7 +134,7 @@ Custom templates should be tested in their intended platform and version.
 
 ## Testing and Compatibility
 
-All templates have been loaded and tested in their respective supported versions.
+All templates have been loaded and tested in the platform versions listed above.
 
 Testing covers:
 
