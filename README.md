@@ -18,18 +18,18 @@ Separate implementations are provided for ATAK and WinTAK, with platform-specifi
 
 | Platform | Version Tested | Implementation |
 | :--- | :--- | :--- |
-| ATAK | 5.8.0 | Individual XML templates |
+| ATAK | 5.8.0 | Templates organized into five custom categories and individual XML templates |
 | WinTAK | 5.8.0 | Templates organized into five custom categories |
 
-**WinTAK Categories**
+**Categories**
 
 | Category | Templates |
 | :--- | :--- |
-| OPS | SITREP, SALUTE, CONTACTREP |
-| INTEL | INTREP, BDAREP, TALON |
-| SIGNALS | LINKREP, COMREP |
-| LOG | LOGREP, INFRAREP, ROUTEREP |
-| HAZARDS | METHANE, CBRNREP, UXO / IED |
+| Operations | SITREP, SALUTE, CONTACTREP |
+| Intelligence | INTREP, BDAREP, TALON |
+| Signals | LINKREP, COMREP |
+| Logistics | LOGREP, INFRAREP, ROUTEREP |
+| Hazards | METHANE, CBRNREP, UXO / IED |
 
 Both implementations follow consistent reporting structures and information requirements, while accommodating differences in platform capabilities.
 
@@ -88,15 +88,21 @@ These templates require the `Reports` plugin.
 
 ### ATAK
 
-1. Ensure the Reports plugin is installed and enabled.
-2. Create the following directory if it does not exist:
+1. Ensure the **Reports plugin** is installed and enabled.
+
+2. **Categorised templates:** Copy the category XML files into:
+
+   ```text
+   /sdcard/atak/tools/reports/templates/
+   ```
+
+3. **Standalone templates:** Copy individual report `.xml` files into the `custom` subdirectory:
 
    ```text
    /sdcard/atak/tools/reports/templates/custom/
    ```
 
-3. Copy the ATAK `.xml` files into the `custom` directory.
-4. Open the Reports plugin and select the desired template.
+4. Open the Reports plugin and select the desired report template.
 
 ### WinTAK
 
