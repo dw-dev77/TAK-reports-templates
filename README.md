@@ -9,7 +9,8 @@ Designed for practical field use, with structured reporting fields to capture re
 
 ## Intended Use
 
-These templates are designed as a structured field-data collection layer for ATAK and WinTAK. They support the collection of operational information that can subsequently be reviewed, validated, consolidated, and transferred into applicable organizational, national, or alliance reporting formats.
+These templates are designed as a structured field-data collection layer for ATAK and WinTAK. 
+They support the collection of operational information that can subsequently be reviewed, validated, consolidated, and transferred into applicable organizational, national, or alliance reporting formats.
 
 The templates are customizable implementations intended to support operational reporting workflows. They do not replace official reporting procedures or constitute formally adopted military reporting forms.
 
