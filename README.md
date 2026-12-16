@@ -36,6 +36,10 @@ Separate implementations are provided for ATAK and WinTAK, with platform-specifi
 
 Both implementations follow consistent reporting structures and information requirements, while accommodating differences in platform capabilities.
 
+### Maintenance
+
+WinTAK templates are maintained as a stable release. Ongoing development and new features will primarily target ATAK.
+
 ## Included Templates
 
 | Template | Description |
