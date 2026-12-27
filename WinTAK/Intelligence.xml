@@ -240,7 +240,7 @@
           <option title="Civilian Property" required="false" />
           <option title="Environmental Damage" required="false" />
        </list>
-       <list title="Collateral Damage Assessment" required="false" multiple="true">
+       <list title="Collateral Damage Assessment" required="false">
           <option title="Damage Confirmed" required="false" />
           <option title="Damage Suspected" required="false" />
           <option title="No Additional Damage Observed" required="false" />
@@ -306,7 +306,7 @@
       </list>
           <option title="Location" required="true" type="geometry" />
           <option title="Orientation (Bearing / Heading)" required="false" type="rangeBearing" />
-      <list title="Noise Intensity" required="false" multiple="true">
+      <list title="Noise Intensity" required="false">
           <option title="Loud" required="false" />
           <option title="Moderate" required="false" />
           <option title="Low / Faint" required="false" />
