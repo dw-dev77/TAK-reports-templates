@@ -357,7 +357,7 @@
           <option title="Unknown / Undetermined" required="false" />
           <option title="Not Assessed" required="false" />
       </list>
-      <list title="Observed Hazards / Conditions" required="false">
+      <list title="Observed Hazards / Conditions" required="false" multiple="true">
           <option title="Structural Instability" required="false" />
           <option title="Structural Damage / Collapse" required="false" />
           <option title="Fire / Smoke" required="false" />
