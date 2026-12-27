@@ -2,100 +2,100 @@
 <reports>
  <report type="LINKREP">
     <section title="Tactical Link Status Report" invert="False" role="All">
-      <option format="MM dd yyyy HH:mm" type="dateTime" required="true" title="DTG" />
-      <option title="Reporting Station / Callsign" required="true" type="string" />
-      <option title="Affected Node / Target Station" required="true" type="string" />
-      <option title="Node Location" required="false" type="geometry" />
+        <option format="MM dd yyyy HH:mm" type="dateTime" required="true" title="DTG" />
+        <option title="Reporting Station / Callsign" required="true" type="string" />
+        <option title="Affected Node / Target Station" required="true" type="string" />
+        <option title="Node Location" required="false" type="geometry" />
       <list title="Link Status" required="true">
-        <option title="Active" required="false" type="string" />
-        <option title="Degraded" required="false" type="string" />
-        <option title="Dropped" required="false" type="string" />
-        <option title="Intermittent" required="false" type="string" />
-        <option title="Unknown / Undetermined" required="false" type="string" />
+        <option title="Active" required="false" />
+        <option title="Degraded" required="false" />
+        <option title="Dropped" required="false" />
+        <option title="Intermittent" required="false" />
+        <option title="Unknown / Undetermined" required="false" />
       </list>
       <list title="Medium / Transport Type" required="true">
-        <option title="Mesh Network / MANET" required="false" type="string" />
-        <option title="VHF / UHF Radio" required="false" type="string" />
-        <option title="HF Radio" required="false" type="string" />
-        <option title="Tactical Data Link" required="false" type="string" />
-        <option title="Satellite Communications (SATCOM)" required="false" type="string" />
-        <option title="Cellular Network" required="false" type="string" />
-        <option title="Wired / Ethernet" required="false" type="string" />
-        <option title="Fiber Optic" required="false" type="string" />
-        <option title="Microwave / Point-to-Point (LoS)" required="false" type="string" />
-        <option title="Relay / Repeater Network" required="false" type="string" />
-        <option title="Other / Unidentified" required="false" type="string" />
-        <option title="Unknown / Undetermined" required="false" type="string" />
+        <option title="Mesh Network / MANET" required="false" />
+        <option title="VHF / UHF Radio" required="false" />
+        <option title="HF Radio" required="false" />
+        <option title="Tactical Data Link" required="false" />
+        <option title="Satellite Communications (SATCOM)" required="false" />
+        <option title="Cellular Network" required="false" />
+        <option title="Wired / Ethernet" required="false" />
+        <option title="Fiber Optic" required="false" />
+        <option title="Microwave / Point-to-Point (LoS)" required="false" />
+        <option title="Relay / Repeater Network" required="false" />
+        <option title="Other / Unidentified" required="false" />
+        <option title="Unknown / Undetermined" required="false" />
       </list>
-      <option title="Channel / Frequency / Link Identifier" required="false" type="string" />
+        <option title="Channel / Frequency / Link Identifier" required="false" type="string" />
       <list title="Link Quality" required="true">
-        <option title="Good" required="false" type="string" />
-        <option title="Marginal" required="false" type="string" />
-        <option title="No Signal" required="false" type="string" />
-        <option title="Unknown / Undetermined" required="false" type="string" />
+        <option title="Good" required="false" />
+        <option title="Marginal" required="false" />
+        <option title="No Signal" required="false" />
+        <option title="Unknown / Undetermined" required="false" />
       </list>
       <list title="Impact on Operations" required="true">
-        <option title="No Operational Impact" required="false" type="string" />
-        <option title="Reduced Capability" required="false" type="string" />
-        <option title="Degraded Operations" required="false" type="string" />
-        <option title="Loss of Connectivity / Node Isolated" required="false" type="string" />
-        <option title="Unknown / Undetermined" required="false" type="string" />
+        <option title="No Operational Impact" required="false" />
+        <option title="Reduced Capability" required="false" />
+        <option title="Degraded Operations" required="false" />
+        <option title="Loss of Connectivity / Node Isolated" required="false" />
+        <option title="Unknown / Undetermined" required="false" />
       </list>
-      <option title="Remarks" required="false" type="string" />
+        <option title="Remarks" required="false" type="string" />
     </section>
   </report>
   <report type="COMREP">
     <section title="Tactical Communications Report" invert="False" role="All">
-      <option format="MM dd yyyy HH:mm" type="dateTime" required="true" title="DTG" />
-      <option title="Observer Position / Grid" required="true" type="geometry" />
-      <option title="Observed Frequency" required="false" type="number" />
+        <option format="MM dd yyyy HH:mm" type="dateTime" required="true" title="DTG" />
+        <option title="Observer Position / Grid" required="true" type="geometry" />
+        <option title="Observed Frequency" required="false" type="number" />
       <list title="Signal Strength" required="false">
-        <option title="Very Weak" required="false" type="string" />
-        <option title="Weak" required="false" type="string" />
-        <option title="Moderate" required="false" type="string" />
-        <option title="Strong" required="false" type="string" />
-        <option title="Very Strong" required="false" type="string" />
-        <option title="Unknown / Undetermined" required="false" type="string" />
+        <option title="Very Weak" required="false" />
+        <option title="Weak" required="false" />
+        <option title="Moderate" required="false" />
+        <option title="Strong" required="false" />
+        <option title="Very Strong" required="false" />
+        <option title="Unknown / Undetermined" required="false" />
       </list>
       <list title="Signal / Communications Type" required="false">
-        <option title="Analog Voice (AM/FM/SSB)" required="false" type="string" />
-        <option title="Digital LMR (DMR/P25/TETRA/NXDN)" required="false" type="string" />
-        <option title="HF / Tactical Radio Data" required="false" type="string" />
-        <option title="Digital Data / Telemetry (FSK/PSK/LoRa)" required="false" type="string" />
-        <option title="Tactical Data Link" required="false" type="string" />
-        <option title="Cellular Communications (LTE/5G NR)" required="false" type="string" />
-        <option title="WLAN / Wireless Network (Wi-Fi)" required="false" type="string" />
-        <option title="Satellite Communications" required="false" type="string" />
-        <option title="Broadcast / Broadcast Relay" required="false" type="string" />
-        <option title="Navigation / Positioning Signal" required="false" type="string" />
-        <option title="Remote Control / Command Link" required="false" type="string" />
-        <option title="Other Type" required="false" type="string" />
-        <option title="Unknown / Undetermined" required="false" type="string" />
+        <option title="Analog Voice (AM/FM/SSB)" required="false" />
+        <option title="Digital LMR (DMR/P25/TETRA/NXDN)" required="false" />
+        <option title="HF / Tactical Radio Data" required="false" />
+        <option title="Digital Data / Telemetry (FSK/PSK/LoRa)" required="false" />
+        <option title="Tactical Data Link" required="false" />
+        <option title="Cellular Communications (LTE/5G NR)" required="false" />
+        <option title="WLAN / Wireless Network (Wi-Fi)" required="false" />
+        <option title="Satellite Communications" required="false" />
+        <option title="Broadcast / Broadcast Relay" required="false" />
+        <option title="Navigation / Positioning Signal" required="false" />
+        <option title="Remote Control / Command Link" required="false" />
+        <option title="Other Type" required="false" />
+        <option title="Unknown / Undetermined" required="false" />
       </list>
-       <list title="Observed Signal Characteristics" required="false">
-        <option title="Continuous" required="false" type="string" />
-        <option title="Intermittent" required="false" type="string" />
-        <option title="Periodic" required="false" type="string" />
-        <option title="Burst Transmission" required="false" type="string" />
-        <option title="Pulsed" required="false" type="string" />
-        <option title="Other Characteristic" required="false" type="string" />
+      <list title="Observed Signal Characteristics" required="false">
+        <option title="Continuous" required="false" />
+        <option title="Intermittent" required="false" />
+        <option title="Periodic" required="false" />
+        <option title="Burst Transmission" required="false" />
+        <option title="Pulsed" required="false" />
+        <option title="Other Characteristic" required="false" />
       </list>
-      <option title="Direction of Arrival (DOA / Bearing)" required="false" type="rangeBearing" />
+        <option title="Direction of Arrival (DOA / Bearing)" required="false" type="rangeBearing" />
       <list title="ObservedInterference Level" required="false">
-        <option title="None Observed" required="false" type="string" />
-        <option title="Sporadic" required="false" type="string" />
-        <option title="Moderate" required="false" type="string" />
-        <option title="Heavy" required="false" type="string" />
-        <option title="Saturated" required="false" type="string" />
-        <option title="Unknown / Undetermined" required="false" type="string" />
+        <option title="None Observed" required="false" />
+        <option title="Sporadic" required="false" />
+        <option title="Moderate" required="false" />
+        <option title="Heavy" required="false" />
+        <option title="Saturated" required="false" />
+        <option title="Unknown / Undetermined" required="false" />
       </list>
       <list title="Jamming Assessment" required="false">
-        <option title="Not Suspected" required="false" type="string" />
-        <option title="Suspected" required="false" type="string" />
-        <option title="Confirmed" required="false" type="string" />
-        <option title="Unknown / Undetermined" required="false" type="string" />
+        <option title="Not Suspected" required="false" />
+        <option title="Suspected" required="false" />
+        <option title="Confirmed" required="false" />
+        <option title="Unknown / Undetermined" required="false" />
       </list>
-      <option title="Remarks" required="false" type="string" />
+        <option title="Remarks" required="false" type="string" />
     </section>
   </report>
 </reports>
