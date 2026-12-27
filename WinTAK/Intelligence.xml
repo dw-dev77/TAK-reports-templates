@@ -14,7 +14,7 @@
         <option title="Other" required="false" type="string" />
         <option title="Unknown / Undetermined" required="false" type="string" />
       </list>
-      <list title="Source / Collection Origin" required="true">
+      <list title="Reporting Source / Origin" required="true">
         <option title="Own Observation" required="false" type="string" />
         <option title="Friendly Unit Report" required="false" type="string" />
         <option title="Partner Force Report" required="false" type="string" />
@@ -26,19 +26,24 @@
         <option title="Other" required="false" type="string" />
         <option title="Unknown / Undetermined" required="false" type="string" />
       </list>
+    <section title="Target Identification" invert="False" role="All">
       <list title="Target Type" required="false">
         <option title="Personnel" required="false" type="string" />
         <option title="Military Vehicle" required="false" type="string" />
         <option title="Civilian Vehicle" required="false" type="string" />
         <option title="Aircraft" required="false" type="string" />
         <option title="Vessel" required="false" type="string" />
+        <option title="Unmanned Aerial System (UAS)" required="false" type="string" />
+        <option title="Unmanned Ground System (UGS)" required="false" type="string" />
+        <option title="Unmanned Surface Vehicle (USV)" required="false" type="string" />
+        <option title="Unmanned Underwater Vehicle (UUV)" required="false" type="string" />
         <option title="Installation / Facility" required="false" type="string" />
         <option title="Equipment / Material" required="false" type="string" />
         <option title="Multiple / Mixed Targets" required="false" type="string" />
         <option title="Unidentified Target" required="false" type="string" />
         <option title="Other" required="false" type="string" />
       </list>
-      <list title="Assessed Element / Role" required="false">
+      <list title="Assessed Unit Type / Function" required="false">
         <option title="Infantry" required="false" type="string" />
         <option title="Mechanized / Armored" required="false" type="string" />
         <option title="Reconnaissance" required="false" type="string" />
@@ -61,20 +66,24 @@
         <option title="Division+" required="false" type="string" />
         <option title="Unknown / Undetermined" required="false" type="string" />
       </list>
-      <option title="Estimated Personnel / Unit Count" required="false" type="number" />
+      <option title="Estimated Personnel Count" required="false" type="number" />
+      <option title="Estimated Target Count" required="false" type="number" />
+    </section>
+    <section title="Activity &amp; Equipment" invert="False" role="All">
       <list title="Activity Type" required="false">
-        <option title="Advancing / Moving Forward" required="false" type="string" />
+        <option title="Advancing" required="false" type="string" />
         <option title="Defensive Posture / Entrenched" required="false" type="string" />
+        <option title="Engaging / Firing" required="false" type="string" />
         <option title="Withdrawing / Disengaging" required="false" type="string" />
-        <option title="Patrolling / Reconnaissance" required="false" type="string" />
+        <option title="Patrolling" required="false" type="string" />
         <option title="Resupply / Logistics" required="false" type="string" />
-        <option title="Transiting / Movement" required="false" type="string" />
+        <option title="Transiting" required="false" type="string" />
         <option title="Establishing / Occupying Position" required="false" type="string" />
         <option title="Stationary" required="false" type="string" />
         <option title="Other" required="false" type="string" />
         <option title="Unknown / Undetermined" required="false" type="string" />
       </list>
-      <option title="Range &amp; Bearing (Movement)" required="false" type="rangeBearing" />
+      <option title="Range &amp; Bearing to Target" required="false" type="rangeBearing" />
       <list title="Equipment Observed" required="false" multiple="true">
         <option title="Small Arms" required="false" type="string" />
         <option title="Crew-Served Weapons" required="false" type="string" />
@@ -84,8 +93,7 @@
         <option title="Night Vision Equipment" required="false" type="string" />
         <option title="CBRN Protective Equipment" required="false" type="string" />
         <option title="Unmanned Systems" required="false" type="string" />
-        <option title="Other" required="false" type="string" />
-        <option title="Unknown / Undetermined" required="false" type="string" />
+        <option title="Other / Unspecified" required="false" type="string" />
       </list>
       <list title="Personnel Appearance" required="false" multiple="true">
         <option title="Military Uniform" required="false" type="string" />
@@ -93,8 +101,10 @@
         <option title="Mixed Attire" required="false" type="string" />
         <option title="Distinctive Insignia / Identification" required="false" type="string" />
         <option title="Protective Equipment" required="false" type="string" />
-        <option title="Unknown / Undetermined" required="false" type="string" />
+        <option title="Other / Unspecified" required="false" type="string" />
       </list>
+    </section>
+    <section title="Observable Signatures" invert="False" role="All">
       <list title="Signatures Observed" required="false" multiple="true">
         <option title="Radio / Antenna Presence" required="false" type="string" />
         <option title="Electronic Equipment / Components" required="false" type="string" />
@@ -103,9 +113,10 @@
         <option title="Visible Camouflage / Concealment" required="false" type="string" />
         <option title="Physical Fortifications" required="false" type="string" />
         <option title="Vehicle / Equipment Configuration" required="false" type="string" />
-        <option title="Other" required="false" type="string" />
-        <option title="Unknown / Undetermined" required="false" type="string" />
+        <option title="Other / Unspecified" required="false" type="string" />
       </list>
+    </section>
+    <section title="Assessment &amp; Remarks" invert="False" role="All">  
       <list title="Source Reliability" required="true">
         <option title="A - Completely Reliable" required="false" type="string" />
         <option title="B - Usually Reliable" required="false" type="string" />
@@ -127,6 +138,7 @@
       <option title="Assessed Intent" required="false" type="string" />
       <option title="Remarks" required="false" type="string" />
     </section>
+    </section>  
   </report>
   <report type="BDAREP">
     <section title="Assessment Information" invert="False" role="All">
@@ -135,12 +147,12 @@
       <list title="Target Category" required="true">
         <option title="Personnel" required="false" type="string" />
         <option title="Vehicle" required="false" type="string" />
+        <option title="Aircraft" required="false" type="string" />
+        <option title="Vessel" required="false" type="string" />
         <option title="Unmanned Aerial System (UAS)" required="false" type="string" />
         <option title="Unmanned Ground System (UGS)" required="false" type="string" />
         <option title="Unmanned Surface Vehicle (USV)" required="false" type="string" />
         <option title="Unmanned Underwater Vehicle (UUV)" required="false" type="string" />
-        <option title="Aircraft" required="false" type="string" />
-        <option title="Vessel" required="false" type="string" />
         <option title="Building / Structure" required="false" type="string" />
         <option title="Position / Installation" required="false" type="string" />
         <option title="Equipment / System" required="false" type="string" />
@@ -155,6 +167,7 @@
         <option title="Probable" required="false" type="string" />
         <option title="Possible" required="false" type="string" />
         <option title="Unidentified" required="false" type="string" />
+        <option title="Unable to Determine" required="false" type="string" />
         <option title="Not Assessed" required="false" type="string" />
       </list>
       <section title="Physical Damage Assessment" invert="False" role="All">
@@ -174,13 +187,12 @@
           <option title="Thermal Damage" required="false" type="string" />
           <option title="Explosion Damage" required="false" type="string" />
           <option title="Visible Deformation" required="false" type="string" />
+          <option title="Structural Collapse" required="false" type="string" />
           <option title="Component / Equipment Damage" required="false" type="string" />
           <option title="Debris / Fragmentation" required="false" type="string" />
           <option title="Smoke / Burn Marks" required="false" type="string" />
           <option title="Penetration / Impact Damage" required="false" type="string" />
           <option title="Other Observed Damage" required="false" type="string" />
-          <option title="No Damage Indicators Observed" required="false" type="string" />
-          <option title="Unable to Determine" required="false" type="string" />
         </list>
         <option title="Physical Damage Description" required="false" type="string" />
       </section>
@@ -192,6 +204,7 @@
           <option title="Temporarily Unavailable" required="false" type="string" />
           <option title="Unable to Determine" required="false" type="string" />
           <option title="Not Assessed" required="false" type="string" />
+          <option title="Not Applicable" required="false" type="string" />
         </list>
         <list title="Affected Capabilities" required="true" multiple="true">
           <option title="Mobility" required="false" type="string" />
@@ -206,14 +219,16 @@
           <option title="Logistics / Supply" required="false" type="string" />
           <option title="Other / Unspecified" required="false" type="string" />
           <option title="Unable to Determine" required="false" type="string" />
+          <option title="Not Assessed" required="false" type="string" />
+          <option title="Not Applicable" required="false" type="string" />
         </list>
         <list title="Recovery Status" required="false">
-          <option title="Recovery / Repair Underway" required="false" type="string" />
           <option title="Recoverable / Repairable" required="false" type="string" />
           <option title="Recovery / Repair Unlikely" required="false" type="string" />
-          <option title="Beyond Recovery / Repair" required="false" type="string" />
-          <option title="Unknown / Undetermined" required="false" type="string" />
+          <option title="Irrecoverable / Beyond Repair" required="false" type="string" />
+          <option title="Unable to Determine" required="false" type="string" />
           <option title="Not Assessed" required="false" type="string" />
+          <option title="Not Applicable" required="false" type="string" />
         </list>
         <option title="Functional Effects Description" required="false" type="string" />
       </section>
@@ -224,15 +239,21 @@
           <option title="Civilian Infrastructure" required="false" type="string" />
           <option title="Civilian Property" required="false" type="string" />
           <option title="Environmental Damage" required="false" type="string" />
+        </list>
+        <list title="Collateral Damage Assessment" required="false" multiple="true">
+          <option title="Damage Confirmed" required="false" type="string" />
+          <option title="Damage Suspected" required="false" type="string" />
           <option title="No Additional Damage Observed" required="false" type="string" />
           <option title="Unable to Determine" required="false" type="string" />
+          <option title="Not Assessed" required="false" type="string" />
         </list>
-        <option title="Personnel Affected" required="false" type="number" />
+        <option title="Estimated Personnel Casualties" required="false" type="number" />
         <option title="Other Observed Effects" required="false" type="string" />
       </section>
-      <section title="Assessment Sources &amp; Confidence" invert="False" role="All">
+      <section title="Assessment Sources &amp; Remarks" invert="False" role="All">
         <list title="Assessment Source" required="false" multiple="true">
           <option title="Direct Observation" required="false" type="string" />
+          <option title="Ground Survey / Inspection" required="false" type="string" />
           <option title="Aerial Imagery" required="false" type="string" />
           <option title="Ground Imagery" required="false" type="string" />
           <option title="Satellite Imagery" required="false" type="string" />
@@ -272,31 +293,29 @@
         <option title="Unknown / Undetermined" required="false" type="string" />
       </list>
       <list title="Activity" required="true" multiple="true">
-        <option title="Transit / High-Speed Movement" required="false" type="string" />
-        <option title="Hovering / Stationary" required="false" type="string" />
+        <option title="Transit / Movement" required="false" type="string" />
+        <option title="Hovering / Stationary Flight" required="false" type="string" />
         <option title="Target Search / Scanning" required="false" type="string" />
-        <option title="Thermal / Optical Observation" required="false" type="string" />
+        <option title="Sensor Observation" required="false" type="string" />
         <option title="Payload Deployment / Drop" required="false" type="string" />
         <option title="Terminal Dive / Strike" required="false" type="string" />
         <option title="Perched / Grounded" required="false" type="string" />
         <option title="Signal Relay / Communications Relay" required="false" type="string" />
         <option title="Mine Laying / Dispersal" required="false" type="string" />
         <option title="Other Observed Activity" required="false" type="string" />
-        <option title="Unknown / Undetermined" required="false" type="string" />
       </list>
       <option title="Location" required="true" type="geometry" />
-      <option title="Orientation" required="false" type="rangeBearing" />
-      <list title="Noise" required="false" multiple="true">
+      <option title="Orientation (Bearing / Heading)" required="false" type="rangeBearing" />
+      <list title="Noise Intensity" required="false" multiple="true">
         <option title="Loud" required="false" type="string" />
         <option title="Moderate" required="false" type="string" />
         <option title="Low / Faint" required="false" type="string" />
-        <option title="Silent / Not Audible" required="false" type="string" />
+      </list>
+       <list title="Noise Characteristics" required="false" multiple="true">
         <option title="High-Pitched Buzz" required="false" type="string" />
         <option title="Heavy Motor Thrum" required="false" type="string" />
         <option title="Piston / Propeller Engine Hum" required="false" type="string" />
         <option title="Turbine / Jet Engine Noise" required="false" type="string" />
-        <option title="Other Audible Characteristics" required="false" type="string" />
-        <option title="Unknown / Undetermined" required="false" type="string" />
       </list>
       <section title="Supplementary Observations" invert="False" role="All">
         <list title="Group / Formation" required="false">
@@ -318,14 +337,13 @@
           <option title="GNSS-Assisted" required="false" type="string" />
           <option title="Inertial Navigation" required="false" type="string" />
           <option title="Other / Unidentified" required="false" type="string" />
-          <option title="Unknown / Undetermined" required="false" type="string" />
         </list>
         <list title="Estimated Altitude AGL" required="false">
-          <option title="Ultra Low (&lt;15m)" required="false" type="string" />
-          <option title="Very Low (15m-50m)" required="false" type="string" />
-          <option title="Low Altitude (50m-150m)" required="false" type="string" />
-          <option title="Medium Altitude (150m-500m)" required="false" type="string" />
-          <option title="High Altitude (&gt;500m)" required="false" type="string" />
+          <option title="Ultra Low (&lt;15m / &lt;50ft)" required="false" type="string" />
+          <option title="Very Low (15-50m / 50-165ft)" required="false" type="string" />
+          <option title="Low Altitude (50-150m / 165-500ft)" required="false" type="string" />
+          <option title="Medium Altitude (150-500m / 500-1,650ft)" required="false" type="string" />
+          <option title="High Altitude (&gt;500m / &gt;1,650ft)" required="false" type="string" />
           <option title="Unknown / Undetermined" required="false" type="string" />
         </list>
         <list title="Payload Assessment" required="false">
@@ -341,7 +359,6 @@
           <option title="Communications / Relay Equipment" required="false" type="string" />
           <option title="Cargo / Delivery Payload" required="false" type="string" />
           <option title="Other / Unidentified" required="false" type="string" />
-          <option title="Unknown / Undetermined" required="false" type="string" />
         </list>
         <option title="Payload / Equipment Description" required="false" type="string" />
         <list title="Visual Characteristics" required="false" multiple="true">
