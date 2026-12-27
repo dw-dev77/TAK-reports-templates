@@ -14,21 +14,21 @@
         <option title="Unknown / Undetermined" required="false" type="string" />
       </list>
       <list title="Medium / Transport Type" required="true">
-        <option title="Mesh IP / MANET" required="false" type="string" />
+        <option title="Mesh Network / MANET" required="false" type="string" />
         <option title="VHF / UHF Radio" required="false" type="string" />
         <option title="HF Radio" required="false" type="string" />
         <option title="Tactical Data Link" required="false" type="string" />
-        <option title="SatCom" required="false" type="string" />
+        <option title="Satellite Communications (SATCOM)" required="false" type="string" />
         <option title="Cellular Network" required="false" type="string" />
         <option title="Wired / Ethernet" required="false" type="string" />
         <option title="Fiber Optic" required="false" type="string" />
-        <option title="Microwave / PtP LoS" required="false" type="string" />
+        <option title="Microwave / Point-to-Point (LoS)" required="false" type="string" />
         <option title="Relay / Repeater Network" required="false" type="string" />
         <option title="Other / Unidentified" required="false" type="string" />
         <option title="Unknown / Undetermined" required="false" type="string" />
       </list>
-      <option title="Channel / Frequency / Network Identifier" required="false" type="string" />
-      <list title="Signal Quality" required="true">
+      <option title="Channel / Frequency / Link Identifier" required="false" type="string" />
+      <list title="Link Quality" required="true">
         <option title="Good" required="false" type="string" />
         <option title="Marginal" required="false" type="string" />
         <option title="No Signal" required="false" type="string" />
@@ -36,9 +36,9 @@
       </list>
       <list title="Impact on Operations" required="true">
         <option title="No Operational Impact" required="false" type="string" />
-        <option title="Restricted Capability" required="false" type="string" />
-        <option title="Isolated / Loss of Connectivity" required="false" type="string" />
+        <option title="Reduced Capability" required="false" type="string" />
         <option title="Degraded Operations" required="false" type="string" />
+        <option title="Loss of Connectivity / Node Isolated" required="false" type="string" />
         <option title="Unknown / Undetermined" required="false" type="string" />
       </list>
       <option title="Remarks" required="false" type="string" />
@@ -69,11 +69,19 @@
         <option title="Broadcast / Broadcast Relay" required="false" type="string" />
         <option title="Navigation / Positioning Signal" required="false" type="string" />
         <option title="Remote Control / Command Link" required="false" type="string" />
-        <option title="Other / Specialized" required="false" type="string" />
+        <option title="Other Type" required="false" type="string" />
         <option title="Unknown / Undetermined" required="false" type="string" />
       </list>
-      <option title="Direction of Arrival" required="false" type="rangeBearing" />
-      <list title="Interference Level" required="false">
+       <list title="Observed Signal Characteristics" required="false">
+        <option title="Continuous" required="false" type="string" />
+        <option title="Intermittent" required="false" type="string" />
+        <option title="Periodic" required="false" type="string" />
+        <option title="Burst Transmission" required="false" type="string" />
+        <option title="Pulsed" required="false" type="string" />
+        <option title="Other Characteristic" required="false" type="string" />
+      </list>
+      <option title="Direction of Arrival (DOA / Bearing)" required="false" type="rangeBearing" />
+      <list title="ObservedInterference Level" required="false">
         <option title="None Observed" required="false" type="string" />
         <option title="Sporadic" required="false" type="string" />
         <option title="Moderate" required="false" type="string" />
