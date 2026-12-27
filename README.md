@@ -22,7 +22,7 @@ Separate implementations are provided for ATAK and WinTAK, with platform-specifi
 
 | Platform | Version Tested | Implementation |
 | :--- | :--- | :--- |
-| ATAK | 5.8.0 | Five custom categories and standalone XML templates |
+| ATAK | 5.6.0 - 5.8.0 | Five custom categories and standalone XML templates |
 | WinTAK | 5.8.0 | Five custom categories |
 
 **Categories**
