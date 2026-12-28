@@ -47,17 +47,18 @@ WinTAK templates are maintained as a stable release. Ongoing development and new
 | Template | Description |
 | :--- | :--- |
 | **SITREP** | Situation report covering operational status, unit readiness, and mission progress. |
+| **CONTACTREP** | Contact reporting, including location, contact characteristics, observed activity, actions taken, and outcome. |
 | **SALUTE** | Standard observation report (Size, Activity, Location, Unit, Time, Equipment). |
 | **INTREP** | Intelligence reporting, including observations, collection information, analytical assessments, and Admiralty Code ratings. |
-| **LINKREP** | Tactical communications link status, covering affected nodes, transport media, connectivity, signal quality, and operational impact. |
-| **LOGREP** | Logistics reporting covering personnel, supplies, equipment readiness, and structured resupply requests with up to five line items. |
-| **UXO/IED** | Explosive hazard reporting based on the 9-Line format. |
+| **BDAREP** | Battle damage assessment covering physical damage, functional status, affected capabilities, collateral effects, and assessment confidence. |
 | **TALON** | C-UAS reporting covering UAS characteristics, activity, location, control links, altitude, payload, and other observations. |
 | **COMREP** | Communications observations, including frequencies, signal characteristics, direction of arrival, interference, and suspected or confirmed jamming. |
+| **LINKREP** | Tactical communications link status, covering affected nodes, transport media, connectivity, signal quality, and operational impact. |
+| **LOGREP** | Logistics reporting covering personnel, supplies, equipment readiness, and structured resupply requests with up to five line items. |
 | **METHANE** | Major incident reporting covering incident identification, hazards, access, emergency services, resources, and MASCAL casualty counts. |
 | **CBRNREP** | CBRN incident reporting, including hazard detection, agent identification, contamination, exposure, and protective measures. |
-| **CONTACTREP** | Contact reporting, including location, contact characteristics, observed activity, actions taken, and outcome. |
-| **BDAREP** | Battle damage assessment covering physical damage, functional status, affected capabilities, collateral effects, and assessment confidence. |
+| **HAZARDREP** | Hazard reporting covering hazard identification, severity, exposure, affected areas, operational impact, protective measures, response coordination, and monitoring requirements. |
+| **UXO/IED** | Explosive hazard reporting based on the 9-Line format. |
 | **INFRAREP** | Infrastructure status, including operational condition, utilities, accessibility, hazards, capacity, and support requirements. |
 | **ROUTEREP** | Route assessment covering condition, accessibility, trafficability, restrictions, obstacles, and environmental hazards. |
 
