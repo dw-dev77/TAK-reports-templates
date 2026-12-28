@@ -34,7 +34,7 @@ Separate implementations are provided for ATAK and WinTAK, with platform-specifi
 | Intelligence | INTREP, BDAREP, TALON |
 | Signals | LINKREP, COMREP |
 | Logistics | LOGREP, INFRAREP, ROUTEREP |
-| Hazards | METHANE, CBRNREP, UXO/IED |
+| Hazards | METHANE, CBRNREP, HAZARDREP, UXO/IED |
 
 Both implementations follow consistent reporting structures and information requirements, while accommodating differences in platform capabilities.
 
