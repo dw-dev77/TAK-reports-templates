@@ -53,7 +53,7 @@ WinTAK templates are maintained as a stable release. Ongoing development and new
 | **BDAREP** | Battle damage assessment covering physical damage, functional status, affected capabilities, collateral effects, and assessment confidence. |
 | **TALON** | C-UAS reporting covering UAS characteristics, activity, location, control links, altitude, payload, and other observations. |
 | **COMREP** | Communications observations, including frequencies, signal characteristics, direction of arrival, interference, and suspected or confirmed jamming. |
-| **LINKREP** | Tactical communications link status, covering affected nodes, transport media, connectivity, signal quality, and operational impact. |
+| **LINKREP** | Communications link status, covering affected nodes, transport media, connectivity, signal quality, and operational impact. |
 | **LOGREP** | Logistics reporting covering personnel, supplies, equipment readiness, and structured resupply requests with up to five line items. |
 | **METHANE** | Major incident reporting covering incident identification, hazards, access, emergency services, resources, and MASCAL casualty counts. |
 | **CBRNREP** | CBRN incident reporting, including hazard detection, agent identification, contamination, exposure, and protective measures. |
