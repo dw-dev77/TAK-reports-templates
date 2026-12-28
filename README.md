@@ -99,7 +99,7 @@ These templates require the `Reports` plugin.
 
 1. Ensure the **Reports plugin** is installed and enabled.
 
-2. **Categorised templates:** Copy the category XML files into:
+2. **Categorized templates:** Copy the category XML files into:
 
    ```text
    /sdcard/atak/tools/reports/templates/
@@ -115,7 +115,7 @@ These templates require the `Reports` plugin.
 
 ### WinTAK
 
-1. Ensure the Reports plugin is installed and enabled.
+1. Ensure the **Reports plugin** is installed and enabled.
 2. Copy the WinTAK category XML files into:
 
    ```text
