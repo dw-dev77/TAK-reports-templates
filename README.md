@@ -1,4 +1,8 @@
-# TAK Reports Templates
+<p align="center">
+  <img src="assets/banner.png"
+       alt="TAK Reports Templates — Structured Operational Reporting for the TAK Ecosystem"
+       width="100%">
+</p>
 
 A collection of XML-based operational reporting templates for [TAK](https://tak.gov), covering tactical, intelligence, logistics, communications, incident response, and other operational requirements.
 
