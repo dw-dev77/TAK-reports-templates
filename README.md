@@ -34,9 +34,9 @@ Separate implementations are provided for ATAK and WinTAK, with platform-specifi
 
 | Category | Templates |
 | :--- | :--- |
-| Operations | SITREP, SALUTE, CONTACTREP |
+| Operations | SITREP, SALUTE, CONTACTREP, EVACREP |
 | Intelligence | INTREP, BDAREP, TALON |
-| Signals | LINKREP, COMREP |
+| Communications | LINKREP, COMREP |
 | Logistics | LOGREP, INFRAREP, ROUTEREP |
 | Hazards | METHANE, CBRNREP, HAZARDREP, UXO/IED |
 
@@ -60,6 +60,7 @@ Beginning with release **3.1.0**, the WinTAK template collection will be maintai
 | **LINKREP** | Communications link status, covering affected nodes, transport media, connectivity, signal quality, and operational impact. |
 | **LOGREP** | Logistics reporting covering personnel, supplies, equipment readiness, and structured resupply requests with up to five line items. |
 | **METHANE** | Major incident reporting covering incident identification, hazards, access, emergency services, resources, and MASCAL casualty counts. |
+| **EVACREP** | Evacuation reporting covering evacuation scope, affected populations, movement status, transport, routes, reception facilities, assistance requirements, and coordination. |
 | **CBRNREP** | CBRN incident reporting, including hazard detection, agent identification, contamination, exposure, and protective measures. |
 | **HAZARDREP** | Hazard reporting covering hazard identification, severity, exposure, affected areas, operational impact, protective measures, response coordination, and monitoring requirements. |
 | **UXO/IED** | Explosive hazard reporting based on the 9-Line format. |
