@@ -20,67 +20,46 @@ Some templates follow established reporting conventions and terminology. Users s
 
 Separate implementations are provided for ATAK and WinTAK, with platform-specific XML structures and field configurations.
 
-| Platform | Versions Tested | Implementation                                      |
-| :------- | :-------------- | :-------------------------------------------------- |
-| ATAK     | 5.6.0+          | Categorized collections and standalone templates    |
-| WinTAK   | 5.8.0           | Categorized collections and individual template support |
+| Platform | Versions Tested | Implementation |
+| :------- | :-------------- | :------------- |
+| ATAK | 5.6.0 - 5.8.0+ | Categorized collections and standalone templates |
+| WinTAK | 5.8.0+ | Categorized collections and individual templates |
 
-**Template Categories**
-
-| Category       | Templates                            |
-| :------------- | :----------------------------------- |
-| Operations     | SITREP, SALUTE, CONTACTREP, EVACREP  |
-| Intelligence   | INTREP, BDAREP, TALON                |
-| Communications | LINKREP, COMREP                      |
-| Logistics      | LOGREP, INFRAREP, ROUTEREP           |
-| Hazards        | METHANE, CBRNREP, HAZARDREP, UXO/IED |
-
-Both implementations follow consistent reporting principles while accommodating platform-specific capabilities.
+Both implementations share the same 16-template collection across five operational categories, while accommodating platform-specific capabilities.
 
 ## Included Templates
 
-The collection currently includes **16 templates across five operational categories**.
+The collection includes **16 operational reporting templates across five categories**, covering a range of operational, intelligence, support, communications, and incident response requirements.
 
-### Operations
+**Operations (4)**
 
-| Template       | Description                                                                               |
-| :------------- | :---------------------------------------------------------------------------------------- |
-| **SITREP**     | Operational situation, unit readiness, and mission progress.                              |
-| **SALUTE**     | Structured observation reporting: Size, Activity, Location, Unit, Time, and Equipment.    |
-| **CONTACTREP** | Contact location, characteristics, activity, actions, and outcome.                        |
-| **EVACREP**    | Evacuation scope, affected populations, movement, transport, reception, and coordination. |
+SITREP · SALUTE · CONTACTREP · EVACREP
 
-### Intelligence
+Operational status, personnel and unit readiness, observations, contact reporting, and evacuation coordination.
 
-| Template   | Description                                                                                                |
-| :--------- | :--------------------------------------------------------------------------------------------------------- |
-| **INTREP** | Intelligence observations, collection details, analytical assessments, and Admiralty Code ratings.         |
-| **BDAREP** | Physical damage, functional status, affected capabilities, collateral effects, and assessment confidence.  |
-| **TALON**  | C-UAS observations covering UAS characteristics, activity, location, control links, altitude, and payload. |
+**Intelligence (3)**
 
-### Communications
+INTREP · BDAREP · TALON
 
-| Template    | Description                                                                                                         |
-| :---------- | :------------------------------------------------------------------------------------------------------------------ |
-| **COMREP**  | Communications observations, frequencies, signal characteristics, interference, and suspected or confirmed jamming. |
-| **LINKREP** | Communications link status, connectivity, transport media, signal quality, and operational impact.                  |
+Intelligence collection, threat observations, damage assessment, and counter-UAS reporting.
 
-### Logistics
+**Communications (2)**
 
-| Template     | Description                                                                                         |
-| :----------- | :-------------------------------------------------------------------------------------------------- |
-| **LOGREP**   | Personnel, supplies, equipment readiness, and structured resupply requests.                         |
-| **INFRAREP** | Infrastructure condition, utilities, accessibility, capacity, hazards, and support requirements.    |
-| **ROUTEREP** | Route condition, accessibility, trafficability, restrictions, obstacles, and environmental hazards. |
+COMREP · LINKREP
 
-### Hazards
+Communications status, interference and jamming observations, connectivity, link status, and network availability.
 
-| Template      | Description                                                                                                                          |
-| :------------ | :----------------------------------------------------------------------------------------------------------------------------------- |
-| **METHANE**   | Major incident reporting covering incident identification, hazards, access, emergency services, resources, and casualty information. |
-| **CBRNREP**   | CBRN detection, agent identification, contamination, exposure, and protective measures.                                              |
-| **HAZARDREP** | Hazard identification, severity, exposure, affected areas, operational impact, and response coordination.                            |
-| **UXO/IED**   | Explosive hazard reporting based on the 9-Line format.                                                                               |
+**Logistics (3)**
+
+LOGREP · INFRAREP · ROUTEREP
+
+Personnel and equipment readiness, supply requirements, infrastructure condition, utilities, route conditions and accessibility.
+
+**Hazards (4)**
+
+METHANE · CBRNREP · HAZARDREP · UXO/IED
+
+Major incident and MASCAL reporting, CBRN detection and contamination, hazard assessment, and explosive ordnance reporting based on the 9-Line format.
 
 ## Screenshots
 
@@ -88,32 +67,18 @@ The collection currently includes **16 templates across five operational categor
 
 Examples of operational reporting templates running in ATAK.
 
-<p align="center">
-  <img src="screenshots/ATAK-INTREP.jpg" alt="INTREP - Intelligence Report" width="49%">
-  <img src="screenshots/ATAK-TALON.jpg" alt="TALON - C-UAS Report" width="49%">
-</p>
-
-<p align="center">
-  <sub><b>INTREP</b> - Intelligence collection and assessment</sub>
-  &nbsp;&nbsp;|&nbsp;&nbsp;
-  <sub><b>TALON</b> - UAS characteristics and threat assessment</sub>
-</p>
-
-### WinTAK 5.8.0
-
-Examples of operational reporting templates running in WinTAK.
-
-<p align="center">
-  <img src="screenshots/WINTAK-SITREP.jpg" alt="SITREP - Situation Report" width="49%">
-  <img src="screenshots/WINTAK-UXOIED.jpg" alt="UXO/IED - Explosive Hazard Report" width="49%">
-</p>
-
-<p align="center">
-  <sub><b>SITREP</b> - Operational situation and readiness</sub>
-  &nbsp;&nbsp;|&nbsp;&nbsp;
-  <sub><b>UXO/IED</b> - 9-Line explosive hazard reporting</sub>
-</p>
-
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="screenshots/ATAK-INTREP.jpg" alt="INTREP - Intelligence Report" width="100%">
+      <p><b>INTREP</b> - Intelligence collection and assessment</p>
+    </td>
+    <td align="center" width="50%">
+      <img src="screenshots/ATAK-TALON.jpg" alt="TALON - C-UAS Report" width="100%">
+      <p><b>TALON</b> - UAS characteristics and threat assessment</p>
+    </td>
+  </tr>
+</table>
 
 ## Installation
 
@@ -158,7 +123,7 @@ Copy the supplied WinTAK category XML files into:
 To install individual templates instead of entire categories:
 
 1. Open the desired category XML file.
-2. Copy the complete <report>...</report> element corresponding to the desired template, excluding the surrounding `<reports>` category wrapper.
+2. Copy the complete `<report>...</report>` element corresponding to the desired template, excluding the surrounding `<reports>` category wrapper.
 3. Paste it into `custom.xml` in:
 
    ```text
