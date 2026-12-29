@@ -86,31 +86,33 @@ The collection currently includes **16 templates across five operational categor
 
 ### ATAK 5.8.0
 
-Examples of the templates running in ATAK.
+Examples of operational reporting templates running in ATAK.
 
-| INTREP - Intelligence Report | LOGREP - Logistics Report |
-| :---: | :---: |
-| ![INTREP](screenshots/ATAK-INTREP.jpg) | ![LOGREP](screenshots/ATAK-LOGREP.jpg) |
-| Structured reporting and collection information | Custom measurement units |
+<p align="center">
+  <img src="screenshots/ATAK-INTREP.jpg" alt="INTREP - Intelligence Report" width="49%">
+  <img src="screenshots/ATAK-TALON.jpg" alt="TALON - C-UAS Report" width="49%">
+</p>
 
-| ROUTEREP - Route Assessment | TALON - C-UAS Report |
-| :---: | :---: |
-| ![ROUTEREP](screenshots/ATAK-ROUTEREP.jpg) | ![TALON](screenshots/ATAK-TALON.jpg) |
-| Multi-select categories | Altitude and payload assessment |
+<p align="center">
+  <sub><b>INTREP</b> - Intelligence collection and assessment</sub>
+  &nbsp;&nbsp;|&nbsp;&nbsp;
+  <sub><b>TALON</b> - UAS characteristics and threat assessment</sub>
+</p>
 
 ### WinTAK 5.8.0
 
-Examples of the templates running in WinTAK.
+Examples of operational reporting templates running in WinTAK.
 
-| SITREP | BDAREP |
-| :---: | :---: |
-| ![SITREP](screenshots/WINTAK-SITREP.jpg) | ![BDAREP](screenshots/WINTAK-BDAREP.jpg) |
-| Situation report | Battle damage assessment |
+<p align="center">
+  <img src="screenshots/WINTAK-SITREP.jpg" alt="SITREP - Situation Report" width="49%">
+  <img src="screenshots/WINTAK-UXOIED.jpg" alt="UXO/IED - Explosive Hazard Report" width="49%">
+</p>
 
-| COMREP | UXO / IED |
-| :---: | :---: |
-| ![COMREP](screenshots/WINTAK-COMREP.jpg) | ![UXO/IED](screenshots/WINTAK-UXOIED.jpg) |
-| Communications report | 9-Line UXO report |
+<p align="center">
+  <sub><b>SITREP</b> - Operational situation and readiness</sub>
+  &nbsp;&nbsp;|&nbsp;&nbsp;
+  <sub><b>UXO/IED</b> - 9-Line explosive hazard reporting</sub>
+</p>
 
 
 ## Installation
