@@ -1,4 +1,4 @@
-<p align="center">   \<img src="assets/banner.png" alt="TAK Reports Templates — Structured Operational Reporting for the TAK Ecosystem" width="100%"> \</p>
+<p align="center"><img src="assets/banner.png" alt="TAK Reports Templates — Structured Operational Reporting for the TAK Ecosystem" width="100%"></p>
 
 A collection of XML-based operational reporting templates for the [TAK ecosystem](https://tak.gov), supporting operational, intelligence, communications, logistics, and incident-response workflows.
 
