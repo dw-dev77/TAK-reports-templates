@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 <reports>
-<report type='INTREP' title='INTREP Template' visibilityStatus='false' delimiter='&#10;' userCallsign='' userDescription='' dateTime='' dateTimeDescription='' location='' locationDescription='' tags='' showOptions='false' showTags='false' eventScale='' scaleDescription='' importance='' status='None' id='intrep'>
+<report type='INTREP' title='Intelligence Report' visibilityStatus='false' delimiter='&#10;' userCallsign='' userDescription='' dateTime='' dateTimeDescription='' location='' locationDescription='' tags='' showOptions='false' showTags='false' eventScale='' scaleDescription='' importance='' status='None' id='intrep'>
     <section title='Report Information' role='All' id='intrep_report_information' selected='false'>
             <option type='dateTime' required='true' title='DTG' value='' id='intrep_dtg'/>
             <option type='geometry' required='true' title='Location' value='' id='intrep_location' drawMapItem='false'/>
@@ -140,7 +140,7 @@
             <option type='string' required='false' title='Remarks' value='' id='intrep_remarks'/>
     </section>
 </report>
-<report type='BDAREP' title='BDAREP Template' visibilityStatus='false' delimiter='&#10;' userCallsign='' userDescription='' dateTime='' dateTimeDescription='' location='' locationDescription='' tags='' showOptions='false' showTags='false' eventScale='' scaleDescription='' importance='' status='None' id='bdarep'>
+<report type='BDAREP' title='Battle Damage Assessment Report' visibilityStatus='false' delimiter='&#10;' userCallsign='' userDescription='' dateTime='' dateTimeDescription='' location='' locationDescription='' tags='' showOptions='false' showTags='false' eventScale='' scaleDescription='' importance='' status='None' id='bdarep'>
     <section title='Assessment Information' role='All' id='bdarep_assessment_info' selected='false'>
             <option type='dateTime' required='true' title='Assessment DTG' value='' id='bdarep_dtg'/>
             <option type='string' required='false' title='Reporting Unit / Source' value='' id='bdarep_reporting_unit_source'/>
