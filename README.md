@@ -147,9 +147,9 @@ After installation, open the Reports plugin and select the desired template.
 
 ### WinTAK
 
-Choose **one** of the following installation methods:
+Choose one of the following installation methods:
 
-**Option 1 — Categorized templates**
+**Option 1 - Categorized templates**
 
 Copy the supplied WinTAK category XML files into:
 
@@ -157,7 +157,7 @@ Copy the supplied WinTAK category XML files into:
 %APPDATA%\WinTAK\Surveillance\Templates\
 ```
 
-**Option 2 — Individual templates**
+**Option 2 - Individual templates**
 
 To install individual templates instead of entire categories:
 
