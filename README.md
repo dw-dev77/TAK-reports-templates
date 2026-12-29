@@ -53,7 +53,7 @@ Communications status, interference and jamming observations, connectivity, link
 
 LOGREP · INFRAREP · ROUTEREP
 
-Personnel and equipment readiness, supply requirements, infrastructure condition, utilities, route conditions and accessibility.
+Personnel and equipment readiness, supply requirements, infrastructure condition, utilities, route conditions, and accessibility.
 
 **Hazards (4)**
 
