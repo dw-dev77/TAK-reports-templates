@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='yes'?>
-<report type='BDAREP' title='BDAREP Template' visibilityStatus='false' delimiter='&#10;' userCallsign='' userDescription='' dateTime='' dateTimeDescription='' location='' locationDescription='' tags='' showOptions='false' showTags='false' eventScale='' scaleDescription='' importance='' status='None' id='bdarep'>
+<report type='BDAREP' title='Battle Damage Assessment Report' visibilityStatus='false' delimiter='&#10;' userCallsign='' userDescription='' dateTime='' dateTimeDescription='' location='' locationDescription='' tags='' showOptions='false' showTags='false' eventScale='' scaleDescription='' importance='' status='None' id='bdarep'>
     <section title='Assessment Information' role='All' id='bdarep_assessment_info' selected='false'>
             <option type='dateTime' required='true' title='Assessment DTG' value='' id='bdarep_dtg'/>
             <option type='string' required='false' title='Reporting Unit / Source' value='' id='bdarep_reporting_unit_source'/>
