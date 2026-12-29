@@ -40,7 +40,7 @@ Both implementations follow consistent reporting structures and information requ
 
 ## Maintenance
 
-WinTAK templates are maintained as a stable release. Ongoing development and new features will primarily target ATAK.
+Beginning with release **3.1.0**, the WinTAK template collection will be maintained as a stable baseline. Future development and new template additions will primarily target ATAK.
 
 ## Included Templates
 
