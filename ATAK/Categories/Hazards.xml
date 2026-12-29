@@ -212,6 +212,150 @@
             <option type='string' required='false' title='Remarks' value='' id='cbrnrep_remarks'/>
     </section>
 </report>
+<report type='HAZARDREP' title='Hazard Report' visibilityStatus='false' delimiter='&#10;' userCallsign='' userDescription='' dateTime='' dateTimeDescription='' location='' locationDescription='' tags='' showOptions='false' showTags='false' eventScale='' scaleDescription='' importance='' status='None' id='hazardrep'>
+    <section title='Report Information' role='All' id='hazardrep_report_information' selected='false'>
+        <option type='string' required='false' title='Report ID' value='' id='hazardrep_report_id'/>
+        <option type='string' required='false' title='Reporting Unit / Agency' value='' id='hazardrep_reporting_unit'/>
+        <option type='dateTime' required='true' title='Date &amp; Time Observed' value='' id='hazardrep_dtg'/>
+     <list title='Report Status' type='dropdown' required='true'>
+        <option type='checkbox' value='false' required='' selected='false' title='Initial'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Updated'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Closed'/>
+     </list>
+    </section>
+    <section title='Hazard Identification' role='All' id='hazardrep_hazard_identification' selected='false'>
+     <list title='Hazard Category' required='true' multiple='true' type='checkbox'>
+        <option type='checkbox' value='false' required='' selected='false' title='Chemical'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Biological'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Radiological'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Nuclear'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Explosive'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Fire / Thermal'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Structural / Collapse'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Electrical'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Mechanical / Equipment'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Transportation'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Natural / Weather'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Environmental'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Infrastructure / Utility'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Public Health'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Other'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Unknown'/>
+     </list>
+        <option type='string' required='false' title='Hazard Type' value='' id='hazardrep_hazard_type'/>
+        <option type='string' required='false' title='Hazard Description' value='' id='hazardrep_hazard_description'/>
+    </section>
+    <section title='Location' role='All' id='hazardrep_location' selected='false'>
+       <option type='geometry' required='true' title='Affected Area' value='' id='hazardrep_affected_area' drawMapItem='false'/>
+       <option type='string' required='false' title='Location Description' value='' id='hazardrep_location_description'/>
+    </section>
+    <section title='Assessment' role='All' id='hazardrep_assessment' selected='false'>
+     <list title='Severity' required='false' type='dropdown'>
+       <option type='checkbox' value='false' required='' selected='false' title='Low'/>
+       <option type='checkbox' value='false' required='' selected='false' title='Moderate'/>
+       <option type='checkbox' value='false' required='' selected='false' title='High'/>
+       <option type='checkbox' value='false' required='' selected='false' title='Critical'/>
+       <option type='checkbox' value='false' required='' selected='false' title='Unknown'/>
+     </list>
+     <list title='Assessment Confidence' required='false' type='dropdown'>
+       <option type='checkbox' value='false' required='' selected='false' title='Low'/>
+       <option type='checkbox' value='false' required='' selected='false' title='Moderate'/>
+       <option type='checkbox' value='false' required='' selected='false' title='High'/>
+       <option type='checkbox' value='false' required='' selected='false' title='Unknown'/>
+     </list>
+     <list title='Hazard Status' required='false' type='dropdown'>
+       <option type='checkbox' value='false' required='' selected='false' title='Active'/>
+       <option type='checkbox' value='false' required='' selected='false' title='Contained'/>
+       <option type='checkbox' value='false' required='' selected='false' title='Mitigated'/>
+       <option type='checkbox' value='false' required='' selected='false' title='Dormant'/>
+       <option type='checkbox' value='false' required='' selected='false' title='Cleared'/>
+       <option type='checkbox' value='false' required='' selected='false' title='Unknown'/> 
+     </list>
+     <list title='Immediate Risk' required='false' type='dropdown'>
+       <option type='checkbox' value='false' required='' selected='false' title='None Identified'/>
+       <option type='checkbox' value='false' required='' selected='false' title='Potential'/>
+       <option type='checkbox' value='false' required='' selected='false' title='Present'/>
+       <option type='checkbox' value='false' required='' selected='false' title='Unknown'/>
+     </list>
+    </section>
+    <section title='Exposure &amp; Impact' role='All' id='hazardrep_exposure_impact' selected='false'>
+     <list title='Affected Entities / Areas' required='false' multiple='true' type='checkbox'>
+        <option type='checkbox' value='false' required='' selected='false' title='Personnel / Public'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Infrastructure'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Utilities'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Transportation'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Environment'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Facilities / Property'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Public Health'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Operational Activities'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Other'/>
+     </list>
+     <list title='Exposure Status' required='false' type='dropdown'>
+        <option type='checkbox' value='false' required='' selected='false' title='No Known Exposure'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Potential Exposure'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Confirmed Exposure'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Unknown'/>
+     </list>
+     <list title='Access / Operational Impact' required='false' type='dropdown'>
+        <option type='checkbox' value='false' required='' selected='false' title='No Impact'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Restricted'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Disrupted'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Unavailable'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Unknown'/>
+     </list>
+       <option type='string' required='false' title='Impact Description' value='' id='hazardrep_impact_description'/>
+    </section>
+    <section title='Protective Measures' role='All' id='hazardrep_protective_measures' selected='false'>
+     <list title='Protective Measures Taken' required='false' multiple='true' type='checkbox'>
+        <option type='checkbox' value='false' required='' selected='false' title='Area Isolated'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Access Restricted'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Evacuation'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Shelter-in-Place'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Personal Protective Equipment'/>
+        <option type='checkbox' value='false' required='' selected='false' title='System / Equipment Shutdown'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Decontamination'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Monitoring / Inspection'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Public Warning / Notification'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Other'/>
+     </list>
+        <option type='string' required='false' title='Measures Description' value='' id='hazardrep_measures_description'/>
+    </section>
+    <section title='Response &amp; Coordination' role='All' id='hazardrep_response_coordination' selected='false'>
+        <option type='string' required='false' title='Lead / Responsible Agency' value='' id='hazardrep_lead_agency'/>
+        <option type='string' required='false' title='Agencies Notified' value='' id='hazardrep_agencies_notified'/>
+        <option type='string' required='false' title='Response Contact / Unit' value='' id='hazardrep_response_contact'/>
+     <list title='Assistance Required' required='false' multiple='true' type='checkbox'>
+        <option type='checkbox' value='false' required='' selected='false' title='Fire &amp; Rescue'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Medical Services'/>
+        <option type='checkbox' value='false' required='' selected='false' title='HazMat / CBRN'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Police / Security'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Search &amp; Rescue'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Utility Services'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Engineering / Technical Support'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Environmental Services'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Transport / Evacuation Support'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Other'/>
+     </list>
+        <option type='string' required='false' title='Response Actions / Requirements' value='' id='hazardrep_response_actions'/>
+    </section>
+    <section title='Monitoring &amp; Follow-up' role='All' id='hazardrep_monitoring_followup' selected='false'>
+     <list title='Monitoring Status' required='false' type='dropdown'>
+        <option type='checkbox' value='false' required='' selected='false' title='Not Required'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Pending'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Ongoing'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Completed'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Unknown'/>
+     </list>
+        <option type='string' required='false' title='Monitoring Requirements' value='' id='hazardrep_monitoring_requirements'/>
+        <option type='string' required='false' title='Follow-up Actions' value='' id='hazardrep_followup_actions'/>
+        <option type='dateTime' required='false' title='Next Review' value='' id='hazardrep_next_review'/>
+        <option type='dateTime' required='false' title='Next Update Due' value='' id='hazardrep_next_update'/>
+    </section>
+    <section title='Additional Information' role='All' id='hazardrep_additional_information' selected='false'>
+        <option type='string' required='false' title='Reporting Source / Contact' value='' id='hazardrep_reporting_source'/>
+        <option type='string' required='false' title='Remarks' value='' id='hazardrep_remarks'/>
+    </section>
+</report>
 <report type='UXO/IED' title='UXO/IED Report' visibilityStatus='false' delimiter='&#10;' userCallsign='' userDescription='' dateTime='' dateTimeDescription='' location='' locationDescription='' tags='' showOptions='false' showTags='false' eventScale='' scaleDescription='' importance='' status='None' id='uxo-ied'>
     <section title='9-Line Explosive Hazard Report' role='All' id='uxoied_report' selected='false'>
             <option type='dateTime' required='true' title='Line 1: DTG' value='' id='uxoied_dtg'/>
