@@ -105,4 +105,148 @@
             <option type='string' required='false' title='Remarks' value='' id='contactrep_remarks'/>
     </section>
 </report>
+<report type='EVACREP' title='Evacuation Report' visibilityStatus='false' delimiter='&#10;' userCallsign='' userDescription='' dateTime='' dateTimeDescription='' location='' locationDescription='' tags='' showOptions='false' showTags='false' eventScale='' scaleDescription='' importance='' status='None' id='evacrep'>
+    <section title='Report Information' role='All' id='evacrep_report_information' selected='false'>
+        <option type='string' required='false' title='Report ID' value='' id='evacrep_report_id'/>
+        <option type='string' required='false' title='Reporting Unit / Agency' value='' id='evacrep_reporting_unit'/>
+        <option type='dateTime' required='true' title='Report Date &amp; Time' value='' id='evacrep_dtg'/>
+      <list title='Report Status' type='dropdown' required='true'>
+        <option type='checkbox' value='false' required='' selected='false' title='Initial'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Updated'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Closed'/>
+      </list>
+        <option type='string' required='false' title='Operation Name' value='' id='evacrep_operation_name'/>
+    </section>
+    <section title='Evacuation Details' role='All' id='evacrep_evac_details' selected='false'>
+      <list title='Evacuation Type' type='dropdown' required='true'>
+        <option type='checkbox' value='false' required='' selected='false' title='Mandatory'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Voluntary'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Precautionary'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Pre-arranged'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Other'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Unknown'/>
+      </list>
+        <option type='string' required='false' title='Evacuation Reason' value='' id='evacrep_evac_reason'/>
+      <list title='Priority' type='dropdown' required='true'>
+        <option type='checkbox' value='false' required='' selected='false' title='Routine'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Urgent'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Critical'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Unknown'/>
+      </list>
+      <list title='Evacuation Status' type='dropdown' required='true'>
+        <option type='checkbox' value='false' required='' selected='false' title='Planned'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Pending'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Initiated'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Ongoing'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Partially Completed'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Completed'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Suspended'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Cancelled'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Unknown'/>
+      </list>
+      <list title='Evacuation Scope' type='dropdown' required='true'>
+        <option type='checkbox' value='false' required='' selected='false' title='Partial'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Full'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Unknown'/>
+      </list>
+    </section>
+    <section title='Origin &amp; Affected Areas' role='All' id='evacrep_origin_affected_areas' selected='false'>
+        <option type='geometry' required='true' title='Evacuation Origin / Affected Area' value='' id='evacrep_origin_affected_area' drawMapItem='false'/>
+        <option type='string' required='false' title='Area / Location Description' value='' id='evacrep_area_location_description'/>
+        <option type='string' required='false' title='Evacuation Zone / Designation' value='' id='evacrep_evac_zone_designation'/>
+    </section>
+    <section title='Population &amp; Persons Affected' role='All' id='evacrep_population_affected' selected='false'>
+        <option type='number' required='false' title='Estimated Affected Population' value='' id='evacrep_estimated_affected_population_count'/>
+        <option type='number' required='false' title='Requiring Evacuation' value='' id='evacrep_requiring_evacuation_count'/>
+        <option type='number' required='false' title='Evacuated' value='' id='evacrep_evacuated_count'/>
+        <option type='number' required='false' title='Remaining in Affected Area' value='' id='evacrep_remaining_count'/>
+        <option type='number' required='false' title='Unaccounted For' value='' id='evacrep_unaccounted_for_count'/>
+        <option type='string' required='false' title='Affected Groups / Special Requirements' value='' id='evacrep_affected_groups_special_requirements'/>
+    </section>
+    <section title='Movement &amp; Transportation' role='All' id='evacrep_movement_transportation' selected='false'>
+      <list title='Movement Methods' required='false' multiple='true' type='checkbox'>
+        <option type='checkbox' value='false' required='' selected='false' title='On Foot'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Vehicle Transport'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Rail Transport'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Maritime Transport'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Air Transport'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Medical Transport'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Specialized Transport'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Other'/>
+      </list>
+      <list title='Transport Availability' type='dropdown' required='false'>
+        <option type='checkbox' value='false' required='' selected='false' title='Available'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Limited'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Unavailable'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Unknown'/>
+      </list>
+        <option type='string' required='false' title='Transport Capacity' value='' id='evacrep_transport_capacity'/>
+        <option type='string' required='false' title='Movement Restrictions / Controls' value='' id='evacrep_movement_restrictions_controls'/>
+        <option type='string' required='false' title='Movement Notes' value='' id='evacrep_movement_notes'/>
+    </section>
+    <section title='Routes &amp; Destinations' role='All' id='evacrep_routes_destinations' selected='false'>
+        <option type='string' required='false' title='Primary Evacuation Route' value='' id='evacrep_primary_evac_route'/>
+        <option type='string' required='false' title='Alternate Evacuation Route' value='' id='evacrep_alternate_evac_route'/>
+        <option type='geometry' required='false' title='Destination / Reception Area' value='' id='evacrep_destination_reception_area' drawMapItem='false'/>
+        <option type='string' required='false' title='Destination / Reception Area Description' value='' id='evacrep_destination_reception_area_description'/>
+        <option type='geometry' required='false' title='Primary Assembly Point' value='' id='evacrep_primary_assembly_point' drawMapItem='false'/>
+        <option type='string' required='false' title='Primary Assembly Point Description' value='' id='evacrep_primary_assembly_point_description'/>
+        <option type='string' required='false' title='Additional Assembly Points' value='' id='evacrep_additional_assembly_points'/>
+        <option type='string' required='false' title='Route Restrictions / Conditions' value='' id='evacrep_route_restrictions_conditions'/>
+    </section>
+    <section title='Reception &amp; Accommodation' role='All' id='evacrep_reception_accommodation' selected='false'>
+      <list title='Reception Status' type='dropdown' required='false'>
+        <option type='checkbox' value='false' required='' selected='false' title='Available'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Limited'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Unavailable'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Not Required'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Unknown'/>
+      </list>
+        <option type='string' required='false' title='Reception Site / Facility' value='' id='evacrep_reception_site_facility'/>
+        <option type='string' required='false' title='Available Capacity' value='' id='evacrep_available_capacity'/>
+        <option type='string' required='false' title='Current Occupancy' value='' id='evacrep_current_occupancy'/>
+      <list title='Essential Services Available' required='false' multiple='true' type='checkbox'>
+        <option type='checkbox' value='false' required='' selected='false' title='Shelter / Accommodation'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Medical Services'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Food / Water'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Sanitation'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Communications'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Transport'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Security'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Other'/>
+      </list>
+        <option type='string' required='false' title='Accommodation Requirements' value='' id='evacrep_accommodation_requirements'/>
+    </section>
+    <section title='Assistance &amp; Support' role='All' id='evacrep_assistance_support' selected='false'>
+      <list title='Assistance Required' required='false' multiple='true' type='checkbox'>
+        <option type='checkbox' value='false' required='' selected='false' title='Medical Assistance'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Mobility Assistance'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Transport'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Security'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Search &amp; Rescue'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Shelter / Accommodation'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Food / Water'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Communications'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Child / Family Assistance'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Specialist Support'/>
+        <option type='checkbox' value='false' required='' selected='false' title='Other'/>
+      </list>
+        <option type='string' required='false' title='Support Provided' value='' id='evacrep_support_provided'/>
+        <option type='string' required='false' title='Outstanding Support Requirements' value='' id='evacrep_outstanding_support_requirements'/>
+    </section>
+    <section title='Coordination &amp; Response' role='All' id='evacrep_coordination_response' selected='false'>
+        <option type='string' required='false' title='Lead / Responsible Agency' value='' id='evacrep_lead_responsible_agency'/>
+        <option type='string' required='false' title='Supporting Agencies' value='' id='evacrep_supporting_agencies'/>
+        <option type='string' required='false' title='Responsible Unit / Contact' value='' id='evacrep_responsible_unit_contact'/>
+        <option type='string' required='false' title='Coordination Actions' value='' id='evacrep_coordination_actions'/>
+        <option type='string' required='false' title='Coordination Remarks' value='' id='evacrep_coordination_remarks'/>
+    </section>
+    <section title='Monitoring &amp; Follow-up' role='All' id='evacrep_monitoring_followup' selected='false'>
+        <option type='string' required='false' title='Operation Progress' value='' id='evacrep_operation_progress'/>
+        <option type='string' required='false' title='Outstanding Actions' value='' id='evacrep_outstanding_actions'/>
+        <option type='dateTime' required='false' title='Next Operational Review' value='' id='evacrep_next_review'/>
+        <option type='dateTime' required='false' title='Next Report Update Due' value='' id='evacrep_next_update_due'/>
+        <option type='string' required='false' title='Remarks' value='' id='evacrep_remarks'/>
+    </section>
+</report>
 </reports>
