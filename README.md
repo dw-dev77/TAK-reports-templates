@@ -92,31 +92,32 @@ The collection currently includes **16 templates across five operational categor
 
 ### ATAK 5.8.0
 
-Examples of templates running in ATAK.
+Examples of the templates running in ATAK.
 
-|           INTREP — Intelligence Report          | LOGREP — Logistics Report |
-| :---------------------------------------------: | :-----------------------: |
-|                                                 |                           |
-| Structured reporting and collection information |  Custom measurement units |
+| INTREP - Intelligence Report | LOGREP - Logistics Report |
+| :---: | :---: |
+| ![INTREP](screenshots/ATAK-INTREP.jpg) | ![LOGREP](screenshots/ATAK-LOGREP.jpg) |
+| Structured reporting and collection information | Custom measurement units |
 
-| ROUTEREP — Route Assessment |       TALON — C-UAS Report      |
-| :-------------------------: | :-----------------------------: |
-|                             |                                 |
-|   Multi-select categories   | Altitude and payload assessment |
+| ROUTEREP - Route Assessment | TALON - C-UAS Report |
+| :---: | :---: |
+| ![ROUTEREP](screenshots/ATAK-ROUTEREP.jpg) | ![TALON](screenshots/ATAK-TALON.jpg) |
+| Multi-select categories | Altitude and payload assessment |
 
 ### WinTAK 5.8.0
 
-Examples of templates running in WinTAK.
+Examples of the templates running in WinTAK.
 
-|      SITREP      |          BDAREP          |
-| :--------------: | :----------------------: |
-|                  |                          |
+| SITREP | BDAREP |
+| :---: | :---: |
+| ![SITREP](screenshots/WINTAK-SITREP.jpg) | ![BDAREP](screenshots/WINTAK-BDAREP.jpg) |
 | Situation report | Battle damage assessment |
 
-|         COMREP        |      UXO/IED      |
-| :-------------------: | :---------------: |
-|                       |                   |
+| COMREP | UXO / IED |
+| :---: | :---: |
+| ![COMREP](screenshots/WINTAK-COMREP.jpg) | ![UXO/IED](screenshots/WINTAK-UXOIED.jpg) |
 | Communications report | 9-Line UXO report |
+
 
 ## Installation
 
