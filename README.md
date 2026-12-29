@@ -8,8 +8,6 @@ Designed for practical field use, with structured reporting fields to capture re
 ![ATAK](https://img.shields.io/badge/ATAK-5.6.0%2B-green?style=for-the-badge&color=2E8B57)
 ![WinTAK](https://img.shields.io/badge/WinTAK-5.8.0%2B-purple?style=for-the-badge&color=8957E5)
 
-
-
 ## Intended Use
 
 These templates provide a structured framework for collecting operational information in ATAK and WinTAK. Reports can be reviewed, validated, consolidated, and transferred into applicable organizational, national, or alliance reporting formats.
@@ -24,8 +22,8 @@ Separate implementations are provided for ATAK and WinTAK, with platform-specifi
 
 | Platform | Versions Tested | Implementation                                      |
 | :------- | :-------------- | :-------------------------------------------------- |
-| ATAK     | 5.6.0 - 5.8.0     | Five custom categories and standalone XML templates |
-| WinTAK   | 5.8.0           | Five custom categories                              |
+| ATAK     | 5.6.0+          | Categorized collections and standalone templates    |
+| WinTAK   | 5.8.0           | Categorized collections and individual template support |
 
 **Template Categories**
 
@@ -38,10 +36,6 @@ Separate implementations are provided for ATAK and WinTAK, with platform-specifi
 | Hazards        | METHANE, CBRNREP, HAZARDREP, UXO/IED |
 
 Both implementations follow consistent reporting principles while accommodating platform-specific capabilities.
-
-## Maintenance
-
-Beginning with release **3.1.0**, the WinTAK collection will be maintained as a stable baseline. Future development and template additions will primarily target ATAK.
 
 ## Included Templates
 
@@ -162,7 +156,7 @@ Copy the supplied WinTAK category XML files into:
 To install individual templates instead of entire categories:
 
 1. Open the desired category XML file.
-2. Copy the complete `<report>...</report>` element for the required template.
+2. Copy the complete <report>...</report> element corresponding to the desired template, excluding the surrounding `<reports>` category wrapper.
 3. Paste it into `custom.xml` in:
 
    ```text
@@ -196,6 +190,10 @@ Testing covers:
 - WinTAK category persistence after application restart.
 
 XML well-formedness alone does not establish runtime compatibility.
+
+## Maintenance
+
+Beginning with release **3.1.0**, the WinTAK collection will be maintained as a stable baseline. Future development and template additions will primarily target ATAK.
 
 ## Contributing
 
