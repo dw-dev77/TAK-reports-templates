@@ -383,7 +383,7 @@
   <report type="ROUTEREP">
     <section title="Route Information" invert="False" role="All">
           <option format="MM dd yyyy HH:mm" type="dateTime" required="true" title="Assessment DTG" />
-          <option title="Route / Segment" required="true" type="route" />
+          <option title="Route / Segment" required="true" type="string" />
           <option title="Route Designation / Name" required="false" type="string" />
       <list title="Route Type" required="true" multiple="true">
           <option title="Primary Route" required="false" />
