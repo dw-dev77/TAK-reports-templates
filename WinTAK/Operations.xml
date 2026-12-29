@@ -105,4 +105,150 @@
     </section>
     </section>
   </report>
+  <report type="EVACREP">
+  <section title="Evacuation Report" invert="False" role="All">
+    <section title="Report Information" invert="False" role="All">
+      <option title="Report ID" required="false" type="string" />
+      <option title="Reporting Unit / Agency" required="false" type="string" />
+      <option format="MM dd yyyy HH:mm" type="dateTime" required="true" title="Report Date &amp; Time" />
+      <list title="Report Status" required="true">
+        <option title="Initial" required="false" />
+        <option title="Updated" required="false" />
+        <option title="Closed" required="false" />
+      </list>
+      <option title="Operation Name" required="false" type="string" />
+    </section>
+    <section title="Evacuation Details" invert="False" role="All">
+      <list title="Evacuation Type" required="true">
+        <option title="Mandatory" required="false" />
+        <option title="Voluntary" required="false" />
+        <option title="Precautionary" required="false" />
+        <option title="Pre-arranged" required="false" />
+        <option title="Other" required="false" />
+        <option title="Unknown / Undetermined" required="false" />
+      </list>
+      <option title="Evacuation Reason" required="false" type="string" />
+      <list title="Priority" required="true">
+        <option title="Routine" required="false" />
+        <option title="Urgent" required="false" />
+        <option title="Critical" required="false" />
+        <option title="Unknown / Undetermined" required="false" />
+      </list>
+      <list title="Evacuation Status" required="true">
+        <option title="Planned" required="false" />
+        <option title="Pending" required="false" />
+        <option title="Initiated" required="false" />
+        <option title="Ongoing" required="false" />
+        <option title="Partially Completed" required="false" />
+        <option title="Completed" required="false" />
+        <option title="Suspended" required="false" />
+        <option title="Cancelled" required="false" />
+        <option title="Unknown / Undetermined" required="false" />
+      </list>
+      <list title="Evacuation Scope" required="true">
+        <option title="Partial" required="false" />
+        <option title="Full" required="false" />
+        <option title="Unknown / Undetermined" required="false" />
+      </list>
+    </section>
+    <section title="Origin &amp; Affected Areas" invert="False" role="All">
+      <option title="Evacuation Origin / Affected Area" required="true" type="geometry" />
+      <option title="Area / Location Description" required="false" type="string" />
+      <option title="Evacuation Zone / Designation" required="false" type="string" />
+    </section>
+    <section title="Population &amp; Persons Affected" invert="False" role="All">
+      <option title="Estimated Affected Population" required="false" type="number" />
+      <option title="Requiring Evacuation" required="false" type="number" />
+      <option title="Evacuated" required="false" type="number" />
+      <option title="Remaining in Affected Area" required="false" type="number" />
+      <option title="Unaccounted For" required="false" type="number" />
+      <option title="Affected Groups / Special Requirements" required="false" type="string" />
+    </section>
+    <section title="Movement &amp; Transportation" invert="False" role="All">
+      <list title="Movement Methods" required="false" multiple="true">
+        <option title="On Foot" required="false" />
+        <option title="Vehicle Transport" required="false" />
+        <option title="Rail Transport" required="false" />
+        <option title="Maritime Transport" required="false" />
+        <option title="Air Transport" required="false" />
+        <option title="Medical Transport" required="false" />
+        <option title="Specialized Transport" required="false" />
+        <option title="Other" required="false" />
+      </list>
+      <list title="Transport Availability" required="false">
+        <option title="Available" required="false" />
+        <option title="Limited" required="false" />
+        <option title="Unavailable" required="false" />
+        <option title="Unknown / Undetermined" required="false" />
+      </list>
+      <option title="Transport Capacity" required="false" type="string" />
+      <option title="Movement Restrictions / Controls" required="false" type="string" />
+      <option title="Movement Notes" required="false" type="string" />
+    </section>
+    <section title="Routes &amp; Destinations" invert="False" role="All">
+      <option title="Primary Evacuation Route" required="false" type="string" />
+      <option title="Alternate Evacuation Route" required="false" type="string" />
+      <option title="Destination / Reception Area" required="false" type="geometry" />
+      <option title="Destination / Reception Area Description" required="false" type="string" />
+      <option title="Primary Assembly Point" required="false" type="geometry" />
+      <option title="Primary Assembly Point Description" required="false" type="string" />
+      <option title="Additional Assembly Points" required="false" type="string" />
+      <option title="Route Restrictions / Conditions" required="false" type="string" />
+    </section>
+    <section title="Reception &amp; Accommodation" invert="False" role="All">
+      <list title="Reception Status" required="false">
+        <option title="Available" required="false" />
+        <option title="Limited" required="false" />
+        <option title="Unavailable" required="false" />
+        <option title="Not Required" required="false" />
+        <option title="Unknown / Undetermined" required="false" />
+      </list>
+      <option title="Reception Site / Facility" required="false" type="string" />
+      <option title="Available Capacity" required="false" type="string" />
+      <option title="Current Occupancy" required="false" type="string" />
+      <list title="Essential Services Available" required="false" multiple="true">
+        <option title="Shelter / Accommodation" required="false" />
+        <option title="Medical Services" required="false" />
+        <option title="Food / Water" required="false" />
+        <option title="Sanitation" required="false" />
+        <option title="Communications" required="false" />
+        <option title="Transport" required="false" />
+        <option title="Security" required="false" />
+        <option title="Other" required="false" />
+      </list>
+      <option title="Accommodation Requirements" required="false" type="string" />
+    </section>
+    <section title="Assistance &amp; Support" invert="False" role="All">
+      <list title="Assistance Required" required="false" multiple="true">
+        <option title="Medical Assistance" required="false" />
+        <option title="Mobility Assistance" required="false" />
+        <option title="Transport" required="false" />
+        <option title="Security" required="false" />
+        <option title="Search &amp; Rescue" required="false" />
+        <option title="Shelter / Accommodation" required="false" />
+        <option title="Food / Water" required="false" />
+        <option title="Communications" required="false" />
+        <option title="Child / Family Assistance" required="false" />
+        <option title="Specialist Support" required="false" />
+        <option title="Other" required="false" />
+      </list>
+      <option title="Support Provided" required="false" type="string" />
+      <option title="Outstanding Support Requirements" required="false" type="string" />
+    </section>
+    <section title="Coordination &amp; Response" invert="False" role="All">
+      <option title="Lead / Responsible Agency" required="false" type="string" />
+      <option title="Supporting Agencies" required="false" type="string" />
+      <option title="Responsible Unit / Contact" required="false" type="string" />
+      <option title="Coordination Actions" required="false" type="string" />
+      <option title="Coordination Remarks" required="false" type="string" />
+    </section>
+    <section title="Monitoring &amp; Follow-up" invert="False" role="All">
+      <option title="Operation Progress" required="false" type="string" />
+      <option title="Outstanding Actions" required="false" type="string" />
+      <option format="MM dd yyyy HH:mm" type="dateTime" required="false" title="Next Operational Review" />
+      <option format="MM dd yyyy HH:mm" type="dateTime" required="false" title="Next Report Update Due" />
+      <option title="Remarks" required="false" type="string" />
+    </section>
+  </section>
+</report>
 </reports>
