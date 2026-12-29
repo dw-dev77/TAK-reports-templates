@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8' standalone='yes'?>
 <report type='COMREP' title='Communications Report' visibilityStatus='false' delimiter='&#10;' userCallsign='' userDescription='' dateTime='' dateTimeDescription='' location='' locationDescription='' tags='' showOptions='false' showTags='false' eventScale='' scaleDescription='' importance='' status='None' id='comrep'>
-    <section title='Tactical Communications Report' role='All' id='comrep_title' selected='false'>
+    <section title='Communications Report' role='All' id='comrep_title' selected='false'>
             <option type='dateTime' required='true' title='DTG' value='' id='comrep_dtg'/>
             <option type='geometry' required='true' title='Observer Position / Grid' value='' id='comrep_observer_position' drawMapItem='false'/>
             <option type='number' required='false' title='Observed Frequency' value='' unitOptions='&#34;kHz&#34;,&#34;MHz&#34;,&#34;GHz&#34;' id='comrep_frequency'/>
