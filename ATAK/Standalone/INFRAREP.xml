@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='yes'?>
-<report type='INFRAREP' title='INFRAREP Template' visibilityStatus='false' delimiter='&#10;' userCallsign='' userDescription='' dateTime='' dateTimeDescription='' location='' locationDescription='' tags='' showOptions='false' showTags='false' eventScale='' scaleDescription='' importance='' status='None' id='infrarep'>
+<report type='INFRAREP' title='Infrastructure Report' visibilityStatus='false' delimiter='&#10;' userCallsign='' userDescription='' dateTime='' dateTimeDescription='' location='' locationDescription='' tags='' showOptions='false' showTags='false' eventScale='' scaleDescription='' importance='' status='None' id='infrarep'>
     <section title='Infrastructure Information' role='All' id='infrarep_information' selected='false'>
             <option type='dateTime' required='true' title='Assessment DTG' value='' id='infrarep_dtg'/>
             <option type='geometry' required='true' title='Infrastructure Location' value='' id='infrarep_location' drawMapItem='false'/>
