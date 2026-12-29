@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='yes'?>
-<report type='CONTACTREP' title='CONTACTREP Template' visibilityStatus='false' delimiter='&#10;' userCallsign='' userDescription='' dateTime='' dateTimeDescription='' location='' locationDescription='' tags='' showOptions='false' showTags='false' eventScale='' scaleDescription='' importance='' status='None' id='contactrep'>
+<report type='CONTACTREP' title='Contact Report' visibilityStatus='false' delimiter='&#10;' userCallsign='' userDescription='' dateTime='' dateTimeDescription='' location='' locationDescription='' tags='' showOptions='false' showTags='false' eventScale='' scaleDescription='' importance='' status='None' id='contactrep'>
     <section title='Contact Information' role='All' id='contactrep_information' selected='false'>
             <option type='dateTime' required='true' title='Time of Contact' value='' id='contactrep_dtg'/>
             <option type='geometry' required='true' title='Contact Location' value='' id='contactrep_location' drawMapItem='false'/>
