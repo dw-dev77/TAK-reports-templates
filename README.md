@@ -106,6 +106,8 @@ Copy individual report XML files into the `custom` subdirectory:
 
 After installation, open the Reports plugin and select the desired template.
 
+---
+
 ### WinTAK
 
 Choose one of the following installation methods:
