@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8' standalone='yes'?>
-<report type='LINKREP' title='LINKREP Template' visibilityStatus='false' delimiter='&#10;' userCallsign='' userDescription='' dateTime='' dateTimeDescription='' location='' locationDescription='' tags='' showOptions='false' showTags='false' eventScale='' scaleDescription='' importance='' status='None' id='linkrep'>
-    <section title='Tactical Link Status Report' role='All' id='linkrep_title' selected='false'>
+<report type='LINKREP' title='Link Status Report' visibilityStatus='false' delimiter='&#10;' userCallsign='' userDescription='' dateTime='' dateTimeDescription='' location='' locationDescription='' tags='' showOptions='false' showTags='false' eventScale='' scaleDescription='' importance='' status='None' id='linkrep'>
+    <section title='Communications Link Status Report' role='All' id='linkrep_title' selected='false'>
             <option type='dateTime' required='true' title='DTG' value='' id='linkrep_dtg'/>
             <option type='string' required='true' title='Reporting Station / Callsign' value='' id='linkrep_reporting_station'/>
             <option type='string' required='true' title='Affected Node / Station' value='' id='linkrep_affected_node_station'/>
