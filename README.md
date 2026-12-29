@@ -1,8 +1,8 @@
 <p align="center"><img src="assets/banner.png" alt="TAK Reports Templates — Structured Operational Reporting for the TAK Ecosystem" width="100%"></p>
 
-A collection of XML-based operational reporting templates for the [TAK ecosystem](https://tak.gov), supporting operational, intelligence, communications, logistics, and incident-response workflows.
+A collection of XML-based operational reporting templates for [TAK](https://tak.gov), covering tactical, intelligence, logistics, communications, incident response, and other operational requirements.
 
-Designed for field use, the templates provide structured fields for consistent information collection and reporting.
+Designed for practical field use, with structured reporting fields to capture relevant operational information.
 
 [![Latest Release](https://img.shields.io/github/v/release/dw-dev77/ATAK-reports-templates?display_name=tag&style=for-the-badge)](https://github.com/dw-dev77/ATAK-reports-templates/releases/latest)
 ![ATAK](https://img.shields.io/badge/ATAK-5.6.0%2B-green?style=for-the-badge&color=2E8B57)
