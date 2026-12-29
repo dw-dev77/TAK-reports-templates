@@ -125,31 +125,53 @@ The **Reports plugin** must be installed and enabled.
 
 ### ATAK
 
-1. Copy the categorized XML files into:
+Choose one of the following installation methods:
 
-   ```text
-   /sdcard/atak/tools/reports/templates/
-   ```
+**Option 1 - Categorized templates**
 
-2. Copy standalone report XML files into the `custom` subdirectory:
+Copy the category XML files into:
 
-   ```text
-   /sdcard/atak/tools/reports/templates/custom/
-   ```
+```text
+/sdcard/atak/tools/reports/templates/
+```
 
-3. Open the Reports plugin and select the required template.
+**Option 2 - Standalone templates**
+
+Copy individual report XML files into the `custom` subdirectory:
+
+```text
+/sdcard/atak/tools/reports/templates/custom/
+```
+
+After installation, open the Reports plugin and select the desired template.
 
 ### WinTAK
 
-1. Copy the WinTAK category XML files into:
+Choose **one** of the following installation methods:
+
+**Option 1 — Categorized templates**
+
+Copy the supplied WinTAK category XML files into:
+
+```text
+%APPDATA%\WinTAK\Surveillance\Templates\
+```
+
+**Option 2 — Individual templates**
+
+To install individual templates instead of entire categories:
+
+1. Open the desired category XML file.
+2. Copy the complete `<report>...</report>` element for the required template.
+3. Paste it into `custom.xml` in:
 
    ```text
    %APPDATA%\WinTAK\Surveillance\Templates\
    ```
 
-2. Restart WinTAK.
+   Create `custom.xml` if it does not already exist. If it does, add the template inside the existing `<reports>` root element rather than creating another root element.
 
-3. Open the Reports interface and verify that the five custom categories are displayed.
+After installation, restart WinTAK and open the Reports interface to verify that the templates are available.
 
 **Note:** ATAK and WinTAK use different XML structures and platform-specific configurations. Their templates are not directly interchangeable.
 
