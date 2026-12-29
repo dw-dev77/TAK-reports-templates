@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 <reports>
-<report type='LOGREP' title='LOGREP Template' visibilityStatus='false' delimiter='&#10;' userCallsign='' userDescription='' dateTime='' dateTimeDescription='' location='' locationDescription='' tags='' showOptions='false' showTags='false' eventScale='' scaleDescription='' importance='' status='None' id='logrep'>
+<report type='LOGREP' title='Logistics &amp; Supply Report' visibilityStatus='false' delimiter='&#10;' userCallsign='' userDescription='' dateTime='' dateTimeDescription='' location='' locationDescription='' tags='' showOptions='false' showTags='false' eventScale='' scaleDescription='' importance='' status='None' id='logrep'>
     <section title='Logistics &amp; Supply Report' role='All' id='logrep_title' selected='false'>
         <list title='Report Type' type='dropdown' required='true'>
             <option type='checkbox' value='false' required='' selected='false' title='Status Update'/>
@@ -258,7 +258,7 @@
         <option type='string' required='false' title='Remarks' value='' id='logrep_remarks'/>
     </section>
 </report>
-<report type='INFRAREP' title='INFRAREP Template' visibilityStatus='false' delimiter='&#10;' userCallsign='' userDescription='' dateTime='' dateTimeDescription='' location='' locationDescription='' tags='' showOptions='false' showTags='false' eventScale='' scaleDescription='' importance='' status='None' id='infrarep'>
+<report type='INFRAREP' title='Infrastructure Report' visibilityStatus='false' delimiter='&#10;' userCallsign='' userDescription='' dateTime='' dateTimeDescription='' location='' locationDescription='' tags='' showOptions='false' showTags='false' eventScale='' scaleDescription='' importance='' status='None' id='infrarep'>
     <section title='Infrastructure Information' role='All' id='infrarep_information' selected='false'>
             <option type='dateTime' required='true' title='Assessment DTG' value='' id='infrarep_dtg'/>
             <option type='geometry' required='true' title='Infrastructure Location' value='' id='infrarep_location' drawMapItem='false'/>
@@ -386,7 +386,7 @@
             <option type='string' required='false' title='Remarks' value='' id='infrarep_remarks'/>
     </section>
 </report>
-<report type='ROUTEREP' title='ROUTEREP Template' visibilityStatus='false' delimiter='&#10;' userCallsign='' userDescription='' dateTime='' dateTimeDescription='' location='' locationDescription='' tags='' showOptions='false' showTags='false' eventScale='' scaleDescription='' importance='' status='None' id='routerep'>
+<report type='ROUTEREP' title='Route Report' visibilityStatus='false' delimiter='&#10;' userCallsign='' userDescription='' dateTime='' dateTimeDescription='' location='' locationDescription='' tags='' showOptions='false' showTags='false' eventScale='' scaleDescription='' importance='' status='None' id='routerep'>
     <section title='Route Information' role='All' id='routerep_information' selected='false'>
             <option type='dateTime' required='true' title='Assessment DTG' value='' id='routerep_dtg'/>
             <option type='string' required='true' title='Route / Segment' value='' id='routerep_route'/>
