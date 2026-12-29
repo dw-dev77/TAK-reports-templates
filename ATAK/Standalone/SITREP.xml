@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='yes'?>
-<report type='SITREP' title='SITREP Template' visibilityStatus='false' delimiter='&#10;' userCallsign='' userDescription='' dateTime='' dateTimeDescription='' location='' locationDescription='' tags='' showOptions='false' showTags='false' eventScale='' scaleDescription='' importance='' status='None' id='sitrep'>
+<report type='SITREP' title='Situation Report' visibilityStatus='false' delimiter='&#10;' userCallsign='' userDescription='' dateTime='' dateTimeDescription='' location='' locationDescription='' tags='' showOptions='false' showTags='false' eventScale='' scaleDescription='' importance='' status='None' id='sitrep'>
     <section title='Situation Report' role='All' id='sitrep_title' selected='false'>
         <option type='dateTime' required='true' title='DTG' value='' id='sitrep_dtg'/>
         <option type='string' required='true' title='Situation Overview' value='' id='sitrep_situation_overview'/>
